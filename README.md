@@ -1,17 +1,7 @@
-# Taco Montréal
+# Taco Montréal (tacomontreal.ca)
 
-**Taco Montréal** — une des 18 franchises de restaurants du groupe. Voir [COMPANY-INFORMATION.md](COMPANY-INFORMATION.md) pour l'information complète de la compagnie et la liste des 18 franchises.
+Copie de la base de code de [pppmtl](https://github.com/takatakca/pppmtl) (commit `db018e1`), ordre de Matt : même structure, mêmes pages et fonctions, avec la marque, les textes, le menu et les données de Taco. Voir `NOTES.md` pour l'état vérifié et `BLOCAGES.md` pour les décisions requises.
 
-| Élément | Information |
-|---|---|
-| Marque | Taco Montréal |
-| Domaine | tacomontreal.ca |
-| Courriel de marque | tacomontreal.ca@gmail.com |
-| Téléphone | +1 450-999-4999 |
-| Heures | 11:00 – 23:00, tous les jours |
-| NDG | 6280 av. Somerled, Montréal QC H3X 2B6 |
-| Saint-Léonard | 5839 rue Jean-Talon E, Montréal QC H1S 1M4 |
-| Hochelaga | 3583 rue Sainte-Catherine E, Montréal QC H1W 3E4 |
-| Nom public | Groupe TAKATAK |
+Données canoniques : `COMPANY-INFORMATION.md` (v3). Téléphone 450-999-4999 ; NDG 6280 av. Somerled ; Saint-Léonard 5839 rue Jean-Talon E ; 11 h–23 h ; « breuvage », jamais « boisson ».
 
-> Information légale : Quadro Holdings Ltée, NEQ 1176760537.
+Développement (Node 22, bun comme dans pppmtl) : `bun install --frozen-lockfile`, `npx vitest run`, `npx tsc --noEmit`, `NITRO_PRESET=node-server npx vite build`. Déploiement Coolify : voir `docs/` (bloqué tant que le serveur n'est pas restauré).

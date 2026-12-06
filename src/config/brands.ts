@@ -166,7 +166,8 @@ export const KITCHENS: Record<KitchenId, Kitchen> = {
     city: "Montréal",
     region: "QC",
     postalCode: "H3X 2B6",
-    hours: { opens: "16:00", closes: "03:00" },
+    // 11 h–23 h : l'exception 16 h–3 h vaut pour PPP NDG seulement (COMPANY-INFORMATION v3).
+    hours: { opens: "11:00", closes: "23:00" },
   },
   "st-leonard": {
     id: "st-leonard",
@@ -1336,7 +1337,7 @@ export const BRANDS: Brand[] = [
       [{ platform: "doordash", store: "33597179", live: false, note: "inactive (POS outage)" }],
     ),
     phone: null,
-    email: null,
+    email: "tacomontreal.ca@gmail.com",
   },
   {
     id: "inntime",
@@ -1841,7 +1842,8 @@ export const BRANDS: Brand[] = [
   },
 ];
 
-export const DEFAULT_BRAND_ID: BrandId = "ppp";
+// Dépôt TACOMONTREAL : la marque par défaut est Taco (copie de pppmtl, ordre de Matt 2026-12-05).
+export const DEFAULT_BRAND_ID: BrandId = "tacomontreal";
 
 const byId = new Map(BRANDS.map((b) => [b.id, b]));
 
@@ -1933,6 +1935,8 @@ export function uuidToBase64Url(uuid: string): string {
  * NDG is never shown or linked, owner's order).
  */
 export function listKitchens(site: Brand): KitchenId[] {
+  // Taco : NDG et Saint-Léonard seulement (Hochelaga en pause/fermé, décision de Matt requise).
+  if (site.id === "tacomontreal") return ["ndg", "st-leonard"];
   return site.id === "popoulet" ? ["st-leonard", "hochelaga"] : ["ndg", "st-leonard", "hochelaga"];
 }
 

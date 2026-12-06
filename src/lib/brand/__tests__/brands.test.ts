@@ -109,8 +109,8 @@ describe("fast food, late hours, dishes not in Clover yet", () => {
     expect(brandSeo(popoulet).description).toMatch(/ouvert tous les jours jusqu’à 23 h/);
   });
 
-  it("publishes only owner-approved hours (NDG 16:00–03:00, Jean-Talon 11:00–23:00; Hochelaga not yet)", () => {
-    expect(KITCHENS.ndg.hours).toEqual({ opens: "16:00", closes: "03:00" });
+  it("publishes only owner-approved hours (NDG and Jean-Talon 11:00–23:00 ; Hochelaga not yet)", () => {
+    expect(KITCHENS.ndg.hours).toEqual({ opens: "11:00", closes: "23:00" });
     expect(KITCHENS["st-leonard"].hours).toEqual({ opens: "11:00", closes: "23:00" });
     expect(KITCHENS.hochelaga.hours).toBeNull();
     for (const b of BRANDS) {
@@ -156,10 +156,10 @@ describe("domain → brand", () => {
     expect(isPreviewHost("ooeuf.ca")).toBe(false);
   });
 
-  it("falls back to PPP for any other host", () => {
-    expect(resolveBrandId("")).toBe("ppp");
-    expect(resolveBrandId("evil.example.com")).toBe("ppp");
-    expect(resolveBrandId("ooeuf.ca.evil.example.com")).toBe("ppp");
+  it("falls back to Taco for any other host", () => {
+    expect(resolveBrandId("")).toBe("tacomontreal");
+    expect(resolveBrandId("evil.example.com")).toBe("tacomontreal");
+    expect(resolveBrandId("ooeuf.ca.evil.example.com")).toBe("tacomontreal");
   });
 });
 
