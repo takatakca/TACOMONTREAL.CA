@@ -1,0 +1,19 @@
+# Blocages et décisions requises — Taco Montréal
+
+Signé : Taktak — 2026-12-05 (heure de Montréal, ~22 h 40)
+
+Chaque point est un conflit de sources ou une règle qui exige l'oui de Matt. Rien n'a été deviné : la règle « lire avant de saisir, conflit = STOP » s'applique.
+
+| # | Sujet | Conflit constaté | Traitement dans ce dépôt | Décision requise |
+|---|-------|------------------|--------------------------|------------------|
+| 1 | Heures | COMPANY-INFORMATION v3 et issue nº 1 : 11:00–23:00. Fiches annuaires Drive (octobre) : NDG 16:00–03:00, Saint-Léonard 10:00–23:00. L'exception 16:00–3:00 du fichier maître vaut pour PPP NDG seulement. | Heures **non affichées** sur le site (`data/site.json`). | Matt : heures réelles de Taco NDG et Taco Saint-Léonard. |
+| 2 | Hochelaga (3583 Sainte-Catherine E) | Fiche maître Drive : « en pause » ou « fermé », non tranché, ne pas utiliser. README et issue nº 1 le listent. Code postal : H1W 3E4 (README, issue) contre H1W 2E6 (COMPANY-INFORMATION, fiches Drive). | Emplacement **exclu** du site. README non modifié. | Matt/Pierre : pause, fermé ou ouvert ; code postal exact. |
+| 3 | Nom de marque | Site actuel et Drive : « Taco Mexican » (Taco Mexicano dans le flux Merchant). Dépôt et issue : « Taco Montréal ». | Le site utilise « Taco Montréal » (dépôt, issue nº 1). | Matt : nom public final. |
+| 4 | Prix | Le flux Merchant donne des prix « plateforme », base non confirmée (affiche en succursale ou ×1,20). | **Aucun prix** sur le site. Lien vers la page de commande on2go.ca, qui affiche les prix. | Matt : base de prix à publier sur le site. |
+| 5 | Photos | Exports Canva finis (bannière jaune + titre) non accessibles depuis cette session ; 29 images du flux marquées « À HÉBERGER ». | Aucune photo. | Fournir les exports Canva ou autoriser leur récupération. |
+| 6 | Alerte fraude « appel en cours » | Le paquet par marque est détenu par Taktak. Le site est statique : pas de connexion, de paiement ni de confirmation de commande. | Non intégrée. | Fournir l'extrait tacomontreal.ca avant toute page sensible. |
+| 7 | Menu complet | Le flux est le catalogue maître commun : seule la catégorie « Mexicain » (17 articles) est reprise. Les autres articles de Taco (frites, breuvages, etc.) ne sont pas identifiés par marque. | Menu partiel, lien vers la commande. | Matt : liste des catégories de Taco. |
+| 8 | Déploiement | Coolify bloqué (ticket Contabo 16240531435, délégué par Matt). Le site en ligne est une page « bientôt » servie par nginx. | **Aucun déploiement.** Build seulement. | Après restauration du serveur et accord de Matt. |
+
+## Règles respectées
+Aucun achat. Aucun envoi externe. Aucun WordPress. Aucune base de données (site statique ; si une base devient nécessaire : PostgreSQL sur Coolify, jamais MongoDB). Aucun mode test.
