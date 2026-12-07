@@ -25,3 +25,6 @@ Source Drive clover-import-2-menu-po-poulet-v3.xlsx, ID 1TFxZ6e1STsdkwZpFL3kSZqF
 
 ### 2026-12-07 — CI build
 Workflow site-build.yml créé (67dd0c6), exécute python3 tools/build.py et conserve index.html comme artefact. État observé des runs : []. HTML non encore enregistré, LIVE non certifié. 181 références, variantes, photos, SMTP/PostgreSQL, inscription, Loi 25, concurrence, commandes et journal Drive restent ouverts. Aucun courriel final.
+
+### 2026-12-07 — Preuve CI
+Runs 47811935762 (ff8cf56e) et 47811914981 (67dd0c61) success. Job 146604286444 : Python 3.12.16, index.html écrit, contrôles horaires et tarifs réussis. Artefact 16057000037 téléchargé et inspecté : index.html 8542 octets, sélecteur et deux succursales présents, quesadilla bœuf 16,00/15,33. HTML non commité dans main, LIVE non certifié. 181 références, variantes, photos, SMTP/PostgreSQL, inscription, aide, Loi 25, concurrence et commandes restent ouverts. Aucun courriel final.
