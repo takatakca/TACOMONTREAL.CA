@@ -43,3 +43,6 @@ CI 47827752292, 47827790198, 47827810753 success. Commit 6c8feef : cases à coch
 
 ### 2026-12-07 — Vérification CI 09:38
 Runs 47829797650 (6c8feef) et 47829812482 (1b8b01d) terminés success. Build confirmé; sélection navigateur et transmission Clover non certifiées. 18/198 prix, 180 restants. Drive non sollicité sur ordre. Aucun courriel final.
+
+### 2026-12-07 — Test navigateur 10:11
+Artefact 16063313290 téléchargé. Chromium réel via Playwright, viewport 390x844, HTML injecté avec set_content après blocage file://. Sept groupes présents; sélection vide refusée, minimums acceptés, message espagnol correct, aucune exception JS, largeur 390. Test local uniquement, persistance langue et checkout LIVE non certifiés. Aucun envoi Clover. Drive non sollicité, autorisation en attente. Objet final demandé désormais TERMINÉ — TACOMONTREAL. Aucun courriel envoyé.
