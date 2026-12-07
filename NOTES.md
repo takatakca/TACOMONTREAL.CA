@@ -34,3 +34,6 @@ PPP src/data/catalog.generated.ts consulté : en-tête indique menu public PPP N
 
 ### 2026-12-07 — Audit Clover GitHub
 CI 47822456733 et 47822475072 success. Snapshot PPP clover-api 2026-10-29, blob 1bd184958f9da3acf176adc26202a65834d6edf3 : 178 items; config Taco 12 IDs, 13 groupes. Comparaison 17 bases v3 : 15 concordances, 2 écarts (quesadilla boeuf 1333 vs 1249, haricots 1233 vs 1149). Commit 1db847f conserve preuves audit-only. Ne pas remplacer v3 ni importer tout PPP. Trio familial 3599 concorde avec ligne v3 234; à intégrer avec variantes. Test mobile navigateur, LIVE, autres fonctionnalités non certifiés. Drive en attente non sollicité; aucun courriel final.
+
+### 2026-12-07 — Trio familial
+46f9af3 : 18e article, base 3599 livraison 4319 ramassage 4139, ID MT73HS8BAH52C, sept groupes référencés. da103fe : affichage informatif des options historiques, sans panier ni prix de suppléments certifiés. CI observée : []. 180 références restantes; LIVE et mobile non certifiés. Drive en attente conformément à la directive précédente. Aucun courriel final.
