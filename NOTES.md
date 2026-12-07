@@ -40,3 +40,6 @@ CI 47822456733 et 47822475072 success. Snapshot PPP clover-api 2026-10-29, blob 
 
 ### 2026-12-07 — Sélection locale
 CI 47827752292, 47827790198, 47827810753 success. Commit 6c8feef : cases à cocher pour groupes référencés du trio, contrôle min/max et retour FR/EN/ES; prévisualisation uniquement, aucun envoi Clover, aucun supplément facturé. CI nouvelle et navigateur non vérifiés. 18/198 prix intégrés, 180 restants. Drive en attente non sollicité; SMTP/PostgreSQL, inscription, Loi 25, photos, concurrence, commandes LIVE ouverts. Aucun courriel final.
+
+### 2026-12-07 — Vérification CI 09:38
+Runs 47829797650 (6c8feef) et 47829812482 (1b8b01d) terminés success. Build confirmé; sélection navigateur et transmission Clover non certifiées. 18/198 prix, 180 restants. Drive non sollicité sur ordre. Aucun courriel final.
