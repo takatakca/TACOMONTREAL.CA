@@ -16,3 +16,6 @@ Horaires confirmés 11:00–23:00 pour NDG et Saint-Léonard, Hochelaga exclu. C
 
 ### Reprise suivante — 2026-12-07
 Commit 4fbd188 : sélecteur FR/EN/ES, langue navigateur, préférence locale, traduction navigation et lien aide téléphonique en bas de page. Pas encore de bulle complète. Build et LIVE non vérifiés. Recherche catalogue Drive non concluante (résultats génériques, aucun prix de base certifié). Aucun rabais inventé. SMTP/PostgreSQL, inscription, Loi 25, photos, commandes et analyse concurrentielle restent ouverts. Journal Drive non écrit. Aucun courriel final.
+
+### 2026-12-07 — Extraction Merchant
+CSV Drive 1jDQf9i4erWyX4yM9uu-VOdl9gaTbcJWI lu : 198 lignes produits, 24 références à héberger. Prix Merchant non certifiés comme base v3 : ne pas majorer de nouveau. Photos référencées, non vérifiées. Build, déploiement, journal Drive et autres fonctionnalités toujours ouverts. Aucun courriel final.
