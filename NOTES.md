@@ -37,3 +37,6 @@ CI 47822456733 et 47822475072 success. Snapshot PPP clover-api 2026-10-29, blob 
 
 ### 2026-12-07 — Trio familial
 46f9af3 : 18e article, base 3599 livraison 4319 ramassage 4139, ID MT73HS8BAH52C, sept groupes référencés. da103fe : affichage informatif des options historiques, sans panier ni prix de suppléments certifiés. CI observée : []. 180 références restantes; LIVE et mobile non certifiés. Drive en attente conformément à la directive précédente. Aucun courriel final.
+
+### 2026-12-07 — Sélection locale
+CI 47827752292, 47827790198, 47827810753 success. Commit 6c8feef : cases à cocher pour groupes référencés du trio, contrôle min/max et retour FR/EN/ES; prévisualisation uniquement, aucun envoi Clover, aucun supplément facturé. CI nouvelle et navigateur non vérifiés. 18/198 prix intégrés, 180 restants. Drive en attente non sollicité; SMTP/PostgreSQL, inscription, Loi 25, photos, concurrence, commandes LIVE ouverts. Aucun courriel final.
