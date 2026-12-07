@@ -36,17 +36,18 @@ footer{{color:var(--muted);font-size:.9rem;border-top:1px solid rgba(127,127,127
 </head>
 <body>
 <header>
+<label for="lang">Langue / Language / Idioma</label> <select id="lang"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option></select>
 <h1>{e(site["marque"])}</h1>
-<p class="lead">Tacos, burritos, quesadillas et nachos. Montréal.</p>
-<p><a class="btn" href="{site["commande_url"]}">Voir le menu et commander</a></p>
+<p class="lead" data-i="lead">Tacos, burritos, quesadillas et nachos. Montréal.</p>
+<p><a class="btn" href="{site["commande_url"]}" data-i="order">Voir le menu et commander</a></p>
 </header>
 <main>
-<h2>Nos classiques mexicains</h2>
+<h2 data-i="menu">Nos classiques mexicains</h2>
 <ul class="grid">
 {cards}
 </ul>
-<p><a href="{site["commande_url"]}">Menu complet et prix à jour : page de commande</a></p>
-<h2>Nos restaurants</h2>
+<p><a href="{site["commande_url"]}" data-i="full">Menu complet et prix à jour : page de commande</a></p>
+<h2 data-i="locations">Nos restaurants</h2>
 <ul class="grid">
 {locs}
 </ul>
@@ -55,6 +56,8 @@ footer{{color:var(--muted);font-size:.9rem;border-top:1px solid rgba(127,127,127
 <footer>
 <p>{e(site["nom_public"])}. Mentions légales : {e(site["entite_legale"])}, NEQ {site["neq"]}.</p>
 </footer>
+<p style="text-align:right;max-width:880px;margin:0 auto;padding:16px"><a data-i="help" href="tel:{site["telephone_tel"]}">Besoin d’aide ?</a></p>
+<script>const words={{"fr":{{"lead":"Tacos, burritos, quesadillas et nachos. Montréal.","order":"Voir le menu et commander","menu":"Nos classiques mexicains","locations":"Nos restaurants","full":"Menu complet et prix à jour : page de commande","help":"Besoin d’aide ?"}},"en":{{"lead":"Tacos, burritos, quesadillas and nachos. Montréal.","order":"View menu and order","menu":"Mexican classics","locations":"Our restaurants","full":"Full menu and current prices: ordering page","help":"Need help?"}},"es":{{"lead":"Tacos, burritos, quesadillas y nachos. Montreal.","order":"Ver menú y pedir","menu":"Clásicos mexicanos","locations":"Nuestros restaurantes","full":"Menú completo y precios actuales: página de pedidos","help":"¿Necesitas ayuda?"}}}};const sel=document.getElementById("lang");function apply(v){{if(!words[v])v="fr";sel.value=v;document.documentElement.lang=v;document.querySelectorAll("[data-i]").forEach(el=>el.textContent=words[v][el.dataset.i]);}}let saved;try{{saved=localStorage.getItem("taco-language")}}catch(e){{}}apply(saved||navigator.language.slice(0,2));sel.addEventListener("change",()=>{{apply(sel.value);try{{localStorage.setItem("taco-language",sel.value)}}catch(e){{}}}});</script>
 </body>
 </html>
 """
