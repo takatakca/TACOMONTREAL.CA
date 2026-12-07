@@ -64,3 +64,6 @@ GitHub et fiche maître Drive relus. Tentative Browser list_tabs : UNKNOWN / Run
 
 ### 2026-12-07 — 15:24
 Browser retry same originating browser context error. PPP config/API read: CLOVER_ENV empty production, REST alias CLOVER_API_KEY, Hosted Checkout additionally requires CLOVER_ECOMM_PRIVATE_KEY and CLOVER_WEBHOOK_SECRET. Executable transfer commands (not run in production) in docs/PRODUCTION_HANDOFF.md, commit 98cdfbd66f429b3221080e96a33a63b454f17569. No LIVE proof, no email.
+
+### 2026-12-07 — 16:31 — Attente transfert
+NOTES.md, docs/PRODUCTION_HANDOFF.md et fiche maître Drive relus. Relève prête au point 68228b92 (dossier 98cdfbd6). Transfert Work/Codex non exécuté : action utilisateur nécessaire dans interface ChatGPT, avec accès Coolify terminal et coffre Muse autorisés. Aucun nouvel essai navigateur conformément à la consigne, aucune opération de production, aucun HTTP Clover, aucun paiement, aucun déploiement. 18/198 prix, 180 références restantes; SMTP/PostgreSQL, Hosted Checkout, photos, popup, aide mobile, Loi 25, concurrence et LIVE restent ouverts. Exécuter les commandes du dossier de relève dans le runtime autorisé, consigner preuves dans les deux journaux. Courriel TERMINÉ — TACOMONTREAL non envoyé.
