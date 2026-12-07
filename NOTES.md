@@ -31,3 +31,6 @@ Runs 47811935762 (ff8cf56e) et 47811914981 (67dd0c61) success. Job 146604286444 
 
 ### 2026-12-07 — Reprise GitHub uniquement
 PPP src/data/catalog.generated.ts consulté : en-tête indique menu public PPP NDG, prix déjà majorés (nachos steak 19,19), non source de base Taco. Aucun import aveugle. Commit 04097cf : aide responsive, fixe sur desktop et en flux à droite sur mobile pour éviter recouvrement; test mobile réel restant. Drive autorisation en attente, non sollicitée. 181 références et autres chantiers ouverts, aucun courriel final.
+
+### 2026-12-07 — Audit Clover GitHub
+CI 47822456733 et 47822475072 success. Snapshot PPP clover-api 2026-10-29, blob 1bd184958f9da3acf176adc26202a65834d6edf3 : 178 items; config Taco 12 IDs, 13 groupes. Comparaison 17 bases v3 : 15 concordances, 2 écarts (quesadilla boeuf 1333 vs 1249, haricots 1233 vs 1149). Commit 1db847f conserve preuves audit-only. Ne pas remplacer v3 ni importer tout PPP. Trio familial 3599 concorde avec ligne v3 234; à intégrer avec variantes. Test mobile navigateur, LIVE, autres fonctionnalités non certifiés. Drive en attente non sollicité; aucun courriel final.
