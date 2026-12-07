@@ -73,3 +73,6 @@ Notes GitHub, handoff et fiche maître Drive relus. Audit JS réel des 18 articl
 
 ### 2026-12-07 — 17:10
 GitHub et fiche maître Drive relus. CI push confirmée via GitHub Actions : ba439608 run 47926321886 completed/success, 26c3e02c run 47926284330 completed/success. Build seulement, pas de preuve LIVE. Transfert Work/Codex non déclenchable depuis ce Chat : utilisateur doit ouvrir environnement autorisé Coolify/Muse et exécuter docs/PRODUCTION_HANDOFF.md. Aucun nouvel essai navigateur, aucune transaction ni SMTP/PostgreSQL LIVE. 18/198 prix, 180 références restantes. Aucun courriel final.
+
+### 2026-12-07 — 17:54
+Notes GitHub/Drive relus. CI 528c174e run 47931074970 completed/success. Commit 565e17166eaeb306bb4264e0df600723e3c58715 ajoute avis confidentialité FR/EN/ES, Pierre Lévesque, lien footer traduit et demandes par courriel. Avis limité au site vitrine; réception et traitement des droits, consentement traceurs futurs, formulaires et conformité Loi 25 complète non certifiés. CI nouvelle non vérifiée. 18/198 prix inchangé; 180 références à rapprocher, photos/popup/aide/concurrence ouverts. Aucun transfert navigateur retenté; aucun LIVE, aucun courriel final.
