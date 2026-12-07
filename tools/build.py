@@ -6,11 +6,11 @@ menu = json.loads((root/"data/menu.json").read_text(encoding="utf-8"))
 site = json.loads((root/"data/site.json").read_text(encoding="utf-8"))
 e = html.escape
 cards = "\n".join(f'<li><h3>{e(i["nom"])}</h3><p>{e(i["description"].split(". ")[0].rstrip("."))}.</p></li>' for i in menu["items"])
-locs = "\n".join(f'<li><strong>{e(l["nom"])}</strong><br>{e(l["adresse"])}<br>{e(l["ville"])} {e(l["code_postal"])}</li>' for l in site["emplacements"])
+locs = "\n".join(f'<li><strong>{e(l["nom"])}</strong><br>{e(l["adresse"])}<br>{e(l["ville"])} {e(l["code_postal"])}<br>{e(site["heures"])}</li>' for l in site["emplacements"])
 ld = {"@context":"https://schema.org","@type":"Restaurant","name":site["marque"],"url":site["url"],
       "telephone":site["telephone"],"email":site["courriel"],"servesCuisine":["Mexicain","Tacos","Burritos"],
       "department":[{"@type":"Restaurant","name":site["marque"]+" – "+l["nom"],"telephone":site["telephone"],
-        "address":{"@type":"PostalAddress","streetAddress":l["adresse"],"addressLocality":l["ville"],"addressRegion":"QC","postalCode":l["code_postal"],"addressCountry":"CA"}} for l in site["emplacements"]]}
+        "openingHours":"Mo-Su 11:00-23:00", "address":{"@type":"PostalAddress","streetAddress":l["adresse"],"addressLocality":l["ville"],"addressRegion":"QC","postalCode":l["code_postal"],"addressCountry":"CA"}} for l in site["emplacements"]]}
 page = f"""<!doctype html>
 <html lang="fr">
 <head>
