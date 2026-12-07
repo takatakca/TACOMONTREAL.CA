@@ -5,7 +5,18 @@ root = pathlib.Path(__file__).resolve().parent.parent
 menu = json.loads((root/"data/menu.json").read_text(encoding="utf-8"))
 site = json.loads((root/"data/site.json").read_text(encoding="utf-8"))
 e = html.escape
-cards = "\n".join(f'<li><h3>{e(i["nom"])}</h3><p>{e(i["description"].split(". ")[0].rstrip("."))}.</p></li>' for i in menu["items"])
+def price(cents):
+    return f"{cents // 100},{cents % 100:02d} $"
+
+def prices(i):
+    base = i["basePriceCents"]
+    delivery = (base * 120 + 50) // 100
+    pickup = (base * 115 + 50) // 100
+    if (delivery, pickup) != (i["deliveryPriceCents"], i["pickupPriceCents"]):
+        raise ValueError("Inconsistent channel prices: " + i["id"])
+    return f'<p>Livraison / Delivery / Entrega : {price(delivery)} · Ramassage / Pickup / Recogida : {price(pickup)}</p>'
+
+cards = "\n".join(f'<li><h3>{e(i["nom"])}</h3><p>{e(i["description"].split(". ")[0].rstrip("."))}.</p>{prices(i)}</li>' for i in menu["items"])
 locs = "\n".join(f'<li><strong>{e(l["nom"])}</strong><br>{e(l["adresse"])}<br>{e(l["ville"])} {e(l["code_postal"])}<br>{e(site["heures"])}</li>' for l in site["emplacements"])
 ld = {"@context":"https://schema.org","@type":"Restaurant","name":site["marque"],"url":site["url"],
       "telephone":site["telephone"],"email":site["courriel"],"servesCuisine":["Mexicain","Tacos","Burritos"],
