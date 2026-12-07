@@ -49,3 +49,6 @@ Artefact 16063313290 téléchargé. Chromium réel via Playwright, viewport 390x
 
 ### 2026-12-07 — 10:25
 315f6c1 : module pur checkout_quote.py, validation serveur des IDs, disponibilité, prix v3, limites et majoration. Non connecté à API, non testé. Documentation PPP confirme Hosted Checkout requis, pas de transfert panier vers Clover Online Ordering. Aucun ordre réel, SMTP/PostgreSQL non prouvés, 18/198 inchangé. Drive non sollicité. Aucun courriel final.
+
+### 2026-12-07 — 11:39
+Module checkout_quote.py récupéré, copie locale vérifiée git hash-object = cee4342170f5038d7a99b1d2d9b8c40351684580. Python3 exécuté sur fixture : 7/7 PASS (pickup 4283, delivery 4469, refus sélection vide, doublon, option indisponible, groupe inconnu, canal invalide). Pas de connexion authentifiée Clover ni commande, SMTP/PostgreSQL LIVE non prouvés. 18/198 prix inchangé. Drive autorisation en attente non sollicitée. Aucun courriel final.
