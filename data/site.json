@@ -9,8 +9,19 @@
   "courriel": "tacomontreal.ca@gmail.com",
   "commande_url": "https://on2go.ca/restaurants/taco-mexican/",
   "emplacements": [
-    {"nom": "NDG", "adresse": "6280 av. Somerled", "ville": "Montréal QC", "code_postal": "H3X 2B6"},
-    {"nom": "Saint-Léonard", "adresse": "5839 rue Jean-Talon E", "ville": "Montréal QC", "code_postal": "H1S 1M4"}
+    {
+      "nom": "NDG",
+      "adresse": "6280 av. Somerled",
+      "ville": "Montréal QC",
+      "code_postal": "H3X 2B6"
+    },
+    {
+      "nom": "Saint-Léonard",
+      "adresse": "5839 rue Jean-Talon E",
+      "ville": "Montréal QC",
+      "code_postal": "H1S 1M4"
+    }
   ],
-  "_notes": "Heures volontairement absentes (conflit de sources, voir BLOCAGES.md). Hochelaga exclu (statut pause/fermé non tranché)."
+  "_notes": "Horaires confirmés par Matt le 6 décembre 2026. Hochelaga inactif, exclu.",
+  "heures": "11:00–23:00"
 }
