@@ -76,3 +76,6 @@ GitHub et fiche maître Drive relus. CI push confirmée via GitHub Actions : ba4
 
 ### 2026-12-07 — 17:54
 Notes GitHub/Drive relus. CI 528c174e run 47931074970 completed/success. Commit 565e17166eaeb306bb4264e0df600723e3c58715 ajoute avis confidentialité FR/EN/ES, Pierre Lévesque, lien footer traduit et demandes par courriel. Avis limité au site vitrine; réception et traitement des droits, consentement traceurs futurs, formulaires et conformité Loi 25 complète non certifiés. CI nouvelle non vérifiée. 18/198 prix inchangé; 180 références à rapprocher, photos/popup/aide/concurrence ouverts. Aucun transfert navigateur retenté; aucun LIVE, aucun courriel final.
+
+### 2026-12-07 — 18:09
+Notes GitHub/Drive relus. CI 565e1716 run 47938861040 et e60e411e run 47938884653 completed/success. Commit 79e0fa78e855652ea4d3428e29730ce1ad25f91d : bulle mobile fixe bas droite avec safe-area et masquage lors de collision avec liens/boutons/champs, recalcul scroll/resize/langue/toggle. CI et test navigateur mobile non encore exécutés pour cette modification. 18/198 prix inchangé; photos/popup/droits Loi25/concurrence et LIVE ouverts. Aucun accès production ni courriel final.
