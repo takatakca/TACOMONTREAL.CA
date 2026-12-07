@@ -137,6 +137,24 @@
       "basePriceCents": 999,
       "deliveryPriceCents": 1199,
       "pickupPriceCents": 1149
+    },
+    {
+      "id": "tacos-trio-familiale",
+      "nom": "Tacos Trio Familiale",
+      "description": "Combo familial de 12 tacos avec garnitures et sauces au choix et 4 breuvages.",
+      "basePriceCents": 3599,
+      "deliveryPriceCents": 4319,
+      "pickupPriceCents": 4139,
+      "cloverItemId": "MT73HS8BAH52C",
+      "modifierGroupIds": [
+        "2YBFPPWQHNCZR",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "PHM7GRQTSRGAR",
+        "T5CV37PHXR2SC",
+        "1Y5KHW7HFBRTJ"
+      ]
     }
   ]
 }
