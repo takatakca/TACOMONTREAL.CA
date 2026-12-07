@@ -5,6 +5,19 @@ root = pathlib.Path(__file__).resolve().parent.parent
 menu = json.loads((root/"data/menu.json").read_text(encoding="utf-8"))
 site = json.loads((root/"data/site.json").read_text(encoding="utf-8"))
 e = html.escape
+audit = json.loads((root/"data/clover-brand-audit.json").read_text(encoding="utf-8"))
+groups = {g["id"]: g for g in audit["modifierGroups"]}
+
+def options(i):
+    sections = []
+    for gid in i.get("modifierGroupIds", []):
+        g = groups[gid]
+        names = ", ".join(e(m["name"]) for m in g["modifiers"] if m["available"])
+        sections.append(f'<li>{e(g["name"])} : {names}</li>')
+    if not sections:
+        return ""
+    return '<details><summary>Options / Opciones</summary><p>Choix et suppléments à confirmer lors de la commande / Confirm options at checkout / Confirmar opciones al pedir.</p><ul>' + "".join(sections) + "</ul></details>"
+
 def price(cents):
     return f"{cents // 100},{cents % 100:02d} $"
 
@@ -16,7 +29,7 @@ def prices(i):
         raise ValueError("Inconsistent channel prices: " + i["id"])
     return f'<p>Livraison / Delivery / Entrega : {price(delivery)} · Ramassage / Pickup / Recogida : {price(pickup)}</p>'
 
-cards = "\n".join(f'<li><h3>{e(i["nom"])}</h3><p>{e(i["description"].split(". ")[0].rstrip("."))}.</p>{prices(i)}</li>' for i in menu["items"])
+cards = "\n".join(f'<li><h3>{e(i["nom"])}</h3><p>{e(i["description"].split(". ")[0].rstrip("."))}.</p>{prices(i)}{options(i)}</li>' for i in menu["items"])
 locs = "\n".join(f'<li><strong>{e(l["nom"])}</strong><br>{e(l["adresse"])}<br>{e(l["ville"])} {e(l["code_postal"])}<br>{e(site["heures"])}</li>' for l in site["emplacements"])
 ld = {"@context":"https://schema.org","@type":"Restaurant","name":site["marque"],"url":site["url"],
       "telephone":site["telephone"],"email":site["courriel"],"servesCuisine":["Mexicain","Tacos","Burritos"],
