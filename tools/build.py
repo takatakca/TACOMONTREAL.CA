@@ -12,11 +12,14 @@ def options(i):
     sections = []
     for gid in i.get("modifierGroupIds", []):
         g = groups[gid]
-        names = ", ".join(e(m["name"]) for m in g["modifiers"] if m["available"])
-        sections.append(f'<li>{e(g["name"])} : {names}</li>')
+        choices = []
+        for m in g["modifiers"]:
+            if m["available"]:
+                choices.append(f'<label style="display:block"><input type="checkbox" value="{e(m["id"])}"> {e(m["name"])}</label>')
+        sections.append(f'<fieldset data-min="{g["min"]}" data-max="{g["max"]}"><legend>{e(g["name"])} ({g["min"]}–{g["max"]})</legend>' + "".join(choices) + '</fieldset>')
     if not sections:
         return ""
-    return '<details><summary>Options / Opciones</summary><p>Choix et suppléments à confirmer lors de la commande / Confirm options at checkout / Confirmar opciones al pedir.</p><ul>' + "".join(sections) + "</ul></details>"
+    return '<details><summary>Options / Opciones</summary><p>Préparation uniquement : choix non transmis à Clover / Preview only: choices not sent to Clover / Vista previa: opciones no enviadas a Clover.</p><form class="option-preview">' + "".join(sections) + '<button type="submit">Vérifier / Check / Verificar</button><p role="status"></p></form></details>'
 
 def price(cents):
     return f"{cents // 100},{cents % 100:02d} $"
@@ -85,6 +88,7 @@ footer{{color:var(--muted);font-size:.9rem;border-top:1px solid rgba(127,127,127
 </footer>
 <p class="help-wrap"><a class="help-bubble" data-i="help" href="tel:{site["telephone_tel"]}">Besoin d’aide ?</a></p>
 <script>const words={{"fr":{{"lead":"Tacos, burritos, quesadillas et nachos. Montréal.","order":"Voir le menu et commander","menu":"Nos classiques mexicains","locations":"Nos restaurants","full":"Menu complet et prix à jour : page de commande","help":"Besoin d’aide ?"}},"en":{{"lead":"Tacos, burritos, quesadillas and nachos. Montréal.","order":"View menu and order","menu":"Mexican classics","locations":"Our restaurants","full":"Full menu and current prices: ordering page","help":"Need help?"}},"es":{{"lead":"Tacos, burritos, quesadillas y nachos. Montreal.","order":"Ver menú y pedir","menu":"Clásicos mexicanos","locations":"Nuestros restaurantes","full":"Menú completo y precios actuales: página de pedidos","help":"¿Necesitas ayuda?"}}}};const sel=document.getElementById("lang");function apply(v){{if(!words[v])v="fr";sel.value=v;document.documentElement.lang=v;document.querySelectorAll("[data-i]").forEach(el=>el.textContent=words[v][el.dataset.i]);}}let saved;try{{saved=localStorage.getItem("taco-language")}}catch(e){{}}apply(saved||navigator.language.slice(0,2));sel.addEventListener("change",()=>{{apply(sel.value);try{{localStorage.setItem("taco-language",sel.value)}}catch(e){{}}}});</script>
+<script>document.querySelectorAll(".option-preview").forEach(form=>{{form.addEventListener("submit",event=>{{event.preventDefault();let valid=true;form.querySelectorAll("fieldset").forEach(g=>{{const n=g.querySelectorAll("input:checked").length;const ok=n>=Number(g.dataset.min)&&n<=Number(g.dataset.max);g.style.borderColor=ok?"":"#b4231f";valid=valid&&ok;}});const messages={{fr:["Choix valides. Non transmis.","Vérifiez les limites de sélection."],en:["Valid choices. Not submitted.","Check selection limits."],es:["Opciones válidas. No enviadas.","Comprueba los límites de selección."]}};form.querySelector("[role=status]").textContent=(messages[document.documentElement.lang]||messages.fr)[valid?0:1];}});}});</script>
 </body>
 </html>
 """
