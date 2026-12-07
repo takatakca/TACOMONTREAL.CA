@@ -52,3 +52,6 @@ Artefact 16063313290 téléchargé. Chromium réel via Playwright, viewport 390x
 
 ### 2026-12-07 — 11:39
 Module checkout_quote.py récupéré, copie locale vérifiée git hash-object = cee4342170f5038d7a99b1d2d9b8c40351684580. Python3 exécuté sur fixture : 7/7 PASS (pickup 4283, delivery 4469, refus sélection vide, doublon, option indisponible, groupe inconnu, canal invalide). Pas de connexion authentifiée Clover ni commande, SMTP/PostgreSQL LIVE non prouvés. 18/198 prix inchangé. Drive autorisation en attente non sollicitée. Aucun courriel final.
+
+### 2026-12-07 — 12:24
+Contrôle effectif environnement local : CLOVER_API_TOKEN, CLOVER_MERCHANT_ID, CLOVER_ENV, DATABASE_URL, SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD absents (0/8). Ne prouve pas absence sur serveur. Aucun appel authentifié possible, aucun HTTP 401/403 observé. Sources attendues : configuration sécurisée On2GO Clover, Coolify PostgreSQL, MochaHost SMTP; ticket Contabo 16240531435. 18/198 prix inchangés. Drive autorisation en attente non renouvelée. Aucun courriel final.
