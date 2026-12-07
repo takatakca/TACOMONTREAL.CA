@@ -1,91 +1,142 @@
 {
-  "_source": "Flux Google Merchant (catalogue maitre v3), categorie Mexicain. Prix volontairement absents: la commande affiche les prix.",
+  "_source": "Clover import menu v3, catégorie Mexicain, prix fixes de base; rapprochement par nom avec Merchant. Prix hors suppléments.",
   "categorie": "Mexicain",
   "items": [
     {
       "id": "nachos-steak",
       "nom": "Nachos Steak",
-      "description": "Nachos au steak : croustilles de maïs, morceaux de steak, fromage fondu et garnitures. Plateau de nachos mexicains."
+      "description": "Nachos au steak : croustilles de maïs, morceaux de steak, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "basePriceCents": 1599,
+      "deliveryPriceCents": 1919,
+      "pickupPriceCents": 1839
     },
     {
       "id": "quesadillas-steak",
       "nom": "Quesadillas Steak",
-      "description": "Quesadillas au steak : tortilla grillée avec steak et fromage fondu. Quesadilla mexicaine au bœuf."
+      "description": "Quesadillas au steak : tortilla grillée avec steak et fromage fondu. Quesadilla mexicaine au bœuf.",
+      "basePriceCents": 1299,
+      "deliveryPriceCents": 1559,
+      "pickupPriceCents": 1494
     },
     {
       "id": "tacos-boeuf-viande-hache",
       "nom": "Tacos Boeuf (Viande Hache)",
-      "description": "Tacos au bœuf haché : tortilla garnie de bœuf haché assaisonné. Tacos mexicain au bœuf."
+      "description": "Tacos au bœuf haché : tortilla garnie de bœuf haché assaisonné. Tacos mexicain au bœuf.",
+      "basePriceCents": 429,
+      "deliveryPriceCents": 515,
+      "pickupPriceCents": 493
     },
     {
       "id": "quesadillas-buf",
       "nom": "Quesadillas Bœuf",
-      "description": "Quesadillas au bœuf : tortilla grillée avec bœuf et fromage fondu. Quesadilla mexicaine."
+      "description": "Quesadillas au bœuf : tortilla grillée avec bœuf et fromage fondu. Quesadilla mexicaine.",
+      "basePriceCents": 1333,
+      "deliveryPriceCents": 1600,
+      "pickupPriceCents": 1533
     },
     {
       "id": "quesadillas-poulet",
       "nom": "Quesadillas Poulet",
-      "description": "Quesadillas au poulet : tortilla grillée avec poulet et fromage fondu. Quesadilla mexicaine au poulet."
+      "description": "Quesadillas au poulet : tortilla grillée avec poulet et fromage fondu. Quesadilla mexicaine au poulet.",
+      "basePriceCents": 1299,
+      "deliveryPriceCents": 1559,
+      "pickupPriceCents": 1494
     },
     {
       "id": "nachos-buf",
       "nom": "Nachos Bœuf",
-      "description": "Nachos au bœuf : croustilles de maïs, bœuf assaisonné, fromage fondu et garnitures. Plateau de nachos mexicains."
+      "description": "Nachos au bœuf : croustilles de maïs, bœuf assaisonné, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "basePriceCents": 1499,
+      "deliveryPriceCents": 1799,
+      "pickupPriceCents": 1724
     },
     {
       "id": "nachos-poulet",
       "nom": "Nachos Poulet",
-      "description": "Nachos au poulet : croustilles de maïs, poulet, fromage fondu et garnitures. Plateau de nachos mexicains."
+      "description": "Nachos au poulet : croustilles de maïs, poulet, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "basePriceCents": 1599,
+      "deliveryPriceCents": 1919,
+      "pickupPriceCents": 1839
     },
     {
       "id": "tacos-haricots-noir",
       "nom": "Tacos Haricots Noir",
-      "description": "Tacos aux haricots noirs : tortilla garnie de haricots noirs assaisonnés. Tacos végétarien mexicain."
+      "description": "Tacos aux haricots noirs : tortilla garnie de haricots noirs assaisonnés. Tacos végétarien mexicain.",
+      "basePriceCents": 389,
+      "deliveryPriceCents": 467,
+      "pickupPriceCents": 447
     },
     {
       "id": "tacos-poulet",
       "nom": "Tacos Poulet",
-      "description": "Tacos au poulet : tortilla garnie de poulet assaisonné. Tacos mexicain au poulet."
+      "description": "Tacos au poulet : tortilla garnie de poulet assaisonné. Tacos mexicain au poulet.",
+      "basePriceCents": 479,
+      "deliveryPriceCents": 575,
+      "pickupPriceCents": 551
     },
     {
       "id": "tacos-steak",
       "nom": "Tacos Steak",
-      "description": "Tacos au steak : tortilla garnie de morceaux de steak assaisonnés. Tacos mexicain au bœuf."
+      "description": "Tacos au steak : tortilla garnie de morceaux de steak assaisonnés. Tacos mexicain au bœuf.",
+      "basePriceCents": 479,
+      "deliveryPriceCents": 575,
+      "pickupPriceCents": 551
     },
     {
       "id": "quesadillas-haricots-noirs",
       "nom": "Quesadillas Haricots Noirs",
-      "description": "Quesadillas aux haricots noirs : tortilla grillée avec haricots noirs et fromage fondu. Quesadilla végétarienne mexicaine."
+      "description": "Quesadillas aux haricots noirs : tortilla grillée avec haricots noirs et fromage fondu. Quesadilla végétarienne mexicaine.",
+      "basePriceCents": 1233,
+      "deliveryPriceCents": 1480,
+      "pickupPriceCents": 1418
     },
     {
       "id": "burritos-haricots-noirs",
       "nom": "Burritos Haricots Noirs",
-      "description": "Burrito aux haricots noirs : tortilla roulée avec haricots noirs et garnitures. Burrito végétarien mexicain."
+      "description": "Burrito aux haricots noirs : tortilla roulée avec haricots noirs et garnitures. Burrito végétarien mexicain.",
+      "basePriceCents": 849,
+      "deliveryPriceCents": 1019,
+      "pickupPriceCents": 976
     },
     {
       "id": "burritos-buf",
       "nom": "Burritos Bœuf",
-      "description": "Burrito au bœuf : tortilla roulée avec bœuf assaisonné et garnitures. Burrito mexicain au bœuf."
+      "description": "Burrito au bœuf : tortilla roulée avec bœuf assaisonné et garnitures. Burrito mexicain au bœuf.",
+      "basePriceCents": 949,
+      "deliveryPriceCents": 1139,
+      "pickupPriceCents": 1091
     },
     {
       "id": "burritos-poulet",
       "nom": "Burritos Poulet",
-      "description": "Burrito au poulet : tortilla roulée avec poulet et garnitures. Burrito mexicain au poulet."
+      "description": "Burrito au poulet : tortilla roulée avec poulet et garnitures. Burrito mexicain au poulet.",
+      "basePriceCents": 999,
+      "deliveryPriceCents": 1199,
+      "pickupPriceCents": 1149
     },
     {
       "id": "burritos-steak",
       "nom": "Burritos Steak",
-      "description": "Burrito au steak : tortilla roulée avec morceaux de steak et garnitures. Burrito mexicain au bœuf."
+      "description": "Burrito au steak : tortilla roulée avec morceaux de steak et garnitures. Burrito mexicain au bœuf.",
+      "basePriceCents": 999,
+      "deliveryPriceCents": 1199,
+      "pickupPriceCents": 1149
     },
     {
       "id": "nachos-haricots-noirs",
       "nom": "Nachos Haricots Noirs",
-      "description": "Nachos aux haricots noirs : croustilles de maïs, haricots noirs, fromage fondu et garnitures. Plateau de nachos végétariens."
+      "description": "Nachos aux haricots noirs : croustilles de maïs, haricots noirs, fromage fondu et garnitures. Plateau de nachos végétariens.",
+      "basePriceCents": 1149,
+      "deliveryPriceCents": 1379,
+      "pickupPriceCents": 1321
     },
     {
       "id": "nachos-fromage-en-sauce",
       "nom": "Nachos Fromage en Sauce",
-      "description": "Nachos fromage en sauce : croustilles de maïs nappées de sauce au fromage. Plateau de nachos au fromage."
+      "description": "Nachos fromage en sauce : croustilles de maïs nappées de sauce au fromage. Plateau de nachos au fromage.",
+      "basePriceCents": 999,
+      "deliveryPriceCents": 1199,
+      "pickupPriceCents": 1149
     }
   ]
 }
