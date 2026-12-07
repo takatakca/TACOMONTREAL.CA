@@ -13,3 +13,6 @@
 ## 2026-12-07 — Reprise finalisation
 
 Horaires confirmés 11:00–23:00 pour NDG et Saint-Léonard, Hochelaga exclu. Configuration commit 6f8e23f et générateur commit 21fd548. Recherche Drive du dossier Flux Merchant sans résultat enfant; dossiers de commande identifiés mais liens clients non certifiés. Prix v3, photos, SMTP, PostgreSQL, inscription, langues, aide, Loi 25, analyse concurrentielle, build et production restent à terminer. Aucun courriel final envoyé. — Taktak
+
+### Reprise suivante — 2026-12-07
+Commit 4fbd188 : sélecteur FR/EN/ES, langue navigateur, préférence locale, traduction navigation et lien aide téléphonique en bas de page. Pas encore de bulle complète. Build et LIVE non vérifiés. Recherche catalogue Drive non concluante (résultats génériques, aucun prix de base certifié). Aucun rabais inventé. SMTP/PostgreSQL, inscription, Loi 25, photos, commandes et analyse concurrentielle restent ouverts. Journal Drive non écrit. Aucun courriel final.
