@@ -61,3 +61,6 @@ Point de reprise 58306bce. Acquis documentés : CI 47829797650 et 47829812482 ve
 
 ### 2026-12-07 — 14:52 — Blocage d'accès réel
 GitHub et fiche maître Drive relus. Tentative Browser list_tabs : UNKNOWN / RuntimeException: Browser access requires the originating browser context. Open ChatGPT in the browser with the connected extension and try again. Aucun connecteur Coolify/SSH/Clover accessible. Aucun HTTP Clover obtenu; absence des secrets sur serveur non établie. Transfert requis : navigateur connecté d'origine ou Work avec session Coolify autorisée et terminal du conteneur Taco, accès coffre Muse pour CLOVER_API_TOKEN, CLOVER_MERCHANT_ID (On2GO YJ4W50YPJQSQ1), CLOVER_ENV, DATABASE_URL et SMTP. GET marchand authentifié en lecture seule avant Hosted Checkout; ne jamais publier secrets. 18/198 prix, 180 restants; aucun déploiement ni commande. Aucun courriel final.
+
+### 2026-12-07 — 15:24
+Browser retry same originating browser context error. PPP config/API read: CLOVER_ENV empty production, REST alias CLOVER_API_KEY, Hosted Checkout additionally requires CLOVER_ECOMM_PRIVATE_KEY and CLOVER_WEBHOOK_SECRET. Executable transfer commands (not run in production) in docs/PRODUCTION_HANDOFF.md, commit 98cdfbd66f429b3221080e96a33a63b454f17569. No LIVE proof, no email.
