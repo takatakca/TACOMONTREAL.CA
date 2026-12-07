@@ -19,3 +19,6 @@ Commit 4fbd188 : sélecteur FR/EN/ES, langue navigateur, préférence locale, tr
 
 ### 2026-12-07 — Extraction Merchant
 CSV Drive 1jDQf9i4erWyX4yM9uu-VOdl9gaTbcJWI lu : 198 lignes produits, 24 références à héberger. Prix Merchant non certifiés comme base v3 : ne pas majorer de nouveau. Photos référencées, non vérifiées. Build, déploiement, journal Drive et autres fonctionnalités toujours ouverts. Aucun courriel final.
+
+### 2026-12-07 — Rapprochement Clover v3
+Source Drive clover-import-2-menu-po-poulet-v3.xlsx, ID 1TFxZ6e1STsdkwZpFL3kSZqFNeP2KIkp6, onglet articles, lignes 1121–1257 : 17 prix fixes mexicains retrouvés. Quesadillas bœuf 13,33 et haricots noirs 12,33 diffèrent des bases implicites Merchant. Commits a7bfaec (prix en cents) et ac034cc (calcul et affichage). Prix hors variantes et extras. Reste 181 lignes Merchant à rapprocher, variantes à contrôler, build Python non exécuté, LIVE non vérifié, journal Drive non écrit, autres chantiers ouverts. Aucun courriel final.
