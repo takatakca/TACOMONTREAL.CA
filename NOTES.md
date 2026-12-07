@@ -9,3 +9,7 @@
 **Après.** Branche `taktak/site-v1`, PR ouverte pour revue de Matt. Rien déployé, rien envoyé. Vérification : `python3 tools/build.py` régénère `index.html` sans écart ; JSON-LD valide ; aucune donnée en conflit publiée.
 
 — Taktak
+
+## 2026-12-07 — Reprise finalisation
+
+Horaires confirmés 11:00–23:00 pour NDG et Saint-Léonard, Hochelaga exclu. Configuration commit 6f8e23f et générateur commit 21fd548. Recherche Drive du dossier Flux Merchant sans résultat enfant; dossiers de commande identifiés mais liens clients non certifiés. Prix v3, photos, SMTP, PostgreSQL, inscription, langues, aide, Loi 25, analyse concurrentielle, build et production restent à terminer. Aucun courriel final envoyé. — Taktak
