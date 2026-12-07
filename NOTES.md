@@ -28,3 +28,6 @@ Workflow site-build.yml créé (67dd0c6), exécute python3 tools/build.py et con
 
 ### 2026-12-07 — Preuve CI
 Runs 47811935762 (ff8cf56e) et 47811914981 (67dd0c61) success. Job 146604286444 : Python 3.12.16, index.html écrit, contrôles horaires et tarifs réussis. Artefact 16057000037 téléchargé et inspecté : index.html 8542 octets, sélecteur et deux succursales présents, quesadilla bœuf 16,00/15,33. HTML non commité dans main, LIVE non certifié. 181 références, variantes, photos, SMTP/PostgreSQL, inscription, aide, Loi 25, concurrence et commandes restent ouverts. Aucun courriel final.
+
+### 2026-12-07 — Reprise GitHub uniquement
+PPP src/data/catalog.generated.ts consulté : en-tête indique menu public PPP NDG, prix déjà majorés (nachos steak 19,19), non source de base Taco. Aucun import aveugle. Commit 04097cf : aide responsive, fixe sur desktop et en flux à droite sur mobile pour éviter recouvrement; test mobile réel restant. Drive autorisation en attente, non sollicitée. 181 références et autres chantiers ouverts, aucun courriel final.
