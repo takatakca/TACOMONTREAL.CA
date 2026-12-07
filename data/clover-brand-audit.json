@@ -1,0 +1,1044 @@
+{
+  "source": {
+    "repo": "takatakca/pppmtl",
+    "snapshotBlob": "1bd184958f9da3acf176adc26202a65834d6edf3",
+    "brandBlob": "2786f97fa8c07b185cf35c781da1d715ee1619d9",
+    "mapBlob": "efe4c2f8d5728e1e1e478ad9f327b719ade24d5e",
+    "generatedAt": "2026-10-29T10:43:18.540Z"
+  },
+  "status": "audit-only; not proof of current Taco availability or v3 base prices",
+  "brandItems": [
+    {
+      "id": "JDE3K8K9ETDB2",
+      "name": "Tacos Poulet",
+      "price": 479,
+      "description": "Tacos au poulet: tortilla garnie de poulet assaisonné. Tacos mexicain au poulet.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "T5CV37PHXR2SC",
+        "N3C7C0C4376MM",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "CC2JG7EYN9QTG",
+      "name": "Tacos Steak",
+      "price": 479,
+      "description": "Tacos au steak: tortilla garnie de morceaux de steak assaisonnés. Tacos mexicain au bœuf.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "T5CV37PHXR2SC",
+        "N3C7C0C4376MM",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "9VT50FXQ4RFA6",
+      "name": "Tacos Haricots Noir",
+      "price": 389,
+      "description": "Tacos aux haricots noirs: tortilla garnie de haricots noirs assaisonnés. Tacos végétarien mexicain.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "T5CV37PHXR2SC",
+        "N3C7C0C4376MM",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "TJFWSWFXW2XDP",
+      "name": "Burritos Poulet",
+      "price": 999,
+      "description": "Burrito au poulet: tortilla roulée avec poulet et garnitures. Burrito mexicain au poulet.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "D7D8QVXBP0HSJ",
+      "name": "Burritos Bœuf",
+      "price": 949,
+      "description": "Burrito au bœuf: tortilla roulée avec bœuf assaisonné et garnitures. Burrito mexicain au bœuf.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "Q8T19M23HZB8P",
+      "name": "Burritos Steak",
+      "price": 999,
+      "description": "Burrito au steak: tortilla roulée avec morceaux de steak et garnitures. Burrito mexicain au bœuf.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "G9ZZ2BG8P5J7P",
+      "name": "Quesadillas Poulet",
+      "price": 1299,
+      "description": "Quesadillas au poulet: tortilla grillée avec poulet et fromage fondu. Quesadilla mexicaine au poulet.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "7EF6BC6506X2A",
+      "name": "Quesadillas Steak",
+      "price": 1299,
+      "description": "Quesadillas au steak: tortilla grillée avec steak et fromage fondu. Quesadilla mexicaine au bœuf.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "DAZQFAT9RX7DY",
+      "name": "Nachos Poulet",
+      "price": 1599,
+      "description": "Nachos au poulet: croustilles de maïs, poulet, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "43W3XWAZ78VKA",
+      "name": "Nachos Bœuf",
+      "price": 1499,
+      "description": "Nachos au bœuf: croustilles de maïs, bœuf assaisonné, fromage fondu et garnitures. Plateau de nachos mexicains.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "HY7370H42A8PJ",
+      "name": "Nachos Fromage en Sauce",
+      "price": 999,
+      "description": "Nachos fromage en sauce: croustilles de maïs nappées de sauce au fromage. Plateau de nachos au fromage.",
+      "categoryIds": [
+        "Q4TZZ3PV7EY8E"
+      ],
+      "modifierGroupIds": [
+        "R7GHZXQY7WSFM",
+        "ZEH88VN7CP1ST",
+        "3QY9F5VJ8QFNP",
+        "DERFQQSGS4SK6",
+        "PHM7GRQTSRGAR",
+        "TJA963V3WWKAR",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    },
+    {
+      "id": "MT73HS8BAH52C",
+      "name": "Tacos Trio Familiale",
+      "price": 3599,
+      "description": "Tacos format familial: tacos mexicains pour la famille. Combo tacos en grand format.",
+      "categoryIds": [
+        "FB3QWYWM21F70"
+      ],
+      "modifierGroupIds": [
+        "2YBFPPWQHNCZR",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "PHM7GRQTSRGAR",
+        "T5CV37PHXR2SC",
+        "1Y5KHW7HFBRTJ"
+      ],
+      "available": true
+    }
+  ],
+  "existingMatches": [
+    {
+      "site": "quesadillas-buf",
+      "clover": "XN2YG06BHX63W",
+      "baseV3": 1333,
+      "snapshot": 1249
+    },
+    {
+      "site": "nachos-steak",
+      "clover": "NRZZ3XN458F8E",
+      "baseV3": 1599,
+      "snapshot": 1599
+    },
+    {
+      "site": "tacos-boeuf-viande-hache",
+      "clover": "K199BVVZJ3WEP",
+      "baseV3": 429,
+      "snapshot": 429
+    },
+    {
+      "site": "quesadillas-steak",
+      "clover": "7EF6BC6506X2A",
+      "baseV3": 1299,
+      "snapshot": 1299
+    },
+    {
+      "site": "nachos-buf",
+      "clover": "43W3XWAZ78VKA",
+      "baseV3": 1499,
+      "snapshot": 1499
+    },
+    {
+      "site": "nachos-poulet",
+      "clover": "DAZQFAT9RX7DY",
+      "baseV3": 1599,
+      "snapshot": 1599
+    },
+    {
+      "site": "tacos-haricots-noir",
+      "clover": "9VT50FXQ4RFA6",
+      "baseV3": 389,
+      "snapshot": 389
+    },
+    {
+      "site": "tacos-poulet",
+      "clover": "JDE3K8K9ETDB2",
+      "baseV3": 479,
+      "snapshot": 479
+    },
+    {
+      "site": "tacos-steak",
+      "clover": "CC2JG7EYN9QTG",
+      "baseV3": 479,
+      "snapshot": 479
+    },
+    {
+      "site": "quesadillas-haricots-noirs",
+      "clover": "TQ3WPBPYVFH20",
+      "baseV3": 1233,
+      "snapshot": 1149
+    },
+    {
+      "site": "quesadillas-poulet",
+      "clover": "G9ZZ2BG8P5J7P",
+      "baseV3": 1299,
+      "snapshot": 1299
+    },
+    {
+      "site": "burritos-haricots-noirs",
+      "clover": "CSH40D9HQ784J",
+      "baseV3": 849,
+      "snapshot": 849
+    },
+    {
+      "site": "burritos-buf",
+      "clover": "D7D8QVXBP0HSJ",
+      "baseV3": 949,
+      "snapshot": 949
+    },
+    {
+      "site": "burritos-poulet",
+      "clover": "TJFWSWFXW2XDP",
+      "baseV3": 999,
+      "snapshot": 999
+    },
+    {
+      "site": "burritos-steak",
+      "clover": "Q8T19M23HZB8P",
+      "baseV3": 999,
+      "snapshot": 999
+    },
+    {
+      "site": "nachos-haricots-noirs",
+      "clover": "PSV66A91RNA7E",
+      "baseV3": 1149,
+      "snapshot": 1149
+    },
+    {
+      "site": "nachos-fromage-en-sauce",
+      "clover": "HY7370H42A8PJ",
+      "baseV3": 999,
+      "snapshot": 999
+    }
+  ],
+  "modifierGroups": [
+    {
+      "id": "R7GHZXQY7WSFM",
+      "name": "COMBO — PETITE POUTINE + BREUVAGE",
+      "min": 0,
+      "max": 1,
+      "modifiers": [
+        {
+          "id": "RPZD30PB5JZB2",
+          "slug": "petite-poutine-cream-soda",
+          "name": "PETITE POUTINE + CREAM SODA",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "HPVVNZ8894B2G",
+          "slug": "petite-poutine-bouteille-deau",
+          "name": "PETITE POUTINE + BOUTEILLE D’EAU",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "X8G26RZ1B259E",
+          "slug": "petite-poutine-ginger-ale",
+          "name": "PETITE POUTINE + GINGER ALE",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "XEFYH2RZH24NC",
+          "slug": "petite-poutine-diet-pepsi",
+          "name": "PETITE POUTINE + DIET PEPSI",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "3GYS1EDCG46G4",
+          "slug": "petite-poutine-7up",
+          "name": "PETITE POUTINE + 7UP",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "JKTXHMJ4J9G16",
+          "slug": "petite-poutine-pepsi",
+          "name": "PETITE POUTINE + PEPSI",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "QVFQ22C5PYB5C",
+          "slug": "petite-poutine-coca-cola-coke",
+          "name": "PETITE POUTINE + COCA-COLA / COKE",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "SW2JV71SHTZVR",
+          "slug": "petite-poutine-orange-crush",
+          "name": "PETITE POUTINE + ORANGE CRUSH",
+          "price": 700,
+          "available": true
+        },
+        {
+          "id": "NMRV4N73GTHYE",
+          "slug": "petite-poutine-root-beer",
+          "name": "PETITE POUTINE + ROOT BEER",
+          "price": 700,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "ZEH88VN7CP1ST",
+      "name": "Duo — Breuvage",
+      "min": 0,
+      "max": 1,
+      "modifiers": [
+        {
+          "id": "B0RHC1D6C7CEG",
+          "slug": "pepsi",
+          "name": "Pepsi",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "KY68S6YRV0E5C",
+          "slug": "diet-pepsi",
+          "name": "Diet Pepsi",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "1GK7CP941G3KA",
+          "slug": "orange-crush",
+          "name": "Orange Crush",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "FMA2DAQK791K2",
+          "slug": "7up",
+          "name": "7UP",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "PH2NZD780RTJ2",
+          "slug": "coca-cola-coke",
+          "name": "Coca-Cola / Coke",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "P74VZZ7BVZHZP",
+          "slug": "root-beer",
+          "name": "Root Beer",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "ZSP93BYN722AJ",
+          "slug": "bouteille-deau",
+          "name": "Bouteille d’eau",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "XRXGQ3J8K9M0W",
+          "slug": "cream-soda",
+          "name": "Cream Soda",
+          "price": 250,
+          "available": true
+        },
+        {
+          "id": "JMH7C6538E4ZW",
+          "slug": "ginger-ale",
+          "name": "Ginger Ale",
+          "price": 250,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "3QY9F5VJ8QFNP",
+      "name": "TRIO — PETITE FRITE + BREUVAGE",
+      "min": 0,
+      "max": 1,
+      "modifiers": [
+        {
+          "id": "R0A834JV33TCG",
+          "slug": "petite-frite-root-beer",
+          "name": "PETITE FRITE + ROOT BEER",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "WNXSM5JYMY3KM",
+          "slug": "petite-frite-coca-cola-coke",
+          "name": "PETITE FRITE + COCA-COLA / COKE",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "Q7HG1E28JMTAE",
+          "slug": "petite-frite-7up",
+          "name": "PETITE FRITE + 7UP",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "49ATXMDJX8E2C",
+          "slug": "petite-frite-bouteille-deau",
+          "name": "PETITE FRITE + BOUTEILLE D’EAU",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "WDHDZ17CQYZFE",
+          "slug": "petite-frite-ginger-ale",
+          "name": "PETITE FRITE + GINGER ALE",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "8S0YTVP2DKNCA",
+          "slug": "petite-frite-orange-crush",
+          "name": "PETITE FRITE + ORANGE CRUSH",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "BA2T8KPFJBA4R",
+          "slug": "petite-frite-pepsi",
+          "name": "PETITE FRITE + PEPSI",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "DMBGM0TH2T3FW",
+          "slug": "petite-frite-diet-pepsi",
+          "name": "PETITE FRITE + DIET PEPSI",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "PMCXPWMN9JJX0",
+          "slug": "petite-frite-cream-soda",
+          "name": "PETITE FRITE + CREAM SODA",
+          "price": 500,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "2YBFPPWQHNCZR",
+      "name": "4 breuvages inclus",
+      "min": 1,
+      "max": 4,
+      "modifiers": [
+        {
+          "id": "XEBYGE3K1SCQT",
+          "slug": "pepsi",
+          "name": "PEPSI",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "JG010NFTQGW0Y",
+          "slug": "7up",
+          "name": "7UP",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "PGJD0JKTC0BGT",
+          "slug": "diet-pepsi",
+          "name": "DIET PEPSI",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "4QH2EQ5ADP3N2",
+          "slug": "coke",
+          "name": "COKE",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "CT77DD3ZMZP78",
+          "slug": "crush-orange",
+          "name": "CRUSH ORANGE",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "P4YB72A4QBT7R",
+          "slug": "crush-raisin",
+          "name": "CRUSH RAISIN",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "79MZJ9VGKKK1W",
+          "slug": "bouteille-d-eau",
+          "name": "BOUTEILLE D'EAU",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "XHR4KWZ7M837T",
+          "slug": "root-beer",
+          "name": "ROOT BEER",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "B1WGMVQ2B33KG",
+          "slug": "diet-coke",
+          "name": "DIET COKE",
+          "price": 0,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "DSKEY0CSPKJSJ",
+      "name": "Accompagnements suggérés",
+      "min": 0,
+      "max": 5,
+      "modifiers": [
+        {
+          "id": "ANC5942V23VSE",
+          "slug": "poutine-steak",
+          "name": "Poutine Steak",
+          "price": 900,
+          "available": true
+        },
+        {
+          "id": "8SQMF40GBX1F4",
+          "slug": "poutine-classique",
+          "name": "Poutine classique",
+          "price": 699,
+          "available": true
+        },
+        {
+          "id": "CFPV0BHRH7BA4",
+          "slug": "empanadas",
+          "name": "Empanadas",
+          "price": 450,
+          "available": true
+        },
+        {
+          "id": "KK3NQA7M9J5QT",
+          "slug": "samoussa-2-mcx",
+          "name": "Samoussa (2 MCX)",
+          "price": 500,
+          "available": true
+        },
+        {
+          "id": "X13T4E2JVWJQT",
+          "slug": "poutine-shish-taouk",
+          "name": "Poutine Shish Taouk",
+          "price": 925,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "BG1047G35EAVP",
+      "name": "Breuvages suggérés",
+      "min": 0,
+      "max": 5,
+      "modifiers": [
+        {
+          "id": "6J8BAQWBA4N3J",
+          "slug": "slush",
+          "name": "Slush",
+          "price": 342,
+          "available": true
+        },
+        {
+          "id": "W4DANEMVJG58Y",
+          "slug": "root-beer",
+          "name": "Root Beer",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "KK7V0BCM5JWY4",
+          "slug": "pepsi",
+          "name": "Pepsi",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "BF4GP4A35Z8HJ",
+          "slug": "diet-pepsi",
+          "name": "Diet Pepsi",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "KZBXEYQRMZTXR",
+          "slug": "orange-crush",
+          "name": "Orange Crush",
+          "price": 300,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "H2MHYQ35DKGCW",
+      "name": "Desserts suggérés",
+      "min": 0,
+      "max": 5,
+      "modifiers": [
+        {
+          "id": "2JG561G9NYEA0",
+          "slug": "gateau-nutella",
+          "name": "Gâteau Nutella",
+          "price": 799,
+          "available": true
+        },
+        {
+          "id": "B5RMREYTARM1C",
+          "slug": "rondelles-doignon",
+          "name": "Rondelles d’oignon",
+          "price": 599,
+          "available": true
+        },
+        {
+          "id": "J69BGT5QEJ27A",
+          "slug": "gateau-citron",
+          "name": "Gâteau Citron",
+          "price": 799,
+          "available": true
+        },
+        {
+          "id": "F7WHMX8NFTPEG",
+          "slug": "gateau-skor",
+          "name": "Gâteau Skor",
+          "price": 799,
+          "available": true
+        },
+        {
+          "id": "RJ1Z182E09RNG",
+          "slug": "gaufre",
+          "name": "Gaufre",
+          "price": 963,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "DERFQQSGS4SK6",
+      "name": "Extra breuvages",
+      "min": 0,
+      "max": 11,
+      "modifiers": [
+        {
+          "id": "RGP8JBYQ376KR",
+          "slug": "pepsi",
+          "name": "PEPSI",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "S22NQP1QW85S2",
+          "slug": "diet-pepsi",
+          "name": "DIET PEPSI",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "PB8PRBNDE3VPG",
+          "slug": "7up",
+          "name": "7UP",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "XH30MVCZCXVNY",
+          "slug": "crush-cream-soda",
+          "name": "CRUSH CREAM SODA",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "AE92A9YVESTVY",
+          "slug": "crush-orange",
+          "name": "CRUSH ORANGE",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "9SS6QQ5NWC4FP",
+          "slug": "crush-raisin",
+          "name": "CRUSH RAISIN",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "VP7YJWXPCKJGG",
+          "slug": "root-beer",
+          "name": "ROOT BEER",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "E0VZ8DB592GXY",
+          "slug": "ginger-ale",
+          "name": "GINGER ALE",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "MA8GDH1JRX0AY",
+          "slug": "coca-cola",
+          "name": "COCA COLA",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "25SBDRKNMJ8V8",
+          "slug": "diet-coke",
+          "name": "DIET COKE",
+          "price": 300,
+          "available": true
+        },
+        {
+          "id": "NDQFZPAW34TVJ",
+          "slug": "bouteille-d-eau",
+          "name": "BOUTEILLE D'EAU",
+          "price": 300,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "PHM7GRQTSRGAR",
+      "name": "Extra sauces",
+      "min": 0,
+      "max": 2,
+      "modifiers": [
+        {
+          "id": "SA6MY0BV3GNFG",
+          "slug": "extra-salsa",
+          "name": "Extra salsa",
+          "price": 125,
+          "available": true
+        },
+        {
+          "id": "QP43H4SG0NQZA",
+          "slug": "extra-creme-sure",
+          "name": "Extra crème sûre",
+          "price": 125,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "T5CV37PHXR2SC",
+      "name": "Garnitures incluses",
+      "min": 1,
+      "max": 4,
+      "modifiers": [
+        {
+          "id": "XZ6YDSFFAFAGY",
+          "slug": "aucune-garniture",
+          "name": "Aucune garniture",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "8H8ZMRHMTCBNG",
+          "slug": "laitue",
+          "name": "Laitue",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "472JX10KR9KW2",
+          "slug": "tomate",
+          "name": "Tomate",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "GGBAH4E69Z6PW",
+          "slug": "oignons",
+          "name": "Oignons",
+          "price": 0,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "TJA963V3WWKAR",
+      "name": "Garnitures incluses (pita / mexicain)",
+      "min": 0,
+      "max": 8,
+      "modifiers": [
+        {
+          "id": "K3EQQ1PGC3K0P",
+          "slug": "aucune-garniture",
+          "name": "Aucune garniture",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "X0V4VTTMYW6R8",
+          "slug": "poivrons-verts",
+          "name": "Poivrons Verts",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "NA98YZ78T0N0W",
+          "slug": "poivrons-rouges",
+          "name": "Poivrons Rouges",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "RJRV5VTGQ2J3R",
+          "slug": "piment-fort",
+          "name": "Piment Fort",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "H449S22520RPJ",
+          "slug": "oignon",
+          "name": "Oignon",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "6W6ACGFES5GXE",
+          "slug": "olives-noires",
+          "name": "Olives Noires",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "276V5KV2603KW",
+          "slug": "olives-vertes",
+          "name": "Olives Vertes",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "CBJ46DDZPGF50",
+          "slug": "tomate",
+          "name": "Tomate",
+          "price": 0,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "N3C7C0C4376MM",
+      "name": "NOMBRE",
+      "min": 1,
+      "max": 1,
+      "modifiers": [
+        {
+          "id": "EW8E0569EH5CW",
+          "slug": "1-tacos",
+          "name": "1 TACOS",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "KCT7TDAPGYYB4",
+          "slug": "3-tacos",
+          "name": "3 TACOS",
+          "price": 750,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "1Y5KHW7HFBRTJ",
+      "name": "Sauce incluse",
+      "min": 1,
+      "max": 2,
+      "modifiers": [
+        {
+          "id": "X08HDM38RXPYE",
+          "slug": "aucune-sauce",
+          "name": "Aucune sauce",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "5R39HJ3JE4AX8",
+          "slug": "salsa",
+          "name": "Salsa",
+          "price": 0,
+          "available": true
+        },
+        {
+          "id": "QVXT3KV2W9AC4",
+          "slug": "creme-sure",
+          "name": "Crème sûre",
+          "price": 0,
+          "available": true
+        }
+      ]
+    }
+  ]
+}
