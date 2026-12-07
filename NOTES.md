@@ -46,3 +46,6 @@ Runs 47829797650 (6c8feef) et 47829812482 (1b8b01d) terminés success. Build con
 
 ### 2026-12-07 — Test navigateur 10:11
 Artefact 16063313290 téléchargé. Chromium réel via Playwright, viewport 390x844, HTML injecté avec set_content après blocage file://. Sept groupes présents; sélection vide refusée, minimums acceptés, message espagnol correct, aucune exception JS, largeur 390. Test local uniquement, persistance langue et checkout LIVE non certifiés. Aucun envoi Clover. Drive non sollicité, autorisation en attente. Objet final demandé désormais TERMINÉ — TACOMONTREAL. Aucun courriel envoyé.
+
+### 2026-12-07 — 10:25
+315f6c1 : module pur checkout_quote.py, validation serveur des IDs, disponibilité, prix v3, limites et majoration. Non connecté à API, non testé. Documentation PPP confirme Hosted Checkout requis, pas de transfert panier vers Clover Online Ordering. Aucun ordre réel, SMTP/PostgreSQL non prouvés, 18/198 inchangé. Drive non sollicité. Aucun courriel final.
