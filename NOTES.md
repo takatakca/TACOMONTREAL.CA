@@ -22,3 +22,6 @@ CSV Drive 1jDQf9i4erWyX4yM9uu-VOdl9gaTbcJWI lu : 198 lignes produits, 24 référ
 
 ### 2026-12-07 — Rapprochement Clover v3
 Source Drive clover-import-2-menu-po-poulet-v3.xlsx, ID 1TFxZ6e1STsdkwZpFL3kSZqFNeP2KIkp6, onglet articles, lignes 1121–1257 : 17 prix fixes mexicains retrouvés. Quesadillas bœuf 13,33 et haricots noirs 12,33 diffèrent des bases implicites Merchant. Commits a7bfaec (prix en cents) et ac034cc (calcul et affichage). Prix hors variantes et extras. Reste 181 lignes Merchant à rapprocher, variantes à contrôler, build Python non exécuté, LIVE non vérifié, journal Drive non écrit, autres chantiers ouverts. Aucun courriel final.
+
+### 2026-12-07 — CI build
+Workflow site-build.yml créé (67dd0c6), exécute python3 tools/build.py et conserve index.html comme artefact. État observé des runs : []. HTML non encore enregistré, LIVE non certifié. 181 références, variantes, photos, SMTP/PostgreSQL, inscription, Loi 25, concurrence, commandes et journal Drive restent ouverts. Aucun courriel final.
