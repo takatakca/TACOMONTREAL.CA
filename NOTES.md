@@ -70,3 +70,6 @@ NOTES.md, docs/PRODUCTION_HANDOFF.md et fiche maître Drive relus. Relève prêt
 
 ### 2026-12-07 — 16:35
 Notes GitHub, handoff et fiche maître Drive relus. Audit JS réel des 18 articles data/menu.json : 36/36 calculs pickup/delivery conformes, zéro écart. Snapshot Clover PPP item MT73HS8BAH52C confirme description sans quantité de tacos; correction de la mention non sourcée 12 tacos par description source, commit 26c3e02c5224ee01dfc854ac30b39884b520bafc. CI et LIVE non vérifiés pour ce commit. 18/198 prix inchangé; 180 références à rapprocher. Aucun nouvel essai navigateur ni transfert; action utilisateur Work/Codex avec Coolify et Muse requise. Aucun paiement, SMTP/PostgreSQL LIVE ou déploiement certifié. Aucun courriel final.
+
+### 2026-12-07 — 17:10
+GitHub et fiche maître Drive relus. CI push confirmée via GitHub Actions : ba439608 run 47926321886 completed/success, 26c3e02c run 47926284330 completed/success. Build seulement, pas de preuve LIVE. Transfert Work/Codex non déclenchable depuis ce Chat : utilisateur doit ouvrir environnement autorisé Coolify/Muse et exécuter docs/PRODUCTION_HANDOFF.md. Aucun nouvel essai navigateur, aucune transaction ni SMTP/PostgreSQL LIVE. 18/198 prix, 180 références restantes. Aucun courriel final.
