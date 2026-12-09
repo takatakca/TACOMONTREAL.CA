@@ -11,9 +11,20 @@ import { getDiscountedItems } from "@/lib/promotions";
 import { localizedDescription, localizedName } from "@/lib/search";
 import { orderSearch } from "@/lib/order-links";
 import { canonicalUrl } from "@/config/site";
+import { useBrand } from "@/context/brand";
+import { BrandStorePage } from "@/components/franchise/brand-store";
+import { FranchiseShell } from "@/components/franchise/franchise-shell";
+import { currentOrigin, currentBrand } from "@/lib/brand/current";
+import { brandSeo } from "@/lib/brand/facts";
 
 export const Route = createFileRoute("/offers")({
-  head: () => ({
+  head: () => {
+    const brand = currentBrand();
+    if (brand.id !== "ppp") {
+      const seo = brandSeo(brand);
+      return { meta: [{ title: `${seo.title} — Offers` }, { name: "description", content: seo.description }, { property: "og:title", content: `${seo.title} — Offers` }, { property: "og:description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/offers") }] };
+    }
+    return ({
     meta: [
       { title: "Offers & Deals | PPP Pizzeria NDG Montréal" },
       {
@@ -31,13 +42,16 @@ export const Route = createFileRoute("/offers")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/offers") }],
-  }),
+  });
   component: OffersPage,
 });
 
 function OffersPage() {
+  const brand = useBrand();
   const { lang, locationId, t } = usePPP();
   const deals = getDiscountedItems(locationId);
+
+  if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   return (
     <div className="min-h-dvh bg-background pb-20 lg:pb-0">
