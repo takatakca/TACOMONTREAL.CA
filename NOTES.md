@@ -46,3 +46,25 @@
 **Statut : NON FINALISÉ.** Aucun courriel TERMINÉ envoyé.
 
 — ChatGPT / Taktak, 2026-12-09 13:14 EST
+## 2026-12-09 17:23 EST — Rebranding franchise Taco (ChatGPT)
+
+**Avant.** Relecture fraîche de `NOTES.md` sur `taktak/site-v1`, `BLOCAGES.md` sur `main`, fiche maître Taco Drive et journal de reprise Drive. Point de départ demandé : commit documentaire `2b3d1307`; branche `taktak/site-v1`. Aucun contrôle Chromium rejoué (21 assertions déjà certifiées sur la vitrine statique, sans rapport avec le présent code TanStack).
+
+**Faits code vérifiés avant modification.** `PPPHeader` et `PPPFooter` détectent déjà le contexte de marque; le logo et le pied de page sont dynamiques pour les franchises. La page d'accueil racine sert `BrandStorePage` aux marques autres que PPP. En revanche, la route `/menu` rendait l'interface PPP générique; `/offers`, `/rewards`, `/contact` et `/order` contenaient du contenu/metadata PPP, y compris un panier partagé risquant de présenter le menu PPP à Taco.
+
+**Modifications effectuées sur `taktak/site-v1`.**
+- `src/config/brands.ts`: nom public du domaine Taco changé de « Taco Mexican » à « Taco Montréal »; noms historiques « Taco Mexicano » et « Taco Mexican » conservés comme alias; description FR/EN alignée sur Taco Montréal.
+- `src/routes/menu.tsx`: les domaines franchise rendent désormais `BrandStorePage` dans `FranchiseShell`, avec métadonnées SEO dynamiques; le rendu du menu PPP reste réservé à PPP.
+- `src/routes/offers.tsx`, `src/routes/rewards.tsx`, `src/routes/contact.tsx`: sur un domaine franchise, ces routes n'exposent plus les offres, récompenses ou coordonnées PPP; elles rendent la page magasin propre à la marque avec metadata dynamique.
+- `src/routes/order.tsx`: le parcours de commande PPP et son panier ne sont plus présentés aux franchises; en attendant la validation du checkout Taco, la route affiche le storefront Taco plutôt que le panier PPP. Aucun paiement ou commande n'a été lancé.
+- Le logo de franchise est le pictogramme texte généré à partir de la marque; aucun logo officiel Canva n'a été reçu/validé dans cette session.
+
+**Vérification.** Relecture GitHub des fichiers modifiés confirmée. Le garde-fou de la route `/order` est placé après les hooks React. Aucun run CI n'est associé aux nouveaux commits et aucun environnement local n'a été exécuté depuis ce connecteur : tests Vitest, typecheck, build et navigateur restent NON CERTIFIÉS pour ces changements. Les 21 assertions Chromium du commit 09b6c017 ne sont pas réutilisées comme preuve de cette branche.
+
+**Non fait / blocages.** Ce rebranding couvre les principales routes commerciales et le shell commun, mais n'est pas une certification de toutes les routes secondaires; balayage complet PPP dans `src` et revue exhaustive restent nécessaires. Inscription réelle, PostgreSQL, SMTP, catalogue v3 complet, photos Canva, Clover Hosted Checkout, webhooks, DoorDash, Uber Eats, droits Loi 25 et production LIVE restent ouverts. Accès Coolify/Contabo et ticket 16240531435 non vérifiés. Les prix ne doivent venir que du catalogue maître v3. NDG et Saint-Léonard seulement; Hochelaga exclu.
+
+**Prochain geste exact.** Exécuter dans le runtime autorisé `bun install --frozen-lockfile`, `npx vitest run`, `npx tsc --noEmit`, `NITRO_PRESET=node-server npx vite build`, puis audit visuel des routes `/`, `/menu`, `/offers`, `/rewards`, `/contact`, `/order` sous `tacomontreal.ca`. Corriger les échecs avant d'étendre le rebranding aux routes secondaires et d'implémenter l'inscription réelle.
+
+**Statut : NON FINALISÉ.** Aucun déploiement, paiement, commande réelle ou courriel TERMINÉ. Aucun envoi externe.
+
+— ChatGPT / Taktak, 2026-12-09 17:23 EST
