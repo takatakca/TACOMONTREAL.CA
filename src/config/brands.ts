@@ -1252,7 +1252,8 @@ export const BRANDS: Brand[] = [
   {
     id: "tacomontreal",
     domain: "tacomontreal.ca",
-    name: "Taco Mexican",
+    name: "Taco Montréal",
+    alternateNames: ["Taco Mexicano", "Taco Mexican"],
     icon: "taco",
     primary: "#b0251c",
     accent: "#ffd23f",
@@ -1282,8 +1283,8 @@ export const BRANDS: Brand[] = [
     seoDish: { fr: "tacos, burritos et nachos", en: "tacos, burritos and nachos" },
     hook: { en: ["Craving", "tacos?"], fr: ["Envie de", "tacos ?"] },
     description: {
-      fr: `Taco Mexican prépare tacos, burritos, quesadillas et nachos au poulet, au steak, au bœuf ou aux haricots noirs, ${KITCHENS_FR}.`,
-      en: `Taco Mexican makes tacos, burritos, quesadillas and nachos with chicken, steak, beef or black beans, ${KITCHENS_EN}.`,
+      fr: `Taco Montréal prépare tacos, burritos, quesadillas et nachos au poulet, au steak, au bœuf ou aux haricots noirs, ${KITCHENS_FR}.`,
+      en: `Taco Montréal makes tacos, burritos, quesadillas and nachos with chicken, steak, beef or black beans, ${KITCHENS_EN}.`,
     },
     about: {
       fr: [
