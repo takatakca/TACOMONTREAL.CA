@@ -21,7 +21,6 @@ import { BrandStorePage } from "@/components/franchise/brand-store";
 import { FranchiseShell } from "@/components/franchise/franchise-shell";
 import { currentOrigin, currentBrand } from "@/lib/brand/current";
 import { brandSeo } from "@/lib/brand/facts";
-import type { Brand } from "@/config/brands";
 
 export const Route = createFileRoute("/menu")({
   head: () => {
