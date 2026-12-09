@@ -18,6 +18,11 @@ import { useVoiceSearch } from "@/hooks/use-voice-search";
 import type { MenuItem } from "@/data/menu";
 import { pppBusiness } from "@/config/business";
 import { canonicalUrl } from "@/config/site";
+import { useBrand } from "@/context/brand";
+import { BrandStorePage } from "@/components/franchise/brand-store";
+import { FranchiseShell } from "@/components/franchise/franchise-shell";
+import { currentOrigin, currentBrand } from "@/lib/brand/current";
+import { brandSeo } from "@/lib/brand/facts";
 
 export const Route = createFileRoute("/order")({
   validateSearch: (
@@ -27,7 +32,10 @@ export const Route = createFileRoute("/order")({
       typeof search[key] === "string" && search[key] ? (search[key] as string) : undefined;
     return { category: pick("category"), item: pick("item"), q: pick("q") };
   },
-  head: () => ({
+  head: () => {
+    const brand = currentBrand();
+    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Order` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/order") }] }; }
+    return ({
     meta: [
       { title: "Order Online | PPP Pizzeria NDG — Pickup & Delivery" },
       {
@@ -46,11 +54,12 @@ export const Route = createFileRoute("/order")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/order") }],
-  }),
+  });
   component: OrderPage,
 });
 
 function OrderPage() {
+  const brand = useBrand();
   const { locationId, mode, setMode, lang, t, openLocationSheet, openCart, cart } = usePPP();
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/order" });
@@ -65,6 +74,8 @@ function OrderPage() {
   const [deliveryAddress, setDeliveryAddress] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const totals = cartTotals(cart);
+
+  if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   /* Deep links: /order?item=… opens the item, /order?category=… jumps to it. */
   useEffect(() => {
