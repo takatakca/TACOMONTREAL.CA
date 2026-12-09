@@ -75,7 +75,6 @@ function OrderPage() {
   const inputRef = useRef<HTMLInputElement>(null);
   const totals = cartTotals(cart);
 
-  if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   /* Deep links: /order?item=… opens the item, /order?category=… jumps to it. */
   useEffect(() => {
@@ -114,6 +113,7 @@ function OrderPage() {
   const activeName = categories.find((c) => c.id === activeCategory);
   const popular = useMemo(() => menuRepository.getPopularItems(locationId, 10), [locationId]);
 
+  if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
   return (
     <div className="min-h-dvh bg-background pb-28 lg:pb-0">
       <PPPHeader />
