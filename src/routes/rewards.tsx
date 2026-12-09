@@ -35,7 +35,7 @@ export const Route = createFileRoute("/rewards")({
       { name: "twitter:card", content: "summary" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/rewards") }],
-  });
+  },
   component: RewardsPage,
 });
 
