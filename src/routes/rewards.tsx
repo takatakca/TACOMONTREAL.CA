@@ -7,9 +7,17 @@ import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
 import { canonicalUrl } from "@/config/site";
+import { useBrand } from "@/context/brand";
+import { BrandStorePage } from "@/components/franchise/brand-store";
+import { FranchiseShell } from "@/components/franchise/franchise-shell";
+import { currentOrigin, currentBrand } from "@/lib/brand/current";
+import { brandSeo } from "@/lib/brand/facts";
 
 export const Route = createFileRoute("/rewards")({
-  head: () => ({
+  head: () => {
+    const brand = currentBrand();
+    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Rewards` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/rewards") }] }; }
+    return ({
     meta: [
       { title: "PPP Rewards | PPP Pizzeria Montréal" },
       {
@@ -27,12 +35,14 @@ export const Route = createFileRoute("/rewards")({
       { name: "twitter:card", content: "summary" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/rewards") }],
-  }),
+  });
   component: RewardsPage,
 });
 
 function RewardsPage() {
+  const brand = useBrand();
   const { t } = usePPP();
+  if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   return (
     <div className="min-h-dvh bg-background pb-20 lg:pb-0">
