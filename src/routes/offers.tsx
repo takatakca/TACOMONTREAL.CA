@@ -42,7 +42,7 @@ export const Route = createFileRoute("/offers")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/offers") }],
-  });
+  },
   component: OffersPage,
 });
 
