@@ -11,9 +11,17 @@ import { usePPP } from "@/context/ppp-store";
 import { locationSocial, restaurantLocations } from "@/config/locations";
 import { CallbackSheet } from "@/components/support/callback-sheet";
 import { canonicalUrl } from "@/config/site";
+import { useBrand } from "@/context/brand";
+import { BrandStorePage } from "@/components/franchise/brand-store";
+import { FranchiseShell } from "@/components/franchise/franchise-shell";
+import { currentOrigin, currentBrand } from "@/lib/brand/current";
+import { brandSeo } from "@/lib/brand/facts";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
+  head: () => {
+    const brand = currentBrand();
+    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Contact` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/contact") }] }; }
+    return ({
     meta: [
       { title: "Contact | PPP Pizzeria Montréal" },
       {
@@ -30,7 +38,7 @@ export const Route = createFileRoute("/contact")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/contact") }],
-  }),
+  });
   component: ContactPage,
 });
 
@@ -41,6 +49,7 @@ type GeneralTopic = "brand" | "franchise" | "careers" | "press";
 const LEGACY_OWNER_EMAIL = "on2go.ca@gmail.com";
 
 function ContactPage() {
+  const brand = useBrand();
   const { t } = usePPP();
   const [topic, setTopic] = useState<Topic>("location");
   const [locSlug, setLocSlug] = useState(restaurantLocations[0]!.slug);
@@ -48,6 +57,7 @@ function ContactPage() {
 
   const location = restaurantLocations.find((l) => l.slug === locSlug) ?? restaurantLocations[0]!;
   const social = locationSocial(location);
+  if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   const generalLabels: Record<GeneralTopic, { en: string; fr: string }> = {
     brand: { en: "General question", fr: "Question générale" },
