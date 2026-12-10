@@ -1,3 +1,6 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
+import { currentOrigin } from "@/lib/brand/current";
 import { useState } from "react";
 import { useBrand } from "@/context/brand";
 import { currentBrandId } from "@/lib/brand/current";
@@ -15,7 +18,7 @@ import { canonicalUrl } from "@/config/site";
 import { PPPLogo } from "@/components/brand/ppp-logo";
 
 export const Route = createFileRoute("/gift-cards")({
-  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Cartes-cadeaux" }, { name: "description", content: "Cartes-cadeaux non disponibles actuellement." }, { name: "robots", content: "noindex" }] }) : ({
+  head: () => currentBrandId() === "tacomontreal" ? tacoAnnexHead("gift", currentOrigin()) : ({
     meta: [
       { title: "PPP Gift Cards | Notre-Dame-de-Grâce, Montréal" },
       {
@@ -40,7 +43,7 @@ const AMOUNTS = [25, 50, 75, 100, 150];
 
 function GiftCards() {
   const brand = useBrand();
-  if (brand.id === "tacomontreal") return <main className="p-8"><h1>Taco Montréal — Cartes-cadeaux</h1><p>Cartes-cadeaux non disponibles actuellement. Gift cards are not currently available. Las tarjetas de regalo no están disponibles actualmente.</p><a href="/">Taco Montréal</a></main>;
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="gift" />;
   return <PPPGiftCards />;
 }
 
