@@ -1,4 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useBrand } from "@/context/brand";
+import { currentBrandId } from "@/lib/brand/current";
+import { KITCHENS, brandPhone, hoursText } from "@/config/brands";
 import { MapPin } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -11,7 +14,7 @@ import { canOrder, comingSoonLocations, openLocations, pastLocations } from "@/c
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/locations/")({
-  head: () => ({
+  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Succursales NDG et Saint-Léonard" }, { name: "description", content: "Adresses et horaires des deux succursales Taco Montréal." }], links: [{ rel: "canonical", href: canonicalUrl("/locations") }] }) : ({
     meta: [
       { title: "PPP Pizzeria Locations | Montréal & Area" },
       {
@@ -34,6 +37,12 @@ export const Route = createFileRoute("/locations/")({
 });
 
 function LocationsPage() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") return <main className="mx-auto max-w-3xl p-8"><h1>Taco Montréal — Succursales / Locations / Sucursales</h1><ul className="grid gap-4">{brand.kitchens.map(({ kitchen }) => { const k = KITCHENS[kitchen]; return <li key={kitchen}><h2>{k.labelFr}</h2><p>{k.street}, {k.city}, {k.postalCode}</p><p>{hoursText(k, "fr")}</p></li>; })}</ul><p><a href={`tel:${brandPhone(brand).e164}`}>{brandPhone(brand).display}</a></p><Link to="/">Taco Montréal</Link></main>;
+  return <PPPLocationsPage />;
+}
+
+function PPPLocationsPage() {
   const { t } = usePPP();
 
   return (
