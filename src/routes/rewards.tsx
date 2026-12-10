@@ -1,3 +1,5 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -16,7 +18,9 @@ import { brandSeo } from "@/lib/brand/facts";
 export const Route = createFileRoute("/rewards")({
   head: () => {
     const brand = currentBrand();
-    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Rewards` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/rewards") }] }; }
+    if (brand.id === "tacomontreal") return tacoAnnexHead("rewards", currentOrigin());
+    if (brand.id === "tacomontreal") return <TacoAnnexPage page="rewards" />;
+  if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Rewards` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/rewards") }] }; }
     return {
     meta: [
       { title: "PPP Rewards | PPP Pizzeria Montréal" },
