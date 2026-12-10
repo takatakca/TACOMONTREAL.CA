@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
+import { createFileRoute, redirect, Link } from "@tanstack/react-router";
 import { Phone, Receipt, Search } from "lucide-react";
 import { usePPP } from "@/context/ppp-store";
 import { restaurantLocations } from "@/config/locations";
@@ -7,6 +8,9 @@ import { canonicalUrl } from "@/config/site";
 import { listMyOrders, type OrderView } from "@/lib/orders/orders.functions";
 
 export const Route = createFileRoute("/support/order")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/support", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "Order help | PPP Pizzeria Montréal" },
