@@ -35,7 +35,7 @@ export const Route = createFileRoute("/phone-order")({
   component: PhoneOrderPage,
 });
 
-function PhoneOrderPage() {
+export function PhoneOrderPage() {
   const brand = useBrand();
   if (brand.id === "tacomontreal") {
     const phone = brandPhone(brand);
