@@ -10,7 +10,7 @@ Périmètre : restaurant mexicain rapide, offre tacos / burritos / bols / nachos
 - Exemples visibles : 3 tacos birria au bœuf à 23,95 $; burritos vedettes environ 18,95–20,95 $; quesadilla 19,95 $; nachos au guacamole 21,95 $.
 - Offre mise en avant : birria, barbacoa, cochinita pibil / al pastor selon les articles, options de garniture distinctes et plats mexicains variés.
 
-Source publique consultée : [Arriba Burrito — Uber Eats Canada (français)](https://apple-maps-app-clip.failover.ubereats.com/ca-fr/store/arriba-burrito/D25mIAbwQ0KJ7fbIyH49qg) et [Uber Eats Canada (anglais)](https://testauth.failover.ubereats.com/ca/store/arriba-burrito/D25mIAbwQ0KJ7fbIyH49qg). Les pages ne sont pas accessibles à l'outil de vérification après la recherche; utiliser ces valeurs comme photographie de la fiche publique datée, pas comme disponibilité garantie.
+Source publique consultée : [Arriba Burrito — Uber Eats Canada](https://www.ubereats.com/ca/store/arriba-burrito/D25mIAbwQ0KJ7fbIyH49qg). Les pages ne sont pas accessibles à l'outil de vérification après la recherche; utiliser ces valeurs comme photographie de la fiche publique datée, pas comme disponibilité garantie.
 
 ## Lecture utile pour Taco
 
