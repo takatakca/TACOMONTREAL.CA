@@ -8,7 +8,16 @@ import { Route as DoorDash } from "@/routes/api/public/webhooks/doordash";
 import { Route as Provider } from "@/routes/api/public/webhooks/provider";
 import { Route as Uber } from "@/routes/api/public/webhooks/uber";
 
+import { Route as CloverMenu } from "@/routes/api/public/clover-menu";
+
 describe("Taco tenant isolation", () => {
+  it("blocks shared Clover inventory on Taco even with forwarded PPP host", async () => {
+    const options = CloverMenu.options as unknown as {server: {handlers: {GET: (args: {request: Request}) => Promise<Response>}}};
+    const response = await options.server.handlers.GET({request: new Request("https://tacomontreal.ca/api/public/clover-menu", {headers: {"x-forwarded-host":"pppmtl.com"}})});
+    expect(response.status).toBe(503);
+    expect(response.headers.get("cache-control")).toBe("no-store");
+    expect(await response.text()).toBe("Live Clover menu unavailable");
+  });
   it("rejects a valid PPP admin cookie on Taco even with forwarded PPP host", () => {
     const signing = "test-signing-secret-at-least-32-characters";
     vi.stubEnv("PPP_ADMIN_ACCESS_TOKEN", "test-access-secret-at-least-32-characters");
