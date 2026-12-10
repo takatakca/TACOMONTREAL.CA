@@ -161,7 +161,7 @@ function OrderButtons({
   return (
     <div className="flex flex-wrap items-center gap-2">
       {/* Clover online ordering first: pickup at the NDG kitchen only. */}
-      {hasNdg && (
+      {hasNdg && brand.id !== "tacomontreal" && (
         <a
           href={primary.external ? primary.url : "/order"}
           {...(primary.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
@@ -204,11 +204,12 @@ export function BrandStorePage({ brand, origin }: { brand: Brand; origin: string
   const { t, lang } = usePPP();
   const [active, setActive] = useState<MenuItem | null>(null);
   const l = lang === "fr" ? "fr" : "en";
-  const banner = bannerItem(brand);
+  const tacoPending = brand.id === "tacomontreal";
+  const banner = tacoPending ? null : bannerItem(brand);
   const kitchens = brand.kitchens.map((k) => KITCHENS[k.kitchen]);
   const phone = brandPhone(brand);
   const hasNdg = brand.kitchens.some((k) => k.kitchen === "ndg");
-  const rails = brand.menu.map((rail, i) => ({
+  const rails = (tacoPending ? [] : brand.menu).map((rail, i) => ({
     rail,
     id: `section-${i + 1}`,
     items: railItems(rail),
@@ -263,6 +264,7 @@ export function BrandStorePage({ brand, origin }: { brand: Brand; origin: string
         </div>
       </section>
 
+      {tacoPending && <p className="mx-auto max-w-6xl px-4 py-6">{t("Menu and prices are being verified. Contact us for availability.", "Le menu et les prix sont en cours de vérification. Contactez-nous pour connaître les disponibilités.", "El menú y los precios se están verificando. Contáctanos para consultar la disponibilidad.")}</p>}
       {rails.length > 0 && (
         <nav
           aria-label={t("Menu sections", "Sections du menu")}
@@ -417,9 +419,9 @@ export function BrandStorePage({ brand, origin }: { brand: Brand; origin: string
         </section>
       </div>
 
-      <SameKitchen brand={brand} />
+      {!tacoPending && <SameKitchen brand={brand} />}
 
-      <ItemSheet
+      {!tacoPending && <ItemSheet
         item={active}
         onClose={() => setActive(null)}
         onSelectItem={setActive}
@@ -435,8 +437,8 @@ export function BrandStorePage({ brand, origin }: { brand: Brand; origin: string
                 label: phone.display,
               },
             })}
-      />
-      <CartBar />
+      />}
+      {!tacoPending && <CartBar />}
     </div>
   );
 }
