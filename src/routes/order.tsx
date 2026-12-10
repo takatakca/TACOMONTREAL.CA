@@ -35,7 +35,7 @@ export const Route = createFileRoute("/order")({
   head: () => {
     const brand = currentBrand();
     if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Order` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/order") }] }; }
-    return ({
+    return {
     meta: [
       { title: "Order Online | PPP Pizzeria NDG — Pickup & Delivery" },
       {
@@ -54,7 +54,8 @@ export const Route = createFileRoute("/order")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/order") }],
-  });
+    };
+  },
   component: OrderPage,
 });
 
