@@ -147,3 +147,7 @@ GitHub/Drive relus. CI 48581351782 FAILURE définitif. 07824689 corrige scripts/
 
 ## 2026-12-10 10:40 EST — Tests registre photo
 GitHub/Drive relus. CI 48581968237 et 48582017482 FAILURE définitifs; logs premier 315 PASS,1 FAIL,14 SKIP, photo K199BVVZJ3WEP uniquement. e54deca7 extrait registeredPhotoIds, 9c5da92b l'utilise dans photos.ts, 926c20b2 ajoute deux tests préservation paires existantes et refus paires incomplètes/IDs inconnus. CI nouvelle tête à certifier. Aucun nouvel export PNG officiel disponible; pas de conversion ni intégration, test photo conservé. 17/18 photos, 613/919 modificateurs, 306 candidats en attente Matt sans sollicitation. Prochain geste: certifier tests registre, obtenir export authentifié, inspecter et convertir, vérifier registre réel et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
+
+
+## 2026-12-10 — Certification tests registre
+GitHub/Drive relus. CI 48583294622 et 48583353431 FAILURE définitifs. Logs tête aa6d03a9: photo-registry.test.ts 2/2 PASS, 317 PASS,1 FAIL,14 SKIP, install/typecheck/Nitro PASS; unique échec K199BVVZJ3WEP photo. Aucun export PNG officiel nouveau, aucune conversion/intégration. Registre testé sur fixtures, conservation réelle après import non certifiée. 613/919, 306 candidats en attente Matt sans sollicitation. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. Prochain geste uniquement avec nouvelle source: export officiel Canva, inspection, conversion et CI. NON FINALISÉ.
