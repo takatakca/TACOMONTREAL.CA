@@ -1283,8 +1283,8 @@ export const BRANDS: Brand[] = [
     seoDish: { fr: "tacos, burritos et nachos", en: "tacos, burritos and nachos" },
     hook: { en: ["Craving", "tacos?"], fr: ["Envie de", "tacos ?"] },
     description: {
-      fr: `Taco Montréal prépare tacos, burritos, quesadillas et nachos au poulet, au steak, au bœuf ou aux haricots noirs, ${KITCHENS_FR}.`,
-      en: `Taco Montréal makes tacos, burritos, quesadillas and nachos with chicken, steak, beef or black beans, ${KITCHENS_EN}.`,
+      fr: `Taco Montréal prépare tacos, burritos, quesadillas et nachos au poulet, au steak, au bœuf ou aux haricots noirs, à NDG et à Saint-Léonard.`,
+      en: `Taco Montréal makes tacos, burritos, quesadillas and nachos with chicken, steak, beef or black beans, in NDG and Saint-Léonard.`,
     },
     about: {
       fr: [
@@ -1342,7 +1342,7 @@ export const BRANDS: Brand[] = [
         },
       ],
       [{ platform: "doordash", store: "33597179", live: false, note: "inactive (POS outage)" }],
-    ),
+    ).filter((k) => k.kitchen !== "hochelaga"),
     phone: null,
     email: "tacomontreal.ca@gmail.com",
   },
