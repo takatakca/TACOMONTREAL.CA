@@ -19,6 +19,7 @@ import {
   type Kitchen,
   type KitchenId,
 } from "@/config/brands";
+import { tacoPublicFacts, tacoPublicCopy } from "@/lib/brand/taco-public";
 import { cloverItemMap } from "@/config/clover-item-map";
 import { menuRepository } from "@/lib/menu-repository";
 import type { MenuItem } from "@/data/menu";
@@ -223,6 +224,10 @@ export const AREA_SERVED: Record<KitchenId, string[]> = {
 
 /** One factual paragraph: real restaurant, addresses, hours, phone, dishes. */
 export function factualAbout(brand: Brand, lang: "fr" | "en"): string {
+  if (brand.id === "tacomontreal") {
+    const facts = tacoPublicFacts(brand, lang);
+    return [facts.description, ...facts.locations.map(k => `${k.label}: ${k.address}, ${k.hours}.`), `${lang === "fr" ? "Téléphone" : "Phone"}: ${facts.phone.display}.`, tacoPublicCopy[lang].pending].join(" ");
+  }
   const kitchens = brand.kitchens.map((k) => KITCHENS[k.kitchen]);
   const phone = brandPhone(brand).display;
   const dishes = brandItems(brand)
@@ -263,7 +268,7 @@ export function llmsTxt(brand: Brand): string {
   lines.push(`# ${brand.name}`, "");
   lines.push(`> ${brand.description.fr}`, "");
   lines.push(
-    `Type : restaurant fast food (${brand.seoDish.fr}) · ${hasDelivery(brand) ? "livraison et cueillette" : "pour emporter"} · ${lateText(brand, "fr")} · ${kitchenNames(brand, "fr")}, Montréal.`,
+    `Type : restaurant fast food (${brand.seoDish.fr}) · ${brand.id === "tacomontreal" ? "services et disponibilités en vérification" : hasDelivery(brand) ? "livraison et cueillette" : "pour emporter"} · ${lateText(brand, "fr")} · ${kitchenNames(brand, "fr")}, Montréal.`,
     "",
     `Mots-clés : ${brandKeywords(brand).join(", ")}.`,
     "",
@@ -281,7 +286,8 @@ export function llmsTxt(brand: Brand): string {
     );
   }
   if (brand.id === "tacomontreal") {
-    lines.push("", "## Commande", "Commande en ligne temporairement indisponible. Catalogue et tarifs en vérification.", `- Téléphone : ${phone.display}`, `- Accueil : ${origin}/`);
+    const es = tacoPublicFacts(brand, "es");
+    lines.push("", "Español: " + es.description + " " + tacoPublicCopy.es.pending, "", "## Commande", "Commande en ligne temporairement indisponible. Catalogue et tarifs en vérification.", `- Téléphone : ${phone.display}`, `- Accueil : ${origin}/`, `- Succursales : ${origin}/locations`, `- Assistance : ${origin}/support`, `- Contact : ${origin}/contact`);
     return `${lines.join("\n")}\n`;
   }
   lines.push("", "## Commander");
