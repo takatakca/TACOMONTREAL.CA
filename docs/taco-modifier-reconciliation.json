@@ -218,7 +218,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -229,7 +237,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -240,7 +256,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -251,7 +275,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -262,7 +294,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -273,7 +313,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -284,7 +332,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -295,7 +351,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -306,7 +370,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -317,7 +389,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -328,7 +408,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -339,7 +427,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -350,7 +446,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -361,7 +465,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -372,7 +484,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -383,7 +503,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -394,7 +522,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -405,7 +541,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-steak",
@@ -864,7 +1008,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -875,7 +1027,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -886,7 +1046,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -897,7 +1065,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -908,7 +1084,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -919,7 +1103,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -930,7 +1122,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -941,7 +1141,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -952,7 +1160,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -963,7 +1179,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -974,7 +1198,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -985,7 +1217,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -996,7 +1236,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -1007,7 +1255,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -1018,7 +1274,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -1029,7 +1293,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -1040,7 +1312,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -1051,7 +1331,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-steak",
@@ -1753,7 +2041,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1764,7 +2060,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1775,7 +2079,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1786,7 +2098,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1797,7 +2117,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1808,7 +2136,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1819,7 +2155,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1830,7 +2174,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1841,7 +2193,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1852,7 +2212,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1863,7 +2231,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1874,7 +2250,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1885,7 +2269,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1896,7 +2288,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1907,7 +2307,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1918,7 +2326,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1929,7 +2345,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -1940,7 +2364,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-boeuf-viande-hache",
@@ -2674,7 +3106,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2685,7 +3125,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2696,7 +3144,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2707,7 +3163,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2718,7 +3182,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2729,7 +3201,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2740,7 +3220,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2751,7 +3239,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2762,7 +3258,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2773,7 +3277,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2784,7 +3296,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2795,7 +3315,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2806,7 +3334,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2817,7 +3353,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2828,7 +3372,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2839,7 +3391,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2850,7 +3410,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -2861,7 +3429,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-buf",
@@ -3595,7 +4171,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3606,7 +4190,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3617,7 +4209,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3628,7 +4228,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3639,7 +4247,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3650,7 +4266,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3661,7 +4285,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3672,7 +4304,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3683,7 +4323,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3694,7 +4342,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3705,7 +4361,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3716,7 +4380,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3727,7 +4399,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3738,7 +4418,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3749,7 +4437,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3760,7 +4456,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3771,7 +4475,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -3782,7 +4494,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-poulet",
@@ -4516,7 +5236,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4527,7 +5255,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4538,7 +5274,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4549,7 +5293,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4560,7 +5312,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4571,7 +5331,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4582,7 +5350,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4593,7 +5369,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4604,7 +5388,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4615,7 +5407,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4626,7 +5426,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4637,7 +5445,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4648,7 +5464,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4659,7 +5483,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4670,7 +5502,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4681,7 +5521,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4692,7 +5540,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -4703,7 +5559,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-buf",
@@ -5162,7 +6026,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5173,7 +6045,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5184,7 +6064,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5195,7 +6083,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5206,7 +6102,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5217,7 +6121,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5228,7 +6140,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5239,7 +6159,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5250,7 +6178,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5261,7 +6197,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5272,7 +6216,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5283,7 +6235,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5294,7 +6254,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5305,7 +6273,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5316,7 +6292,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5327,7 +6311,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5338,7 +6330,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5349,7 +6349,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-poulet",
@@ -5814,7 +6822,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5825,7 +6841,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5836,7 +6860,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5847,7 +6879,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5858,7 +6898,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5869,7 +6917,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5880,7 +6936,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5891,7 +6955,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5902,7 +6974,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5913,7 +6993,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5924,7 +7012,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5935,7 +7031,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5946,7 +7050,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5957,7 +7069,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5968,7 +7088,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5979,7 +7107,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -5990,7 +7126,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -6001,7 +7145,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-haricots-noir",
@@ -6665,7 +7817,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6676,7 +7836,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6687,7 +7855,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6698,7 +7874,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6709,7 +7893,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6720,7 +7912,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6731,7 +7931,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6742,7 +7950,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6753,7 +7969,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6764,7 +7988,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6775,7 +8007,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6786,7 +8026,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6797,7 +8045,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6808,7 +8064,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6819,7 +8083,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6830,7 +8102,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6841,7 +8121,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -6852,7 +8140,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-poulet",
@@ -7554,7 +8850,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7565,7 +8869,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7576,7 +8888,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7587,7 +8907,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7598,7 +8926,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7609,7 +8945,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7620,7 +8964,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7631,7 +8983,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7642,7 +9002,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7653,7 +9021,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7664,7 +9040,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7675,7 +9059,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7686,7 +9078,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7697,7 +9097,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7708,7 +9116,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7719,7 +9135,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7730,7 +9154,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -7741,7 +9173,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "tacos-steak",
@@ -8475,7 +9915,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8486,7 +9934,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8497,7 +9953,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8508,7 +9972,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8519,7 +9991,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8530,7 +10010,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8541,7 +10029,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8552,7 +10048,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8563,7 +10067,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8574,7 +10086,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8585,7 +10105,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8596,7 +10124,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8607,7 +10143,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8618,7 +10162,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8629,7 +10181,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8640,7 +10200,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8651,7 +10219,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -8662,7 +10238,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "quesadillas-haricots-noirs",
@@ -9396,7 +10980,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9407,7 +10999,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9418,7 +11018,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9429,7 +11037,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9440,7 +11056,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9451,7 +11075,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9462,7 +11094,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9473,7 +11113,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9484,7 +11132,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9495,7 +11151,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9506,7 +11170,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9517,7 +11189,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9528,7 +11208,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9539,7 +11227,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9550,7 +11246,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9561,7 +11265,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9572,7 +11284,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -9583,7 +11303,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-haricots-noirs",
@@ -10317,7 +12045,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10328,7 +12064,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10339,7 +12083,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10350,7 +12102,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10361,7 +12121,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10372,7 +12140,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10383,7 +12159,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10394,7 +12178,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10405,7 +12197,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10416,7 +12216,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10427,7 +12235,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10438,7 +12254,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10449,7 +12273,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10460,7 +12292,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10471,7 +12311,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10482,7 +12330,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10493,7 +12349,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -10504,7 +12368,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-buf",
@@ -11238,7 +13110,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11249,7 +13129,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11260,7 +13148,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11271,7 +13167,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11282,7 +13186,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11293,7 +13205,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11304,7 +13224,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11315,7 +13243,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11326,7 +13262,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11337,7 +13281,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11348,7 +13300,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11359,7 +13319,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11370,7 +13338,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11381,7 +13357,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11392,7 +13376,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11403,7 +13395,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11414,7 +13414,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -11425,7 +13433,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-poulet",
@@ -12159,7 +14175,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12170,7 +14194,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12181,7 +14213,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12192,7 +14232,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12203,7 +14251,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12214,7 +14270,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12225,7 +14289,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12236,7 +14308,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12247,7 +14327,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12258,7 +14346,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12269,7 +14365,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12280,7 +14384,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12291,7 +14403,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12302,7 +14422,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12313,7 +14441,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12324,7 +14460,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12335,7 +14479,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -12346,7 +14498,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "burritos-steak",
@@ -13080,7 +15240,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13091,7 +15259,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13102,7 +15278,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13113,7 +15297,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13124,7 +15316,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13135,7 +15335,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13146,7 +15354,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13157,7 +15373,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13168,7 +15392,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13179,7 +15411,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13190,7 +15430,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13201,7 +15449,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13212,7 +15468,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13223,7 +15487,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13234,7 +15506,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13245,7 +15525,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13256,7 +15544,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13267,7 +15563,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-haricots-noirs",
@@ -13726,7 +16030,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "BA2T8KPFJBA4R",
+        "snapshotLabel": "PETITE FRITE + PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13737,7 +16049,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "DMBGM0TH2T3FW",
+        "snapshotLabel": "PETITE FRITE + DIET PEPSI",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13748,7 +16068,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "Q7HG1E28JMTAE",
+        "snapshotLabel": "PETITE FRITE + 7UP",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13759,7 +16087,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "8S0YTVP2DKNCA",
+        "snapshotLabel": "PETITE FRITE + ORANGE CRUSH",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13770,7 +16106,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "PMCXPWMN9JJX0",
+        "snapshotLabel": "PETITE FRITE + CREAM SODA",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13781,7 +16125,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "R0A834JV33TCG",
+        "snapshotLabel": "PETITE FRITE + ROOT BEER",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13792,7 +16144,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WDHDZ17CQYZFE",
+        "snapshotLabel": "PETITE FRITE + GINGER ALE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13803,7 +16163,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "WNXSM5JYMY3KM",
+        "snapshotLabel": "PETITE FRITE + COCA-COLA / COKE",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13814,7 +16182,15 @@
       "pickupCents": 623,
       "deliveryCents": 650,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "3QY9F5VJ8QFNP",
+        "choiceId": "49ATXMDJX8E2C",
+        "snapshotLabel": "PETITE FRITE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 500,
+        "deltaCents": 42,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13825,7 +16201,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "JKTXHMJ4J9G16",
+        "snapshotLabel": "PETITE POUTINE + PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13836,7 +16220,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "XEFYH2RZH24NC",
+        "snapshotLabel": "PETITE POUTINE + DIET PEPSI",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13847,7 +16239,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "3GYS1EDCG46G4",
+        "snapshotLabel": "PETITE POUTINE + 7UP",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13858,7 +16258,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "SW2JV71SHTZVR",
+        "snapshotLabel": "PETITE POUTINE + ORANGE CRUSH",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13869,7 +16277,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "RPZD30PB5JZB2",
+        "snapshotLabel": "PETITE POUTINE + CREAM SODA",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13880,7 +16296,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "NMRV4N73GTHYE",
+        "snapshotLabel": "PETITE POUTINE + ROOT BEER",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13891,7 +16315,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "X8G26RZ1B259E",
+        "snapshotLabel": "PETITE POUTINE + GINGER ALE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13902,7 +16334,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "QVFQ22C5PYB5C",
+        "snapshotLabel": "PETITE POUTINE + COCA-COLA / COKE",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -13913,7 +16353,15 @@
       "pickupCents": 872,
       "deliveryCents": 910,
       "matches": [],
-      "status": "unresolved"
+      "status": "unresolved",
+      "candidate": {
+        "groupId": "R7GHZXQY7WSFM",
+        "choiceId": "HPVVNZ8894B2G",
+        "snapshotLabel": "PETITE POUTINE + BOUTEILLE D’EAU",
+        "snapshotPriceCents": 700,
+        "deltaCents": 58,
+        "status": "unapproved portion and price equivalence"
+      }
     },
     {
       "itemId": "nachos-fromage-en-sauce",
@@ -14787,5 +17235,6 @@
     "Boissons suggérées": "BG1047G35EAVP",
     "(Mex) Garnitures Incluses": "T5CV37PHXR2SC",
     "BOISSON INCLUS #4": "2YBFPPWQHNCZR"
-  }
+  },
+  "candidateCount": 306
 }
