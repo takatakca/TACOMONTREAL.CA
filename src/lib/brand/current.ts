@@ -16,8 +16,8 @@ import {
 export const currentHost = createIsomorphicFn()
   .server((): string => {
     try {
-      const forwarded = getRequestHeader("x-forwarded-host")?.split(",")[0]?.trim();
-      return forwarded || getRequestHeader("host") || "";
+      // Do not accept a client-supplied forwarded host as a tenant selector.
+      return getRequestHeader("host") || "";
     } catch {
       // Outside a request (build, tests): the default brand.
       return "";
