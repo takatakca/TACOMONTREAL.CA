@@ -4,7 +4,7 @@ import { BrandStorePage } from "@/components/franchise/brand-store";
 import { BRANDS, brandOrigin, getBrand, type Brand } from "@/config/brands";
 import { brandJsonLd } from "@/lib/brand/schema";
 import { brandSeo } from "@/lib/brand/facts";
-import { currentOrigin } from "@/lib/brand/current";
+import { currentOrigin, currentBrandId } from "@/lib/brand/current";
 
 function findBrand(id: string): Brand | undefined {
   return BRANDS.find((b) => b.id === id && b.id !== "ppp");
@@ -16,6 +16,10 @@ function findBrand(id: string): Brand | undefined {
  */
 export const Route = createFileRoute("/marques/$brandId")({
   beforeLoad: ({ params }) => {
+    // Never render another brand inside the pending Taco storefront.
+    if (currentBrandId() === "tacomontreal" && params.brandId !== "tacomontreal") {
+      throw notFound();
+    }
     if (params.brandId === "ppp") {
       throw redirect({ href: brandOrigin(getBrand("ppp")) + "/", statusCode: 301 });
     }
