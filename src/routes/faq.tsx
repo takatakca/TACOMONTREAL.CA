@@ -1,6 +1,8 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
+import { currentOrigin } from "@/lib/brand/current";
 import { currentBrandId } from "@/lib/brand/current";
 import { useBrand } from "@/context/brand";
-import { KITCHENS } from "@/config/brands";
 import { createFileRoute } from "@tanstack/react-router";
 import { MessageCircleQuestion } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
@@ -14,7 +16,7 @@ import { usePPP } from "@/context/ppp-store";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/faq")({
-  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — FAQ" }, { name: "description", content: "Renseignements vérifiés sur les succursales et services Taco Montréal." }], links: [{ rel: "canonical", href: canonicalUrl("/faq") }] }) : ({
+  head: () => currentBrandId() === "tacomontreal" ? tacoAnnexHead("faq", currentOrigin()) : ({
     meta: [
       { title: "FAQ | PPP Pizzeria Montréal" },
       {
@@ -37,7 +39,7 @@ export const Route = createFileRoute("/faq")({
 
 export function FaqPage() {
   const brand = useBrand();
-  if (brand.id === "tacomontreal") return <main className="mx-auto max-w-3xl p-8"><h1>Taco Montréal — FAQ</h1><h2>Succursales / Locations / Sucursales</h2><ul>{brand.kitchens.map(({ kitchen }) => { const k = KITCHENS[kitchen]; return <li key={kitchen}>{k.labelFr} — {k.street}, {k.city}</li>; })}</ul><h2>Commandes en ligne / Online orders / Pedidos en línea</h2><p>Non disponibles actuellement. Not currently available. No disponibles actualmente.</p><h2>Comptes clients / Customer accounts / Cuentas de clientes</h2><p>Non disponibles actuellement. Not currently available. No disponibles actualmente.</p><a href="/support">Assistance / Support / Ayuda</a></main>;
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="faq" />;
   return <PPPFaqPage />;
 }
 
