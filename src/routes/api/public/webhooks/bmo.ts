@@ -3,12 +3,16 @@
  *   https://pppmtl.com/api/public/webhooks/bmo   (x-api-key or Authorization = BMO_PUSH_SECRET)
  * Decryption and status handling: src/lib/payments/bmo/push.server.ts.
  */
+import { resolveBrandId } from "@/config/brands";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/api/public/webhooks/bmo")({
   server: {
     handlers: {
       POST: async ({ request }) => {
+        if (resolveBrandId(new URL(request.url).host) === "tacomontreal") {
+          return new Response("Integration unavailable", { status: 503, headers: { "cache-control": "no-store" } });
+        }
         const { handleBmoPush } = await import("@/lib/payments/bmo/push.server");
         return handleBmoPush(request);
       },
