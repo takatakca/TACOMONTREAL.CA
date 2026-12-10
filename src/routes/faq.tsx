@@ -1,3 +1,6 @@
+import { currentBrandId } from "@/lib/brand/current";
+import { useBrand } from "@/context/brand";
+import { KITCHENS } from "@/config/brands";
 import { createFileRoute } from "@tanstack/react-router";
 import { MessageCircleQuestion } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
@@ -11,7 +14,7 @@ import { usePPP } from "@/context/ppp-store";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/faq")({
-  head: () => ({
+  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — FAQ" }, { name: "description", content: "Renseignements vérifiés sur les succursales et services Taco Montréal." }], links: [{ rel: "canonical", href: canonicalUrl("/faq") }] }) : ({
     meta: [
       { title: "FAQ | PPP Pizzeria Montréal" },
       {
@@ -33,6 +36,12 @@ export const Route = createFileRoute("/faq")({
 });
 
 function FaqPage() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") return <main className="mx-auto max-w-3xl p-8"><h1>Taco Montréal — FAQ</h1><h2>Succursales / Locations / Sucursales</h2><ul>{brand.kitchens.map(({ kitchen }) => { const k = KITCHENS[kitchen]; return <li key={kitchen}>{k.labelFr} — {k.street}, {k.city}</li>; })}</ul><h2>Commandes en ligne / Online orders / Pedidos en línea</h2><p>Non disponibles actuellement. Not currently available. No disponibles actualmente.</p><h2>Comptes clients / Customer accounts / Cuentas de clientes</h2><p>Non disponibles actuellement. Not currently available. No disponibles actualmente.</p><a href="/support">Assistance / Support / Ayuda</a></main>;
+  return <PPPFaqPage />;
+}
+
+function PPPFaqPage() {
   const { t } = usePPP();
   return (
     <div className="min-h-screen bg-background pb-16 lg:pb-0">
