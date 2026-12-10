@@ -40,7 +40,7 @@ import type { Brand } from "@/config/brands";
 /** Home of a franchise domain: the brand's store page, its schema.org and its own canonical address. */
 function franchiseHomeHead(brand: Brand) {
   const { title, description } = brandSeo(brand);
-  const image = itemForClover(brand.heroItems[0] ?? "")?.image;
+  const image = brand.id === "tacomontreal" ? undefined : itemForClover(brand.heroItems[0] ?? "")?.image;
   return {
     meta: [
       { title },
