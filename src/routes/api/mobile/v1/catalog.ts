@@ -3,11 +3,15 @@
  * See src/lib/mobile/mobile-api.server.ts and mobile/README.md.
  */
 import { createFileRoute } from "@tanstack/react-router";
+import { resolveBrandId } from "@/config/brands";
 
 export const Route = createFileRoute("/api/mobile/v1/catalog")({
   server: {
     handlers: {
       GET: async ({ request }) => {
+        if (resolveBrandId(new URL(request.url).host) === "tacomontreal") {
+          return Response.json({ ok: false, error: "provider_unavailable" }, { status: 503, headers: { "Cache-Control": "no-store" } });
+        }
         const { mobileCatalog, requestOrigin } = await import("@/lib/mobile/mobile-api.server");
         const { orderAccessConfigured } = await import("@/lib/security/order-access.server");
         const { interacRequestsEnabled } = await import("@/lib/payments/interac-config.server");
