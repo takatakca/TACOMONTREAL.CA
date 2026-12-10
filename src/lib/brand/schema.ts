@@ -61,6 +61,7 @@ export function brandJsonLd(brand: Brand) {
     .filter((i): i is MenuItem => i !== null && Boolean(i.image))
     .map((i) => abs(origin, i.image));
   const order = primaryOrderUrl(origin);
+  const pending = brand.id === "tacomontreal";
 
   const restaurants = brand.kitchens.map(({ kitchen: id, googleCid }) => {
     const k = KITCHENS[id];
@@ -74,7 +75,7 @@ export function brandJsonLd(brand: Brand) {
       keywords: brandKeywords(brand).join(", "),
       url: `${origin}/`,
       telephone: phone.e164,
-      ...(heroImages.length ? { image: heroImages } : {}),
+      ...(!pending && heroImages.length ? { image: heroImages } : {}),
       servesCuisine: ["Fast food", ...brand.cuisine.fr],
       areaServed: AREA_SERVED[id].map((name) => ({ "@type": "Place", name })),
       priceRange: "$",
@@ -99,12 +100,12 @@ export function brandJsonLd(brand: Brand) {
             ],
           }
         : {}),
-      hasMenu: { "@id": `${origin}/#menu` },
+      ...(!pending ? { hasMenu: { "@id": `${origin}/#menu` } } : {}),
       acceptsReservations: false,
       ...(googleCid ? { hasMap: googleMapsUrl(googleCid) } : {}),
       sameAs: [...(googleCid ? [googleMapsUrl(googleCid)] : []), ...links],
       // Clover online ordering is pickup at NDG only.
-      potentialAction: [...(id === "ndg" ? [order.url] : []), ...links].map((target) => ({
+      potentialAction: (pending ? [] : [...(id === "ndg" ? [order.url] : []), ...links]).map((target) => ({
         "@type": "OrderAction",
         target: { "@type": "EntryPoint", urlTemplate: target },
         deliveryMethod: ["http://purl.org/goodrelations/v1#DeliveryModePickUp"],
@@ -138,7 +139,7 @@ export function brandJsonLd(brand: Brand) {
     inLanguage: ["fr-CA", "en-CA"],
   };
 
-  return { "@context": "https://schema.org", "@graph": [website, ...restaurants, menu] };
+  return { "@context": "https://schema.org", "@graph": [website, ...restaurants, ...(pending ? [] : [menu])] };
 }
 
 /** The all-brands page: one list of the restaurants of a kitchen. */
