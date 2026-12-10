@@ -167,3 +167,7 @@ GitHub/Drive relus. CI 48587302866 FAILURE définitif. Aucun nouvel accès expor
 
 ## 2026-12-10 — Certification périmètre succursales
 GitHub/Drive relus. CI 48588543691 tête 68be85c6 FAILURE définitif, test exclusion Hochelaga PASS, 319 PASS/1 FAIL/14 SKIP, install/typecheck/Nitro PASS; unique échec photo K199BVVZJ3WEP. Aucun nouveau PNG officiel inspectable. Documentation Canva confirme export depuis éditeur authentifié Partager > Télécharger > PNG, page 1; aucun achat autorisé. Aucun changement code requis pour cette CI hors photo. 17/18 photos, 613/919 modificateurs, 306 candidats en attente. Prochaine reprise uniquement avec export officiel ou accès authentifié nouveau, inspection puis WebP et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
+
+
+## 2026-12-10 11:32 EST — API catalogue public
+GitHub/Drive relus. CI 48592432176 FAILURE définitif. Nouvelle tentative Browser list_tabs refus contexte originel, PNG non obtenu. Correctif API /api/public/clover-menu: Taco retourne 503 no-store avant import fournisseur, évite exposition inventaire partagé non certifié. Autres marques inchangées; CI à certifier, test négatif dédié à ajouter. Route gift-cards contient encore PPP, prochain chantier indépendant. 17/18 photos, 613/919 modificateurs, 306 en attente Matt. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
