@@ -1,7 +1,7 @@
 {
   "source": "main:data/menu.json",
   "sourceBlob": "b7f26531e205cf4956baaf914bb0631508b60c09",
-  "status": "review-only; not fresh workbook verification or live merchant certification",
+  "status": "source base prices reviewed; modifier source extracted; no live certification or publication",
   "items": [
     {
       "id": "nachos-steak",
@@ -10,7 +10,17 @@
       "pickupPriceCents": 1839,
       "deliveryPriceCents": 1919,
       "cloverItemId": "NRZZ3XN458F8E",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1139,
+      "masterModifierGroups": [
+        "Garnitures incluses (pita / mexicain)",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "quesadillas-steak",
@@ -19,7 +29,20 @@
       "pickupPriceCents": 1494,
       "deliveryPriceCents": 1559,
       "cloverItemId": "7EF6BC6506X2A",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1130,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "tacos-boeuf-viande-hache",
@@ -28,7 +51,21 @@
       "pickupPriceCents": 493,
       "deliveryPriceCents": 515,
       "cloverItemId": "K199BVVZJ3WEP",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1145,
+      "masterModifierGroups": [
+        "NOMBRE",
+        "(Mex) Garnitures Incluses",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "quesadillas-buf",
@@ -37,7 +74,20 @@
       "pickupPriceCents": 1533,
       "deliveryPriceCents": 1600,
       "cloverItemId": "XN2YG06BHX63W",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1155,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "quesadillas-poulet",
@@ -46,7 +96,20 @@
       "pickupPriceCents": 1494,
       "deliveryPriceCents": 1559,
       "cloverItemId": "G9ZZ2BG8P5J7P",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1121,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "nachos-buf",
@@ -55,7 +118,17 @@
       "pickupPriceCents": 1724,
       "deliveryPriceCents": 1799,
       "cloverItemId": "43W3XWAZ78VKA",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1164,
+      "masterModifierGroups": [
+        "Garnitures incluses (pita / mexicain)",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "nachos-poulet",
@@ -64,7 +137,17 @@
       "pickupPriceCents": 1839,
       "deliveryPriceCents": 1919,
       "cloverItemId": "DAZQFAT9RX7DY",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1170,
+      "masterModifierGroups": [
+        "Garnitures incluses (pita / mexicain)",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "tacos-haricots-noir",
@@ -73,7 +156,21 @@
       "pickupPriceCents": 447,
       "deliveryPriceCents": 467,
       "cloverItemId": "9VT50FXQ4RFA6",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1176,
+      "masterModifierGroups": [
+        "NOMBRE",
+        "(Mex) Garnitures Incluses",
+        "SAUCE INCLUS (MEXICAIN)",
+        "(Mex) Extra Sauces",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "tacos-poulet",
@@ -82,7 +179,21 @@
       "pickupPriceCents": 551,
       "deliveryPriceCents": 575,
       "cloverItemId": "JDE3K8K9ETDB2",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1186,
+      "masterModifierGroups": [
+        "NOMBRE",
+        "(Mex) Garnitures Incluses",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "tacos-steak",
@@ -91,7 +202,21 @@
       "pickupPriceCents": 551,
       "deliveryPriceCents": 575,
       "cloverItemId": "CC2JG7EYN9QTG",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1196,
+      "masterModifierGroups": [
+        "NOMBRE",
+        "(Mex) Garnitures Incluses",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "quesadillas-haricots-noirs",
@@ -100,7 +225,20 @@
       "pickupPriceCents": 1418,
       "deliveryPriceCents": 1480,
       "cloverItemId": "TQ3WPBPYVFH20",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1206,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "burritos-haricots-noirs",
@@ -109,7 +247,20 @@
       "pickupPriceCents": 976,
       "deliveryPriceCents": 1019,
       "cloverItemId": "CSH40D9HQ784J",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1215,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "burritos-buf",
@@ -118,7 +269,20 @@
       "pickupPriceCents": 1091,
       "deliveryPriceCents": 1139,
       "cloverItemId": "D7D8QVXBP0HSJ",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1224,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "burritos-poulet",
@@ -127,7 +291,20 @@
       "pickupPriceCents": 1149,
       "deliveryPriceCents": 1199,
       "cloverItemId": "TJFWSWFXW2XDP",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1233,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "burritos-steak",
@@ -136,7 +313,20 @@
       "pickupPriceCents": 1149,
       "deliveryPriceCents": 1199,
       "cloverItemId": "Q8T19M23HZB8P",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1242,
+      "masterModifierGroups": [
+        "SAUCE INCLUS (MEXICAIN)",
+        "Garnitures incluses (pita / mexicain)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "nachos-haricots-noirs",
@@ -145,7 +335,17 @@
       "pickupPriceCents": 1321,
       "deliveryPriceCents": 1379,
       "cloverItemId": "PSV66A91RNA7E",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1251,
+      "masterModifierGroups": [
+        "Garnitures incluses (pita / mexicain)",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "nachos-fromage-en-sauce",
@@ -154,7 +354,17 @@
       "pickupPriceCents": 1149,
       "deliveryPriceCents": 1199,
       "cloverItemId": "HY7370H42A8PJ",
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 1257,
+      "masterModifierGroups": [
+        "Garnitures incluses (pita / mexicain)",
+        "SAUCE INCLUS (MEXICAIN)",
+        "Trio — Frite + Breuvage",
+        "Combo — Poutine classique + Breuvage",
+        "(Mex) Extra Sauces",
+        "BOISSON EXTRA"
+      ],
+      "masterBaseVerified": true
     },
     {
       "id": "tacos-trio-familiale",
@@ -172,7 +382,393 @@
         "T5CV37PHXR2SC",
         "1Y5KHW7HFBRTJ"
       ],
-      "cloverMappingSource": "src/config/clover-item-map.ts"
+      "cloverMappingSource": "src/config/clover-item-map.ts",
+      "masterRowIndex": 234,
+      "masterModifierGroups": [
+        "(Mex) Garnitures Incluses",
+        "SAUCE INCLUS (MEXICAIN)",
+        "BOISSON INCLUS #4",
+        "(Mex) Extra Sauces",
+        "Accompagnements suggérés",
+        "Boissons suggérées",
+        "Desserts suggérés"
+      ],
+      "masterBaseVerified": true
     }
-  ]
+  ],
+  "masterFileId": "1TFxZ6e1STsdkwZpFL3kSZqFNeP2KIkp6",
+  "masterModifierGroups": {
+    "Accompagnements suggérés": {
+      "rowIndex": 27,
+      "min": "",
+      "max": "",
+      "choices": [
+        {
+          "name": "Poutine Steak",
+          "priceCents": 900
+        },
+        {
+          "name": "Poutine classique",
+          "priceCents": 699
+        },
+        {
+          "name": "Empanadas",
+          "priceCents": 450
+        },
+        {
+          "name": "Samoussa (2 MCX)",
+          "priceCents": 500
+        },
+        {
+          "name": "Poutine Shish Taouk",
+          "priceCents": 925
+        }
+      ]
+    },
+    "Boissons suggérées": {
+      "rowIndex": 32,
+      "min": "",
+      "max": "",
+      "choices": [
+        {
+          "name": "Slush",
+          "priceCents": 342
+        },
+        {
+          "name": "Root Beer",
+          "priceCents": 300
+        },
+        {
+          "name": "Pepsi",
+          "priceCents": 300
+        },
+        {
+          "name": "Diet Pepsi",
+          "priceCents": 300
+        },
+        {
+          "name": "Orange Crush",
+          "priceCents": 300
+        }
+      ]
+    },
+    "Desserts suggérés": {
+      "rowIndex": 37,
+      "min": "",
+      "max": "",
+      "choices": [
+        {
+          "name": "Gâteau Nutella",
+          "priceCents": 799
+        },
+        {
+          "name": "Rondelles d’oignon",
+          "priceCents": 599
+        },
+        {
+          "name": "Gâteau Citron",
+          "priceCents": 799
+        },
+        {
+          "name": "Gâteau Skor",
+          "priceCents": 799
+        },
+        {
+          "name": "Gaufre",
+          "priceCents": 963
+        }
+      ]
+    },
+    "(Mex) Garnitures Incluses": {
+      "rowIndex": 369,
+      "min": "1",
+      "max": "4",
+      "choices": [
+        {
+          "name": "Aucune garniture",
+          "priceCents": 0
+        },
+        {
+          "name": "Laitue",
+          "priceCents": 0
+        },
+        {
+          "name": "Tomate",
+          "priceCents": 0
+        },
+        {
+          "name": "Oignons",
+          "priceCents": 0
+        }
+      ]
+    },
+    "SAUCE INCLUS (MEXICAIN)": {
+      "rowIndex": 373,
+      "min": "1",
+      "max": "2",
+      "choices": [
+        {
+          "name": "Aucune sauce",
+          "priceCents": 0
+        },
+        {
+          "name": "Salsa",
+          "priceCents": 0
+        },
+        {
+          "name": "Crème sûre",
+          "priceCents": 0
+        }
+      ]
+    },
+    "BOISSON INCLUS #4": {
+      "rowIndex": 376,
+      "min": "1",
+      "max": "4",
+      "choices": [
+        {
+          "name": "PEPSI",
+          "priceCents": 0
+        },
+        {
+          "name": "7UP",
+          "priceCents": 0
+        },
+        {
+          "name": "DIET PEPSI",
+          "priceCents": 0
+        },
+        {
+          "name": "COKE",
+          "priceCents": 0
+        },
+        {
+          "name": "CRUSH ORANGE",
+          "priceCents": 0
+        },
+        {
+          "name": "CRUSH RAISIN",
+          "priceCents": 0
+        },
+        {
+          "name": "BOUTEILLE D'EAU",
+          "priceCents": 0
+        },
+        {
+          "name": "ROOT BEER",
+          "priceCents": 0
+        },
+        {
+          "name": "DIET COKE",
+          "priceCents": 0
+        }
+      ]
+    },
+    "(Mex) Extra Sauces": {
+      "rowIndex": 385,
+      "min": "",
+      "max": "",
+      "choices": [
+        {
+          "name": "Extra salsa",
+          "priceCents": 125
+        },
+        {
+          "name": "Extra crème sûre",
+          "priceCents": 125
+        }
+      ]
+    },
+    "BOISSON EXTRA": {
+      "rowIndex": 477,
+      "min": "",
+      "max": "11",
+      "choices": [
+        {
+          "name": "PEPSI",
+          "priceCents": 300
+        },
+        {
+          "name": "DIET PEPSI",
+          "priceCents": 300
+        },
+        {
+          "name": "7UP",
+          "priceCents": 300
+        },
+        {
+          "name": "CRUSH CREAM SODA",
+          "priceCents": 300
+        },
+        {
+          "name": "CRUSH ORANGE",
+          "priceCents": 300
+        },
+        {
+          "name": "CRUSH RAISIN",
+          "priceCents": 300
+        },
+        {
+          "name": "ROOT BEER",
+          "priceCents": 300
+        },
+        {
+          "name": "GINGER ALE",
+          "priceCents": 300
+        },
+        {
+          "name": "COCA COLA",
+          "priceCents": 300
+        },
+        {
+          "name": "DIET COKE",
+          "priceCents": 300
+        },
+        {
+          "name": "BOUTEILLE D'EAU",
+          "priceCents": 300
+        }
+      ]
+    },
+    "Trio — Frite + Breuvage": {
+      "rowIndex": 700,
+      "min": "",
+      "max": "1",
+      "choices": [
+        {
+          "name": "Frites + Pepsi",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Diet Pepsi",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + 7UP",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Orange Crush",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Cream Soda",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Root Beer",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Ginger Ale",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Coca-Cola / Coke",
+          "priceCents": 542
+        },
+        {
+          "name": "Frites + Bouteille d’eau",
+          "priceCents": 542
+        }
+      ]
+    },
+    "Combo — Poutine classique + Breuvage": {
+      "rowIndex": 709,
+      "min": "",
+      "max": "1",
+      "choices": [
+        {
+          "name": "Poutine classique + Pepsi",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Diet Pepsi",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + 7UP",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Orange Crush",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Cream Soda",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Root Beer",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Ginger Ale",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Coca-Cola / Coke",
+          "priceCents": 758
+        },
+        {
+          "name": "Poutine classique + Bouteille d’eau",
+          "priceCents": 758
+        }
+      ]
+    },
+    "Garnitures incluses (pita / mexicain)": {
+      "rowIndex": 788,
+      "min": "",
+      "max": "",
+      "choices": [
+        {
+          "name": "Aucune garniture",
+          "priceCents": 0
+        },
+        {
+          "name": "Poivrons Verts",
+          "priceCents": 0
+        },
+        {
+          "name": "Poivrons Rouges",
+          "priceCents": 0
+        },
+        {
+          "name": "Piment Fort",
+          "priceCents": 0
+        },
+        {
+          "name": "Oignon",
+          "priceCents": 0
+        },
+        {
+          "name": "Olives Noires",
+          "priceCents": 0
+        },
+        {
+          "name": "Olives Vertes",
+          "priceCents": 0
+        },
+        {
+          "name": "Tomate",
+          "priceCents": 0
+        }
+      ]
+    },
+    "NOMBRE": {
+      "rowIndex": 829,
+      "min": "1",
+      "max": "1",
+      "choices": [
+        {
+          "name": "1 TACOS",
+          "priceCents": 0
+        },
+        {
+          "name": "3 TACOS",
+          "priceCents": 750
+        }
+      ]
+    }
+  }
 }
