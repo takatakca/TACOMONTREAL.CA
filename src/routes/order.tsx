@@ -1,3 +1,5 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { Bike, Mic, Phone, Search, ShoppingBag, X } from "lucide-react";
@@ -34,7 +36,9 @@ export const Route = createFileRoute("/order")({
   },
   head: () => {
     const brand = currentBrand();
-    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Order` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/order") }] }; }
+    if (brand.id === "tacomontreal") return tacoAnnexHead("checkout", currentOrigin(), "/order");
+    if (brand.id === "tacomontreal") return <TacoAnnexPage page="checkout" />;
+  if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Order` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/order") }] }; }
     return {
     meta: [
       { title: "Order Online | PPP Pizzeria NDG — Pickup & Delivery" },
