@@ -1,4 +1,7 @@
 import { useRef } from "react";
+import { useBrand } from "@/context/brand";
+import { brandPhone } from "@/config/brands";
+import { currentBrandId } from "@/lib/brand/current";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { LifeBuoy, MapPin, MessageCircleQuestion, Phone } from "lucide-react";
 import { AskPPP } from "@/components/support/ask-ppp";
@@ -9,7 +12,7 @@ import { restaurantLocations } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/support/")({
-  head: () => ({
+  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Assistance" }, { name: "description", content: "Coordonnées et assistance Taco Montréal." }], links: [{ rel: "canonical", href: canonicalUrl("/support") }] }) : ({
     meta: [
       { title: "Support | PPP Pizzeria Montréal" },
       {
@@ -31,6 +34,15 @@ export const Route = createFileRoute("/support/")({
 });
 
 function SupportIndexPage() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") {
+    const phone = brandPhone(brand);
+    return <main className="mx-auto max-w-3xl p-8 pt-24"><h1>Taco Montréal — Assistance / Support / Ayuda</h1><p>Le suivi en ligne n’est pas encore disponible. Online order tracking is not yet available. El seguimiento en línea aún no está disponible.</p><p><a href={`tel:${phone.e164}`}>{phone.display}</a></p><p>Pour les commandes sur une plateforme de livraison, utilisez l’assistance de cette plateforme. For marketplace orders, use the app’s support. Para pedidos de plataformas de entrega, use la ayuda de la aplicación.</p><Link to="/locations">Succursales / Locations / Sucursales</Link></main>;
+  }
+  return <PPPSupportIndexPage />;
+}
+
+function PPPSupportIndexPage() {
   const { t } = usePPP();
   const routerRef = useRef<HTMLDivElement | null>(null);
   const openLocation = restaurantLocations.find((l) => l.lifecycleStatus === "open");
