@@ -171,3 +171,7 @@ GitHub/Drive relus. CI 48588543691 tête 68be85c6 FAILURE définitif, test exclu
 
 ## 2026-12-10 11:32 EST — API catalogue public
 GitHub/Drive relus. CI 48592432176 FAILURE définitif. Nouvelle tentative Browser list_tabs refus contexte originel, PNG non obtenu. Correctif API /api/public/clover-menu: Taco retourne 503 no-store avant import fournisseur, évite exposition inventaire partagé non certifié. Autres marques inchangées; CI à certifier, test négatif dédié à ajouter. Route gift-cards contient encore PPP, prochain chantier indépendant. 17/18 photos, 613/919 modificateurs, 306 en attente Matt. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
+
+
+## 2026-12-10 — Isolation API et cartes-cadeaux
+GitHub/Drive relus. f31845f0 ajoute test GET Clover menu Taco 503/no-store même x-forwarded-host PPP. 3e137ee5 isole gift-cards Taco avec notice FR/EN/ES sans formulaire ni achat, métadonnées noindex, autres marques inchangées. CI à certifier. Aucun nouvel export Canva officiel accessible, 17/18 photos, 613/919 modificateurs, 306 candidats en attente Matt. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. Prochain geste CI exacte et export officiel si nouvelle source. NON FINALISÉ.
