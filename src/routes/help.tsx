@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -24,6 +25,9 @@ import { trackExternalOrder, trackSupportRouted } from "@/lib/analytics";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/help")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/support", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "PPP Pizzeria Help Centre | Orders, Delivery & Account" },
