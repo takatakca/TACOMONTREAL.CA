@@ -4,6 +4,11 @@ import { brandSeo, llmsTxt } from "@/lib/brand/facts";
 import { brandJsonLd } from "@/lib/brand/schema";
 const taco = BRANDS.find(b => b.id === "tacomontreal")!;
 describe("Taco pending catalogue metadata", () => {
+  it("withholds merchant links even if a historical flag changes", () => {
+    const hypothetical = { ...taco, kitchens: taco.kitchens.map(k => ({ ...k, orderLinks: k.orderLinks.map(l => ({ ...l, live: true })) })) };
+    const json = JSON.stringify(brandJsonLd(hypothetical));
+    expect(json).not.toMatch(/doordash\\.com|ubereats\\.com|clover\\.com/);
+  });
   it("does not promise online ordering or expose historical prices", () => {
     expect(brandSeo(taco).description).toContain("temporairement indisponible");
     expect(llmsTxt(taco)).not.toContain("prix en dollars canadiens");
@@ -13,5 +18,7 @@ describe("Taco pending catalogue metadata", () => {
     const json = JSON.stringify(brandJsonLd(taco));
     expect(json).not.toContain('"@type":"Offer"');
     expect(json).not.toContain('"@type":"OrderAction"');
+    expect(json).not.toContain('"priceRange"');
+    expect(json).toContain('"inLanguage":["fr-CA","en-CA","es"]');
   });
 });
