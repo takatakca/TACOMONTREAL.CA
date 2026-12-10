@@ -1,3 +1,4 @@
+import { useBrand } from "@/context/brand";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
@@ -84,6 +85,12 @@ type Problem =
   "delivery_closed" | "address" | "outside" | "name" | "phone" | "email" | "email_needed";
 
 function CheckoutPage() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") return <main className="p-8"><h1>Taco Montréal</h1><p>La commande en ligne n’est pas encore disponible. Online checkout is not yet available. Los pedidos en línea aún no están disponibles.</p><Link to="/">Taco Montréal</Link></main>;
+  return <PPPCheckoutPage />;
+}
+
+function PPPCheckoutPage() {
   const {
     cart,
     mode,
