@@ -37,8 +37,7 @@ export const Route = createFileRoute("/order")({
   head: () => {
     const brand = currentBrand();
     if (brand.id === "tacomontreal") return tacoAnnexHead("checkout", currentOrigin(), "/order");
-    if (brand.id === "tacomontreal") return <TacoAnnexPage page="checkout" />;
-  if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Order` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/order") }] }; }
+    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Order` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/order") }] }; }
     return {
     meta: [
       { title: "Order Online | PPP Pizzeria NDG — Pickup & Delivery" },
@@ -118,6 +117,7 @@ function OrderPage() {
   const activeName = categories.find((c) => c.id === activeCategory);
   const popular = useMemo(() => menuRepository.getPopularItems(locationId, 10), [locationId]);
 
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="checkout" />;
   if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
   return (
     <div className="min-h-dvh bg-background pb-28 lg:pb-0">
