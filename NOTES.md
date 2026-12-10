@@ -139,3 +139,7 @@ GitHub/Drive relus. CI 48578560118 FAILURE définitif. Canva read_design transac
 
 ## 2026-12-10 10:30 EST — Préparation intégration photo
 GitHub/Drive relus. CI 48579556266 FAILURE définitif. Recherche Drive exacte DAHL_-9YXhM / MAHL_7diZuU: 0 fichier. Aucun outil Canva export PNG disponible; aucun rendu inspecté. Script scripts/clover/photos.ts relu: sortie K199BVVZJ3WEP-1200.webp 1200x900 qualité 72 et -400.webp 400x300 qualité 70, fit cover centre. Attention script régénère toute liste photos depuis _list.tsv, ne pas l'exécuter avec une seule ligne sans préserver les 17 autres et les autres marques. Prochain geste: export PNG officiel authentifié, inspection, conversion deux fichiers, ajout ID à liste existante sans perte, CI. 613/919 validés, 306 en attente Matt, aucune décision. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
+
+
+## 2026-12-10 10:34 EST — Protection registre photos
+GitHub/Drive relus. CI 48581351782 FAILURE définitif. 07824689 corrige scripts/clover/photos.ts: registre reconstruit depuis toutes paires 1200/400 présentes sur disque et IDs snapshot, non uniquement lot importé. Pas exécuté faute PNG officiel, pas encore certifié CI; présence fichiers ne certifie pas leur contenu. Aucun nouvel export Canva accessible via outils actuels. Photo 17/18, 613/919 modificateurs, 306 candidats en attente Matt sans sollicitation. Prochain geste: obtenir PNG officiel, inspecter, convertir, vérifier registre avant/après et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
