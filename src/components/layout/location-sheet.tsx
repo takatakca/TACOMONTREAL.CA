@@ -1,5 +1,7 @@
 import { ArrowUpRight, Bell, MapPin, Phone, X } from "lucide-react";
 import { Link } from "@tanstack/react-router";
+import { useBrand } from "@/context/brand";
+import { KITCHENS } from "@/config/brands";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import {
   canOrder,
@@ -16,7 +18,16 @@ import {
 export function LocationSheet() {
   const { locationSheetOpen, closeLocationSheet, mode, setMode, t } = usePPP();
   const selected = useSelectedRestaurantLocation();
+  const brand = useBrand();
   if (!locationSheetOpen) return null;
+  if (brand.id === "tacomontreal") return (
+    <div className="fixed inset-0 z-[80] flex items-end justify-center bg-background/80 sm:items-center">
+      <div role="dialog" aria-label={brand.name} className="w-full max-w-lg bg-card p-6">
+        <div className="flex justify-between"><h2>{brand.name}</h2><button onClick={closeLocationSheet} aria-label={t("Close", "Fermer", "Cerrar")}><X className="h-5 w-5" /></button></div>
+        {brand.kitchens.map(({ kitchen }) => { const k = KITCHENS[kitchen]; return <address key={kitchen} className="mt-4 not-italic">{k.labelFr}<br />{k.street}, {k.city} {k.postalCode}</address>; })}
+      </div>
+    </div>
+  );
 
   return (
     <div className="fixed inset-0 z-[80] flex items-end justify-center bg-background/80 backdrop-blur-sm sm:items-center">
