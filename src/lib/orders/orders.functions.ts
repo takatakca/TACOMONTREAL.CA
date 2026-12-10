@@ -147,6 +147,10 @@ export const placeOrder = createServerFn({ method: "POST" })
     const { checkoutBrowserNonce, grantOrderAccess, orderAccessConfigured } =
       await import("@/lib/security/order-access.server");
     const { orderError } = await import("./errors");
+    const { currentBrandId } = await import("@/lib/brand/current");
+    if (currentBrandId() === "tacomontreal") {
+      return { ok: false, order: null, error: orderError("provider_unavailable") };
+    }
     // Without a stable signing key the customer could pay but never read a protected receipt.
     if (!orderAccessConfigured()) {
       return { ok: false, order: null, error: orderError("provider_unavailable") };
