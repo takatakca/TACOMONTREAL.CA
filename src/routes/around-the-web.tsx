@@ -1,4 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
 import { MobileOrderBar } from "@/components/layout/mobile-order-bar";
@@ -22,6 +23,9 @@ import { canonicalUrl } from "@/config/site";
 const CANONICAL = canonicalUrl("/around-the-web");
 
 export const Route = createFileRoute("/around-the-web")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/support", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "Talking About PPP — Around the Web | PPP Pizzeria Montréal" },
