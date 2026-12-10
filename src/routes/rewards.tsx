@@ -17,7 +17,7 @@ export const Route = createFileRoute("/rewards")({
   head: () => {
     const brand = currentBrand();
     if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Rewards` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/rewards") }] }; }
-    return ({
+    return {
     meta: [
       { title: "PPP Rewards | PPP Pizzeria Montréal" },
       {
@@ -35,6 +35,7 @@ export const Route = createFileRoute("/rewards")({
       { name: "twitter:card", content: "summary" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/rewards") }],
+    };
   },
   component: RewardsPage,
 });
