@@ -1,3 +1,5 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -20,7 +22,9 @@ import { brandSeo } from "@/lib/brand/facts";
 export const Route = createFileRoute("/offers")({
   head: () => {
     const brand = currentBrand();
-    if (brand.id !== "ppp") {
+    if (brand.id === "tacomontreal") return tacoAnnexHead("offers", currentOrigin());
+    if (brand.id === "tacomontreal") return <TacoAnnexPage page="offers" />;
+  if (brand.id !== "ppp") {
       const seo = brandSeo(brand);
       return { meta: [{ title: `${seo.title} — Offers` }, { name: "description", content: seo.description }, { property: "og:title", content: `${seo.title} — Offers` }, { property: "og:description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/offers") }] };
     }
