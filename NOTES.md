@@ -143,3 +143,7 @@ GitHub/Drive relus. CI 48579556266 FAILURE définitif. Recherche Drive exacte DA
 
 ## 2026-12-10 10:34 EST — Protection registre photos
 GitHub/Drive relus. CI 48581351782 FAILURE définitif. 07824689 corrige scripts/clover/photos.ts: registre reconstruit depuis toutes paires 1200/400 présentes sur disque et IDs snapshot, non uniquement lot importé. Pas exécuté faute PNG officiel, pas encore certifié CI; présence fichiers ne certifie pas leur contenu. Aucun nouvel export Canva accessible via outils actuels. Photo 17/18, 613/919 modificateurs, 306 candidats en attente Matt sans sollicitation. Prochain geste: obtenir PNG officiel, inspecter, convertir, vérifier registre avant/après et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
+
+
+## 2026-12-10 10:40 EST — Tests registre photo
+GitHub/Drive relus. CI 48581968237 et 48582017482 FAILURE définitifs; logs premier 315 PASS,1 FAIL,14 SKIP, photo K199BVVZJ3WEP uniquement. e54deca7 extrait registeredPhotoIds, 9c5da92b l'utilise dans photos.ts, 926c20b2 ajoute deux tests préservation paires existantes et refus paires incomplètes/IDs inconnus. CI nouvelle tête à certifier. Aucun nouvel export PNG officiel disponible; pas de conversion ni intégration, test photo conservé. 17/18 photos, 613/919 modificateurs, 306 candidats en attente Matt sans sollicitation. Prochain geste: certifier tests registre, obtenir export authentifié, inspecter et convertir, vérifier registre réel et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
