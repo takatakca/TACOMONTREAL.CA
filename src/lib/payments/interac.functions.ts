@@ -10,6 +10,8 @@ export type { InteracBoardRow } from "./interac.server";
 /** Offered at checkout only when switched on (INTERAC_REQUESTS_ENABLED). */
 export const getInteracOption = createServerFn({ method: "GET" }).handler(
   async (): Promise<{ available: boolean }> => {
+    const { currentBrandId } = await import("@/lib/brand/current");
+    if (currentBrandId() === "tacomontreal") return { available: false };
     const { interacRequestsEnabled } = await import("./interac-config.server");
     return { available: interacRequestsEnabled() };
   },
