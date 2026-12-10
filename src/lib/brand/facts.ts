@@ -56,6 +56,10 @@ export function brandsInKitchen(kitchen: KitchenId): Brand[] {
  * site's own order page (also paid on Clover). Only for brands that cook at NDG.
  */
 export function primaryOrderUrl(origin: string): { url: string; external: boolean } {
+  // Taco must not inherit the shared NDG Clover checkout before merchant routing is certified.
+  if (origin === brandOrigin(BRANDS.find((b) => b.id === "tacomontreal")!)) {
+    return { url: `${origin}/checkout`, external: false };
+  }
   return CLOVER_ONLINE_ORDERING_URL
     ? { url: CLOVER_ONLINE_ORDERING_URL, external: true }
     : { url: `${origin}/order`, external: false };
