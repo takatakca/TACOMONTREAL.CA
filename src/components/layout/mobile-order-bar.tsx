@@ -1,5 +1,6 @@
 import { BadgePercent, ShoppingBag, User, Utensils } from "lucide-react";
 import { Link } from "@tanstack/react-router";
+import { useBrand } from "@/context/brand";
 import { usePPP } from "@/context/ppp-store";
 
 /**
@@ -7,6 +8,16 @@ import { usePPP } from "@/context/ppp-store";
  * Nothing else floats on mobile so ordering stays the dominant target.
  */
 export function MobileOrderBar() {
+  const brand = useBrand();
+  return brand.id === "tacomontreal" ? <TacoMobileBar /> : <SharedMobileOrderBar />;
+}
+
+function TacoMobileBar() {
+  const { t } = usePPP();
+  return <nav aria-label={t("Primary", "Principal", "Principal")} className="fixed inset-x-0 bottom-0 z-[55] flex justify-around border-t border-border bg-background py-3 lg:hidden"><a href="/menu">{t("Menu", "Menu", "Menú")}</a><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a></nav>;
+}
+
+function SharedMobileOrderBar() {
   const { mode, t } = usePPP();
 
   const tabs = [
