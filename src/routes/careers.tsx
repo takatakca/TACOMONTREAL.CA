@@ -16,16 +16,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/careers")({
   head: () => ({
     meta: [
-      { title: "Careers at PPP Pizzeria | Work With PPP" },
+      { title: "Careers at Taco Mexican | Work With Taco Mexican" },
       {
         name: "description",
         content:
-          "Kitchen, counter and delivery roles at PPP Pizzeria Montréal. See what it's like to work with PPP and how to apply.",
+          "Kitchen, counter and delivery roles at Taco Mexican. See what it's like to work with Taco Mexican and how to apply.",
       },
-      { property: "og:title", content: "Careers at PPP Pizzeria" },
+      { property: "og:title", content: "Careers at Taco Mexican" },
       {
         property: "og:description",
-        content: "Work with PPP — kitchen, counter and delivery roles.",
+        content: "Work with Taco Mexican — kitchen, counter and delivery roles.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -66,8 +66,8 @@ const roles = [
   },
   {
     icon: Wrench,
-    en: { t: "Management", d: "Shift leads and store management across PPP locations." },
-    fr: { t: "Gestion", d: "Chefs de quart et gestion de commerce dans les emplacements PPP." },
+    en: { t: "Management", d: "Shift leads and store management across Taco Mexican locations." },
+    fr: { t: "Gestion", d: "Chefs de quart et gestion de commerce dans les emplacements Taco Mexican." },
   },
 ];
 
@@ -97,7 +97,7 @@ function CareersPage() {
               {t("Careers", "Carrières")}
             </p>
             <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] sm:text-8xl">
-              {t("Work with PPP", "Travaillez chez PPP")}
+              {t("Work with Taco Mexican", "Travaillez chez Taco Mexican")}
             </h1>
             <p className="mt-3 max-w-xl text-sm text-muted-foreground sm:text-base">
               {t(
@@ -139,15 +139,15 @@ function CareersPage() {
           <div className="mx-auto max-w-[70rem] px-3 py-12 sm:px-6 lg:py-16">
             <Reveal className="max-w-2xl">
               <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-                {t("Life at PPP", "La vie chez PPP")}
+                {t("Life at Taco Mexican", "La vie chez Taco Mexican")}
               </p>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
                 {t("Real kitchens, real teams", "De vraies cuisines, de vraies équipes")}
               </h2>
               <p className="mt-3 text-sm text-muted-foreground sm:text-base">
                 {t(
-                  "PPP crews cook rotisserie, pizza and poutine to order, every shift, at every location. As we open new kitchens, the same team culture goes with them.",
-                  "Les équipes PPP cuisinent rôtisserie, pizza et poutine sur commande, à chaque quart, à chaque emplacement. En ouvrant de nouvelles cuisines, cette culture d'équipe les accompagne.",
+                  "Taco Mexican crews cook rotisserie, pizza and poutine to order, every shift, at every location. As we open new kitchens, the same team culture goes with them.",
+                  "Les équipes Taco Mexican cuisinent rôtisserie, pizza et poutine sur commande, à chaque quart, à chaque emplacement. En ouvrant de nouvelles cuisines, cette culture d'équipe les accompagne.",
                 )}
               </p>
             </Reveal>

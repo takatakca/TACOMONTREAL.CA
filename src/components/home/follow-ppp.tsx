@@ -32,10 +32,10 @@ export function FollowPPP() {
         <div className="flex flex-wrap items-end justify-between gap-5">
           <div>
             <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-              {t("PPP after hours", "PPP après les heures")}
+              {t("Taco Mexican after hours", "Taco Mexican après les heures")}
             </p>
             <h2 className="mt-1 font-display text-5xl uppercase leading-[0.85] sm:text-6xl">
-              {t("Follow PPP", "Suivez PPP")}
+              {t("Follow Taco Mexican", "Suivez Taco Mexican")}
             </h2>
             <p className="mt-2 max-w-md text-sm text-muted-foreground">
               {t(
@@ -52,7 +52,7 @@ export function FollowPPP() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackSocialLink(s.id)}
-                  aria-label={`Visit PPP Pizzeria on ${s.name}`}
+                  aria-label={`Visit Taco Mexican on ${s.name}`}
                   className="group inline-flex flex-col items-center gap-1.5 border border-border px-5 py-4 transition-all duration-200 hover:scale-[1.08] hover:border-primary focus-ppp"
                 >
                   <s.Icon className="h-6 w-6 text-primary transition-colors group-hover:text-foreground" />

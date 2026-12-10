@@ -2,7 +2,7 @@ import { useBrand } from "@/context/brand";
 import { brandMarkSvg } from "@/components/brand/brand-mark";
 
 /**
- * The brand mark of the site being visited. PPP Pizzeria keeps its artwork (ONE constant below); the franchise
+ * The brand mark of the site being visited. Taco Mexican keeps its artwork (ONE constant below); the franchise
  * brands picked by the domain (src/config/brands.ts) show their text-logo mark (brand-mark.ts).
  */
 const LOGO_SRC = "/brand/ppp-pizzeria-logo.png";
@@ -41,7 +41,7 @@ export function PPPLogo({
       {isPPP ? (
         <img
           src={LOGO_SRC}
-          alt="PPP Pizzeria"
+          alt="Taco Mexican"
           loading={variant === "header" ? "eager" : "lazy"}
           decoding="async"
           className={`${BOX[variant]} object-contain ${className}`}

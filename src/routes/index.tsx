@@ -66,17 +66,17 @@ export const Route = createFileRoute("/")({
 function pppHomeHead() {
   return {
     meta: [
-      { title: "PPP Pizzeria Montreal | Pizza, Chicken & Poutine in NDG" },
+      { title: "Taco Mexican | Pizza, Chicken & Poutine in NDG" },
       {
         name: "description",
         content:
-          "Order pickup or delivery from PPP Pizzeria Montreal in Notre-Dame-de-Grâce, 6280 Av. Somerled. Pizza, rotisserie chicken, poutine, shawarma and combo deals.",
+          "Order pickup or delivery from Taco Mexican in Notre-Dame-de-Grâce, 6280 Av. Somerled. Pizza, rotisserie chicken, poutine, shawarma and combo deals.",
       },
-      { property: "og:title", content: "PPP Pizzeria NDG | Poulet · Pizza · Poutine" },
+      { property: "og:title", content: "Taco Mexican | Poulet · Pizza · Poutine" },
       {
         property: "og:description",
         content:
-          "Voice and text food search, pickup or delivery, combos and PPP Rewards — 6280 Av. Somerled, Notre-Dame-de-Grâce.",
+          "Voice and text food search, pickup or delivery, combos and Taco Mexican Rewards — 6280 Av. Somerled, Notre-Dame-de-Grâce.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

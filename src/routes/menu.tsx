@@ -16,33 +16,48 @@ import { menuRepository } from "@/lib/menu-repository";
 import { localizedName } from "@/lib/search";
 import type { MenuItem } from "@/data/menu";
 import { canonicalUrl } from "@/config/site";
+import { useBrand } from "@/context/brand";
+import { currentBrand } from "@/lib/brand/current";
+import { brandItems } from "@/lib/brand/facts";
 
 export const Route = createFileRoute("/menu")({
-  head: () => ({
-    meta: [
-      { title: "Full Menu — PPP Pizzeria NDG | Chicken, Pizza, Poutine" },
-      {
-        name: "description",
-        content:
-          "Browse every PPP Pizzeria NDG category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
-      },
-      { property: "og:title", content: "Full Menu — PPP Pizzeria NDG" },
-      {
-        property: "og:description",
-        content: "One grid per category. Every product, every option, ready to order.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: canonicalUrl("/menu") }],
-  }),
+  head: () => {
+    const brand = currentBrand();
+    return {
+      meta: [
+        { title: `Menu — ${brand.name} | ${brand.seoDish.fr}` },
+        {
+          name: "description",
+          content: `Le menu de ${brand.name} : ${brand.seoDish.fr}. Commandez en ligne.`,
+        },
+        { property: "og:title", content: `Menu — ${brand.name}` },
+        {
+          property: "og:description",
+          content: `Le menu de ${brand.name}, prêt à commander.`,
+        },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
+      ],
+      links: [{ rel: "canonical", href: canonicalUrl("/menu") }],
+    };
+  },
   component: MenuPage,
 });
 
 function MenuPage() {
   const { lang, locationId, t, openSearch } = usePPP();
-  const categories = menuRepository.getCategories(locationId);
-  const popular = menuRepository.getPopularItems(locationId, 14);
+  const brand = useBrand();
+  // Le menu d'une marque franchise = ses propres plats seulement (jamais le catalogue complet de PPP).
+  const own = brand.id === "ppp" ? null : new Set(brandItems(brand).map((i) => i.id));
+  const ownOnly = <T extends { id: string }>(list: T[]) =>
+    own ? list.filter((i) => own.has(i.id)) : list;
+  const ownItems = menuRepository.getItems(locationId);
+  const categories = menuRepository
+    .getCategories(locationId)
+    .filter((c) => !own || ownItems.some((i) => i.categoryId === c.id && own.has(i.id)));
+  const popular = ownOnly(menuRepository.getPopularItems(locationId, 14)).length
+    ? ownOnly(menuRepository.getPopularItems(locationId, 14))
+    : ownOnly(ownItems).slice(0, 6);
   const [active, setActive] = useState<MenuItem | null>(null);
   const [activeCat, setActiveCat] = useState("most-ordered");
   const navRef = useRef<HTMLDivElement>(null);
@@ -112,7 +127,7 @@ function MenuPage() {
     });
   };
 
-  const total = menuRepository.getItems(locationId).length;
+  const total = ownOnly(ownItems).length;
 
   return (
     <div className="min-h-screen bg-background pb-16 lg:pb-0">
@@ -128,7 +143,7 @@ function MenuPage() {
             </p>
             <div className="mt-1 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3">
               <h1 className="min-w-0 font-display text-3xl uppercase leading-none sm:text-6xl">
-                {t("The full PPP menu", "Le menu PPP complet")}
+                {t(`The ${brand.name} menu`, `Le menu ${brand.name}`)}
               </h1>
               <button
                 onClick={() => openSearch()}
@@ -194,7 +209,7 @@ function MenuPage() {
           </MenuRail>
 
           {categories.map((c) => {
-            const items = menuRepository.getItemsInCategory(c.id, locationId);
+            const items = ownOnly(menuRepository.getItemsInCategory(c.id, locationId));
             if (items.length === 0) return null;
             return (
               <section key={c.id} id={c.id} className="scroll-mt-28 py-3 sm:py-4">

@@ -39,12 +39,12 @@ export function buildStoryTimeline(
 ): StoryMilestone[] {
   return storyPlaces.map(({ id, place }) => {
     const location = locations.find((entry) => entry.id === id);
-    if (!location) throw new Error(`Missing PPP story location: ${id}`);
+    if (!location) throw new Error(`Missing Taco Mexican story location: ${id}`);
 
     const current = lifecycleCopy[location.lifecycleStatus];
     let note = current.note;
     if (id === "loc-montreal-nord" && location.lifecycleStatus === "closed") {
-      note = { en: "Where PPP started · closed", fr: "Là où PPP a commencé · fermé" };
+      note = { en: "Where Taco Mexican started · closed", fr: "Là où Taco Mexican a commencé · fermé" };
     }
     if (id === "loc-ndg-somerled" && location.lifecycleStatus === "open") {
       note = { en: "Flagship kitchen · open", fr: "Cuisine phare · ouverte" };

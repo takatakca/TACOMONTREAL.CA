@@ -50,22 +50,22 @@ export function LocationsSection() {
             <img
               src={storefront}
               alt={t(
-                "PPP Pizzeria on Avenue Somerled in Notre-Dame-de-Grâce at night",
-                "PPP Pizzeria sur l'avenue Somerled à Notre-Dame-de-Grâce, le soir",
+                "Taco Mexican on Avenue Somerled in Notre-Dame-de-Grâce at night",
+                "Taco Mexican sur l'avenue Somerled à Notre-Dame-de-Grâce, le soir",
               )}
               loading="lazy"
               className="ken-burns h-full w-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/25 to-transparent" />
             <p className="absolute bottom-3 left-4 font-display text-4xl uppercase leading-[0.85] lg:text-6xl">
-              {t("Your PPP", "Votre PPP")}
+              {t("Your Taco Mexican", "Votre Taco Mexican")}
               <span className="block text-flame">{store.neighborhood}</span>
             </p>
           </div>
           {google.embedUrl && (
             <div className="relative hidden border-t border-border lg:block">
               <iframe
-                title={t("Map to PPP NDG", "Carte vers PPP NDG")}
+                title={t("Map to Taco Mexican NDG", "Carte vers Taco Mexican NDG")}
                 src={google.embedUrl!}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -84,7 +84,7 @@ export function LocationsSection() {
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div className="min-w-0">
               <h2 className="font-display text-3xl uppercase leading-none lg:text-5xl">
-                {t("PPP Pizzeria", "PPP Pizzeria")}
+                {t("Taco Mexican", "Taco Mexican")}
               </h2>
               <p className="mt-1 font-display text-lg uppercase tracking-[0.2em] text-accent">
                 {store.neighborhood}
@@ -210,7 +210,7 @@ export function LocationsSection() {
                 {t("Show map", "Voir la carte")}
               </summary>
               <iframe
-                title={t("Map to PPP NDG", "Carte vers PPP NDG")}
+                title={t("Map to Taco Mexican NDG", "Carte vers Taco Mexican NDG")}
                 src={google.embedUrl!}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

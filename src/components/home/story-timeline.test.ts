@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { restaurantLocations } from "@/config/locations";
 import { buildStoryTimeline } from "./story-timeline";
 
-describe("PPP franchise story timeline", () => {
+describe("Taco Mexican franchise story timeline", () => {
   it("uses the same store statuses as the public locations registry", () => {
     const timeline = buildStoryTimeline(restaurantLocations);
     expect(timeline.map(({ status }) => status)).toEqual([
@@ -33,6 +33,6 @@ describe("PPP franchise story timeline", () => {
   });
 
   it("fails instead of silently inventing a milestone when location data is missing", () => {
-    expect(() => buildStoryTimeline([])).toThrow("Missing PPP story location");
+    expect(() => buildStoryTimeline([])).toThrow("Missing Taco Mexican story location");
   });
 });

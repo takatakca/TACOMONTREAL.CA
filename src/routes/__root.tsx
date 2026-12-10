@@ -81,7 +81,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
-/** Brand colours over the PPP theme (styles.css): buttons, focus ring, gradient words. */
+/** Brand colours over the Taco Mexican theme (styles.css): buttons, focus ring, gradient words. */
 function brandCss(brand: Brand): string {
   return (
     `:root{--primary:${brand.primary};--ring:${brand.primary};--accent:${brand.accent};` +
@@ -90,7 +90,7 @@ function brandCss(brand: Brand): string {
   );
 }
 
-/** Head of a franchise brand (PPP keeps its own head, pppHead below). */
+/** Head of a franchise brand (Taco Mexican keeps its own head, pppHead below). */
 function franchiseHead(brand: Brand, preview: boolean) {
   const { title, description } = brandSeo(brand);
   return {
@@ -147,24 +147,24 @@ function pppHead() {
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "PPP Pizzeria Montreal NDG | Poulet, Pizza & Poutine" },
+      { title: "Taco Mexican | Poulet, Pizza & Poutine" },
       {
         name: "description",
         content:
-          "Order PPP Pizzeria Montreal (Notre-Dame-de-Grâce) for pickup or delivery. Rotisserie chicken, pizza, poutine, shawarma combos, PPP Rewards and gift cards.",
+          "Order Taco Mexican (Notre-Dame-de-Grâce) for pickup or delivery. Rotisserie chicken, pizza, poutine, shawarma combos, Taco Mexican Rewards and gift cards.",
       },
-      { name: "author", content: "PPP Pizzeria Montreal" },
-      { property: "og:title", content: "PPP Pizzeria Montreal NDG | Poulet, Pizza & Poutine" },
+      { name: "author", content: "Taco Mexican" },
+      { property: "og:title", content: "Taco Mexican | Poulet, Pizza & Poutine" },
       {
         property: "og:description",
         content:
-          "Order pickup or delivery from 6280 Av. Somerled, Notre-Dame-de-Grâce, and earn PPP Rewards.",
+          "Order pickup or delivery from 6280 Av. Somerled, Notre-Dame-de-Grâce, and earn Taco Mexican Rewards.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#0a0a0a" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-title", content: "PPP NDG" },
+      { name: "apple-mobile-web-app-title", content: "Taco Mexican NDG" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
     ],
     links: [
@@ -186,7 +186,7 @@ function pppHead() {
 }
 
 function RootShell({ children }: { children: ReactNode }) {
-  // French first on the franchise domains (Québec); PPP's site keeps English first.
+  // French first on the franchise domains (Québec); Taco Mexican's site keeps English first.
   const { brandId } = Route.useRouteContext();
   return (
     <html lang={brandId && brandId !== "ppp" ? "fr-CA" : "en"} suppressHydrationWarning>
@@ -212,7 +212,7 @@ function RootComponent() {
             <HtmlLangSync />
             {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
             <Outlet />
-            {/* PPP's own sign-up offer: only on PPP's domain. */}
+            {/* Taco Mexican's own sign-up offer: only on Taco Mexican's domain. */}
             {(brandId ?? "ppp") === "ppp" && <AcquisitionPopup />}
           </CustomerSessionProvider>
         </PPPProvider>

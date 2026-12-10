@@ -16,16 +16,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/franchise")({
   head: () => ({
     meta: [
-      { title: "Franchise With PPP Pizzeria | Bring PPP To Your City" },
+      { title: "Franchise With Taco Mexican | Bring Taco Mexican To Your City" },
       {
         name: "description",
         content:
-          "Explore franchising with PPP Pizzeria — a proven multi-location kitchen system, loyal customer base and digital-first ordering ecosystem.",
+          "Explore franchising with Taco Mexican — a proven multi-location kitchen system, loyal customer base and digital-first ordering ecosystem.",
       },
-      { property: "og:title", content: "Franchise With PPP Pizzeria" },
+      { property: "og:title", content: "Franchise With Taco Mexican" },
       {
         property: "og:description",
-        content: "The brand, the food, the customer experience and the digital system behind PPP.",
+        content: "The brand, the food, the customer experience and the digital system behind Taco Mexican.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -121,7 +121,7 @@ function FranchisePage() {
               {t("Franchise", "Franchise")}
             </p>
             <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] sm:text-8xl">
-              {t("Bring PPP to", "Amenez PPP dans")}
+              {t("Bring Taco Mexican to", "Amenez Taco Mexican dans")}
               <br />
               <span className="text-flame">{t("your city", "votre ville")}</span>
             </h1>

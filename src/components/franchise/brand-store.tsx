@@ -50,7 +50,7 @@ export function BrandMark({ brand, className = "" }: { brand: Brand; className?:
     return (
       <img
         src="/brand/ppp-pizzeria-logo.png"
-        alt="PPP Pizzeria"
+        alt="Taco Mexican"
         className={`bg-black object-contain p-1 ${className}`}
         loading="lazy"
       />
@@ -490,7 +490,7 @@ function SameKitchen({ brand }: { brand: Brand }) {
   );
 }
 
-/** Opens a brand inside this site (same cart): its store page, or PPP's full menu. */
+/** Opens a brand inside this site (same cart): its store page, or Taco Mexican's full menu. */
 function BrandLink({
   brand,
   className,

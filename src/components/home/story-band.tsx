@@ -34,7 +34,7 @@ export function StoryBand() {
       <div className="relative mx-auto max-w-[80rem] px-3 py-12 sm:px-6 lg:py-16">
         <Reveal className="max-w-2xl">
           <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-            {t("The PPP story", "L'histoire de PPP")}
+            {t("The Taco Mexican story", "L'histoire de Taco Mexican")}
           </p>
           <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
             {t("Montréal-Nord to", "De Montréal-Nord")}
@@ -43,8 +43,8 @@ export function StoryBand() {
           </h2>
           <p className="mt-3 max-w-xl text-sm text-muted-foreground">
             {t(
-              "PPP started as one kitchen in Montréal-Nord. That original store is closed today, but the recipes moved with us — first to NDG, then Sainte-Catherine E, and now toward a handful of new neighbourhoods.",
-              "PPP est né d'une seule cuisine à Montréal-Nord. Ce premier commerce est fermé aujourd'hui, mais les recettes nous ont suivis — d'abord à NDG, puis Sainte-Catherine E, et maintenant vers de nouveaux quartiers.",
+              "Taco Mexican started as one kitchen in Montréal-Nord. That original store is closed today, but the recipes moved with us — first to NDG, then Sainte-Catherine E, and now toward a handful of new neighbourhoods.",
+              "Taco Mexican est né d'une seule cuisine à Montréal-Nord. Ce premier commerce est fermé aujourd'hui, mais les recettes nous ont suivis — d'abord à NDG, puis Sainte-Catherine E, et maintenant vers de nouveaux quartiers.",
             )}
           </p>
           <Link

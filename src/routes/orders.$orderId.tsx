@@ -11,11 +11,11 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/orders/$orderId")({
   head: ({ params }) => ({
     meta: [
-      { title: `Order #${params.orderId} | PPP Pizzeria` },
+      { title: `Order #${params.orderId} | Taco Mexican` },
       { name: "robots", content: "noindex" },
-      { name: "description", content: "View your PPP order receipt and live status." },
-      { property: "og:title", content: `PPP Order #${params.orderId}` },
-      { property: "og:description", content: "Your PPP order receipt." },
+      { name: "description", content: "View your Taco Mexican order receipt and live status." },
+      { property: "og:title", content: `Taco Mexican Order #${params.orderId}` },
+      { property: "og:description", content: "Your Taco Mexican order receipt." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -202,14 +202,14 @@ function OrderReceiptPage() {
               <p className="mt-2">
                 {order.interac.status === "requested"
                   ? t(
-                      "PPP Pizzeria sent you the request. Accept it in your bank app or from the email.",
-                      "PPP Pizzeria vous a envoyé la demande. Acceptez-la dans votre application bancaire ou depuis le courriel.",
-                      "PPP Pizzeria te envió la solicitud. Acéptala en tu app bancaria o desde el correo.",
+                      "Taco Mexican sent you the request. Accept it in your bank app or from the email.",
+                      "Taco Mexican vous a envoyé la demande. Acceptez-la dans votre application bancaire ou depuis le courriel.",
+                      "Taco Mexican te envió la solicitud. Acéptala en tu app bancaria o desde el correo.",
                     )
                   : t(
-                      "PPP Pizzeria is sending you an Interac e-Transfer request by email. Accept it in your bank app.",
-                      "PPP Pizzeria vous envoie une demande de virement Interac par courriel. Acceptez-la dans votre application bancaire.",
-                      "PPP Pizzeria te envía una solicitud de transferencia Interac por correo. Acéptala en tu app bancaria.",
+                      "Taco Mexican is sending you an Interac e-Transfer request by email. Accept it in your bank app.",
+                      "Taco Mexican vous envoie une demande de virement Interac par courriel. Acceptez-la dans votre application bancaire.",
+                      "Taco Mexican te envía una solicitud de transferencia Interac por correo. Acéptala en tu app bancaria.",
                     )}
               </p>
               {order.interac.payUrl && (
