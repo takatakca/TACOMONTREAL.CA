@@ -23,8 +23,7 @@ export const Route = createFileRoute("/offers")({
   head: () => {
     const brand = currentBrand();
     if (brand.id === "tacomontreal") return tacoAnnexHead("offers", currentOrigin());
-    if (brand.id === "tacomontreal") return <TacoAnnexPage page="offers" />;
-  if (brand.id !== "ppp") {
+    if (brand.id !== "ppp") {
       const seo = brandSeo(brand);
       return { meta: [{ title: `${seo.title} — Offers` }, { name: "description", content: seo.description }, { property: "og:title", content: `${seo.title} — Offers` }, { property: "og:description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/offers") }] };
     }
@@ -56,6 +55,7 @@ function OffersPage() {
   const { lang, locationId, t } = usePPP();
   const deals = getDiscountedItems(locationId);
 
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="offers" />;
   if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   return (
