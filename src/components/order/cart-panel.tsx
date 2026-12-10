@@ -1,6 +1,7 @@
 import { useNavigate } from "@tanstack/react-router";
 import { useRef } from "react";
 import { Minus, Phone, Plus, ShoppingBag, Trash2, X } from "lucide-react";
+import { useBrand } from "@/context/brand";
 import { usePPP, useSelectedLocation } from "@/context/ppp-store";
 import { menuRepository } from "@/lib/menu-repository";
 import { cartTotals, selectionLabels } from "@/lib/cart";
@@ -14,6 +15,7 @@ import { useDialogKeyboard } from "@/lib/use-dialog-keyboard";
  * not wired, so the final action is truthful about what happens next.
  */
 export function CartPanel() {
+  const brand = useBrand();
   const { cart, cartOpen, closeCart, setLineQuantity, removeLine, clearCart, mode, lang, t } =
     usePPP();
   const navigate = useNavigate();
@@ -25,6 +27,7 @@ export function CartPanel() {
   useDialogKeyboard(cartOpen, closeCart, dialogRef, closeButtonRef);
 
   if (!cartOpen) return null;
+  if (brand.id === "tacomontreal") return <div role="dialog" className="fixed inset-0 z-[88] bg-card p-6"><p>{t("Online checkout is not yet available.", "La commande en ligne n’est pas encore disponible.", "Los pedidos en línea aún no están disponibles.")}</p><button onClick={closeCart}>{t("Close", "Fermer", "Cerrar")}</button></div>;
 
   return (
     <div className="dim-in fixed inset-0 z-[88] flex justify-end bg-background/80 backdrop-blur-sm">
