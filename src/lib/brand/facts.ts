@@ -45,10 +45,13 @@ export function googleMapsUrl(cid: string): string {
 }
 
 /** Brands cooking in one kitchen (PPP first, then A–Z). */
-export function brandsInKitchen(kitchen: KitchenId): Brand[] {
-  return BRANDS.filter((b) => b.kitchens.some((k) => k.kitchen === kitchen)).sort((a, b) =>
-    a.id === "ppp" ? -1 : b.id === "ppp" ? 1 : a.name.localeCompare(b.name, "fr"),
-  );
+export function brandsInKitchen(kitchen: KitchenId, siteBrandId?: string): Brand[] {
+  return BRANDS.filter(
+    (b) =>
+      b.kitchens.some((k) => k.kitchen === kitchen) &&
+      // Taco ne montre que lui-même (jamais PPP ni les autres marques de la cuisine).
+      (siteBrandId !== "tacomontreal" || b.id === siteBrandId),
+  ).sort((a, b) => (a.id === "ppp" ? -1 : b.id === "ppp" ? 1 : a.name.localeCompare(b.name, "fr")));
 }
 
 /**

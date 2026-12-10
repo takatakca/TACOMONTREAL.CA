@@ -69,87 +69,95 @@ function ConnectPage() {
               {t("Taco Mexican Direct", "Taco Mexican Direct")}
               <ArrowUpRight className="h-5 w-5" />
             </Link>
-            {orderingChannels.map((c) => (
-              <a
-                key={c.id}
-                href={c.orderingUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackExternalOrder(c.id)}
-                aria-label={c.labelEn}
-                className="press-tap group flex flex-col justify-between gap-4 border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:border-primary focus-ppp"
-              >
-                <img
-                  src={c.logo ?? ""}
-                  alt={c.name}
-                  className="h-9 w-auto self-start transition-transform group-hover:-translate-y-1"
-                />
-                <span className="flex items-center gap-1 font-display text-xl uppercase leading-none">
-                  {c.name}
-                  <ArrowUpRight className="h-4 w-4" />
-                </span>
-              </a>
-            ))}
+            {orderingChannels
+              .filter((c) => c.orderingUrl)
+              .map((c) => (
+                <a
+                  key={c.id}
+                  href={c.orderingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackExternalOrder(c.id)}
+                  aria-label={c.labelEn}
+                  className="press-tap group flex flex-col justify-between gap-4 border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:border-primary focus-ppp"
+                >
+                  <img
+                    src={c.logo ?? ""}
+                    alt={c.name}
+                    className="h-9 w-auto self-start transition-transform group-hover:-translate-y-1"
+                  />
+                  <span className="flex items-center gap-1 font-display text-xl uppercase leading-none">
+                    {c.name}
+                    <ArrowUpRight className="h-4 w-4" />
+                  </span>
+                </a>
+              ))}
           </div>
         </section>
 
         <section className="mt-8">
           <h2 className="font-display text-3xl uppercase leading-none">{t("Social", "Réseaux")}</h2>
           <ul className="mt-3 flex flex-wrap gap-2">
-            {pppSocials.map((s) => (
-              <li key={s.id}>
-                <a
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => trackSocialLink(s.id)}
-                  aria-label={`Visit Taco Mexican on ${s.name}`}
-                  className="group inline-flex items-center gap-2 border border-border px-5 py-3 transition-transform duration-200 hover:scale-[1.08] hover:border-primary focus-ppp"
-                >
-                  <s.Icon className="h-5 w-5 text-primary" />
-                  <span className="font-display text-lg uppercase leading-none">{s.name}</span>
-                </a>
-              </li>
-            ))}
+            {pppSocials
+              .filter((s) => s.href)
+              .map((s) => (
+                <li key={s.id}>
+                  <a
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackSocialLink(s.id)}
+                    aria-label={`Visit Taco Mexican on ${s.name}`}
+                    className="group inline-flex items-center gap-2 border border-border px-5 py-3 transition-transform duration-200 hover:scale-[1.08] hover:border-primary focus-ppp"
+                  >
+                    <s.Icon className="h-5 w-5 text-primary" />
+                    <span className="font-display text-lg uppercase leading-none">{s.name}</span>
+                  </a>
+                </li>
+              ))}
           </ul>
         </section>
 
         <section className="mt-8 grid gap-2 lg:grid-cols-2">
-          <div className="border border-border bg-card p-5">
-            <h2 className="font-display text-3xl uppercase leading-none">
-              {t("Reviews & discovery", "Avis et répertoires")}
-            </h2>
-            <p className="mt-2 flex items-center gap-2 text-sm">
-              <Star className="h-4 w-4 fill-accent text-accent" />
-              {googleProfile.rating?.toFixed(1)} ·{" "}
-              {t(
-                `${googleProfile.reviewCount} Google reviews`,
-                `${googleProfile.reviewCount} avis Google`,
-              )}
-              <span className="text-[0.6rem] uppercase tracking-widest text-muted-foreground">
-                {t("synced", "màj")} {googleProfile.lastSyncedAt}
-              </span>
-            </p>
-            <ul className="mt-4 grid gap-2">
-              {[
-                { name: "Google", href: externalPresence.discovery.google },
-                { name: "Birdeye", href: externalPresence.discovery.birdeye },
-                { name: "Restoenligne", href: externalPresence.discovery.restoEnLigne },
-              ].map((d) => (
-                <li key={d.name}>
-                  <a
-                    href={d.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-between border border-border px-4 py-3 text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
-                  >
-                    {d.name}
-                    <ArrowUpRight className="h-4 w-4" />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {googleProfile.rating != null && (
+            <div className="border border-border bg-card p-5">
+              <h2 className="font-display text-3xl uppercase leading-none">
+                {t("Reviews & discovery", "Avis et répertoires")}
+              </h2>
+              <p className="mt-2 flex items-center gap-2 text-sm">
+                <Star className="h-4 w-4 fill-accent text-accent" />
+                {googleProfile.rating?.toFixed(1)} ·{" "}
+                {t(
+                  `${googleProfile.reviewCount} Google reviews`,
+                  `${googleProfile.reviewCount} avis Google`,
+                )}
+                <span className="text-[0.6rem] uppercase tracking-widest text-muted-foreground">
+                  {t("synced", "màj")} {googleProfile.lastSyncedAt}
+                </span>
+              </p>
+              <ul className="mt-4 grid gap-2">
+                {[
+                  { name: "Google", href: externalPresence.discovery.google },
+                  { name: "Birdeye", href: externalPresence.discovery.birdeye },
+                  { name: "Restoenligne", href: externalPresence.discovery.restoEnLigne },
+                ]
+                  .filter((d) => d.href)
+                  .map((d) => (
+                    <li key={d.name}>
+                      <a
+                        href={d.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-between border border-border px-4 py-3 text-sm uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
+                      >
+                        {d.name}
+                        <ArrowUpRight className="h-4 w-4" />
+                      </a>
+                    </li>
+                  ))}
+              </ul>
+            </div>
+          )}
 
           <div className="border border-border bg-card p-5">
             <h2 className="font-display text-3xl uppercase leading-none">
@@ -170,16 +178,18 @@ function ConnectPage() {
               </a>
             </address>
             <div className="mt-4 grid gap-2 sm:grid-cols-2">
-              <a
-                href={externalPresence.discovery.google}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackSocialLink("google")}
-                className="flex items-center justify-center gap-2 border border-border px-4 py-3 font-display text-lg uppercase leading-none hover:border-primary focus-ppp"
-              >
-                <GoogleGlyph className="h-4 w-4 text-primary" />
-                {t("View on Google", "Voir sur Google")}
-              </a>
+              {externalPresence.discovery.google && (
+                <a
+                  href={externalPresence.discovery.google}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackSocialLink("google")}
+                  className="flex items-center justify-center gap-2 border border-border px-4 py-3 font-display text-lg uppercase leading-none hover:border-primary focus-ppp"
+                >
+                  <GoogleGlyph className="h-4 w-4 text-primary" />
+                  {t("View on Google", "Voir sur Google")}
+                </a>
+              )}
               <a
                 href={pppBusiness.google.directionsUrl}
                 target="_blank"

@@ -26,5 +26,7 @@ Aucun achat. Aucun envoi externe. Aucun WordPress. Aucune base de données (site
 | B | Logo officiel | Aucun fichier fourni ; l'application utilise la marque texte générée. | Fournir le logo (fichier) ou l'accès à l'export Canva officiel. |
 | C | Catalogue maître v3 | Tableur Drive 1TFxZ6e1STsdkwZpFL3kSZqFNeP2KIkp6 (cité par la relève du 7 déc.) introuvable depuis le compte Drive actuellement connecté (promohavana.ca@gmail.com). | Reconnecter le Drive takatak.ca@gmail.com ou partager le tableur au compte connecté. Écarts connus avec Clover : quesadilla bœuf, haricots. |
 | D | Hochelaga | Exclu du code de Taco ; toujours présent dans `locations.ts` (hérité de PPP). | Pause, fermé ou ouvert ; code postal exact (H1W 2E6 ou H1W 3E4). |
-| E | Analyse d'un concurrent direct | Non faite (pas de navigation en direct ici). | Nommer le concurrent, ou autoriser le choix. |
+| E | Analyse d'un concurrent direct | FAITE 2026-12-10 : Arriba Burrito, voir docs/ANALYSE-CONCURRENT.md. | Rien (valider si ce concurrent convient). |
 | F | Production | Aucun accès aux secrets Clover/PostgreSQL/SMTP depuis cette session ; ticket Contabo 16240531435 délégué par Matt. | Rien de ma part : accès Coolify/coffre côté Matt ou agent Work/Codex. |
+
+| G | Liens externes de Taco | URL PPP vidées ; aucune URL Taco (Uber Eats, DoorDash, Skip, Google, Facebook, Instagram, TikTok) vérifiée dans le dépôt. | Fournir les liens officiels de Taco. |
