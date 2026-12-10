@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
 import { Check, MapPin } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -14,6 +15,9 @@ import storefront from "@/assets/storefront-night.jpg";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/franchise")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/support", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "Franchise With PPP Pizzeria | Bring PPP To Your City" },
