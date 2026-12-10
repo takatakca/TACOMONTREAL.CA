@@ -47,6 +47,7 @@ export function BrandFooter() {
             aria-label={t("Site", "Site")}
             className="flex flex-wrap gap-x-5 gap-y-2 sm:col-span-2"
           >
+            {brand.id === "tacomontreal" ? <><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a><a href="/faq">FAQ</a><a href="/about">{t("About", "À propos", "Acerca de")}</a></> : <>
             <a
               href="/#nos-plats"
               className="text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-foreground focus-ppp"
@@ -77,6 +78,7 @@ export function BrandFooter() {
             >
               {t("Addresses", "Adresses")}
             </a>
+            </>}
           </nav>
         </div>
       </div>
