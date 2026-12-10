@@ -26,7 +26,7 @@ Aucun test en direct (Clover, paiement, courriel), aucun déploiement. Restes de
 - Reste : Hochelaga hérité dans `locations.ts`/`presence-directory.ts`, prix v3 (accès au catalogue), logo, nom public, concurrent. Voir BLOCAGES.md. Rien de vérifié en production.
 
 ## Ajout 2026-12-10 (suite) — Taktak
-- Texte visible : 0 « PPP », 0 « Pizzeria », 0 « boisson » sur 20 routes publiques (sauf rien : /marques ne liste plus que Taco). 0 lien vide (/connect). Vérifié sur un build Nitro local, Host: tacomontreal.ca.
+- Texte visible : 0 « PPP », 0 « Pizzeria », 0 « boisson » sur 20 routes publiques (/marques ne liste plus que Taco). 0 lien vide (/connect). Vérifié sur un build Nitro local, Host: tacomontreal.ca.
 - `external-presence.ts` : toutes les URL PPP (réseaux, Uber Eats/DoorDash/Skip, Google/Birdeye, héritage) sont vidées — aucune URL Taco vérifiée n'existe. À fournir par Matt.
 - `useOrderingChannels` et `useIsPPP` comparent maintenant à « ppp » (avant : marque par défaut, qui est devenue Taco).
 - `src/data/menu.ts` : emplacement NDG nommé avec le nom de marque Taco ; services « Pickup/Delivery » seulement (musique, sports, Wi-Fi retirés : faits de PPP).
@@ -34,3 +34,8 @@ Aucun test en direct (Clover, paiement, courriel), aucun déploiement. Restes de
 - Analyse concurrent : `docs/ANALYSE-CONCURRENT.md` (Arriba Burrito, sources publiques consultées le 2026-12-10).
 - Hochelaga : toujours présent dans le code hérité (locations.ts, presence-directory.ts) — NON tranché, décision de Matt.
 - Fichiers PPP encore dans `public/brand/` (logo PPP) : utilisés seulement par la marque PPP, pas affichés pour Taco.
+
+## Vérification 2026-12-10 (après 84fca7d) — Taktak
+- CI de la PR #4 sur 84fca7d : ios, android, check, schéma PostgreSQL, typecheck/lint/tests/build serveur = tous en succès. PR toujours en brouillon, mergeable, NON fusionnée (attend l'accord de Matt).
+- Contrôles locaux refaits sur build frais : tsc propre, ESLint 0 erreur, 288 tests verts, 20 routes HTTP 200 avec 0 PPP / 0 Pizzeria / 0 boisson / 0 href vide.
+- Toujours en attente de Matt : nom public, logo, catalogue v3, Hochelaga, liens officiels, accès production.
