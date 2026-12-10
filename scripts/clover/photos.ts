@@ -10,8 +10,8 @@
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { pathToFileURL } from "node:url";
-import { registeredPhotoIds } from "./photo-registry";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { registeredPhotoIds } from "./photo-registry.ts";
 
 type Sharp = (input: string) => {
   resize: (
@@ -61,7 +61,7 @@ for (const line of readFileSync(join(dir, "_list.tsv"), "utf8").split(/\r?\n/)) 
     await sharp(input)
       .resize(w, h, { fit: "cover", position: "centre" })
       .webp({ quality: q })
-      .toFile(new URL(`${id}-${w}.webp`, outDir).pathname.replace(/^\/([A-Za-z]:)/, "$1"));
+      .toFile(fileURLToPath(new URL(`${id}-${w}.webp`, outDir)));
   }
   done.push(id);
 }
