@@ -1,6 +1,8 @@
 /** PPP privileged session boundary. Server-only bootstrap until TAKATAK Auth is integrated.
  * Never use a public VITE_* variable for either credential.
  */
+import { currentBrandId } from "@/lib/brand/current";
+import { resolveBrandId } from "@/config/brands";
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { deleteCookie, getCookie, setCookie } from "@tanstack/react-start/server";
 
@@ -8,6 +10,7 @@ const COOKIE = "ppp_admin_session";
 const LIFETIME_SECONDS = 8 * 60 * 60;
 
 function secrets(): { access: string; signing: string } | null {
+  if (currentBrandId() === "tacomontreal") return null;
   const access = process.env["PPP_ADMIN_ACCESS_TOKEN"]?.trim() ?? "";
   const signing = process.env["PPP_ADMIN_SESSION_SECRET"]?.trim() ?? "";
   if (access.length < 32 || signing.length < 32 || access === signing) return null;
@@ -98,6 +101,7 @@ export function requireAdmin(): void {
 
 /** Route handlers (raw Request, no h3 helpers): true when the request carries a valid admin session. */
 export function adminRequestAuthorized(request: Request): boolean {
+  if (resolveBrandId(new URL(request.url).host) === "tacomontreal") return false;
   const config = secrets();
   if (!config) return false;
   for (const part of (request.headers.get("cookie") ?? "").split(";")) {
