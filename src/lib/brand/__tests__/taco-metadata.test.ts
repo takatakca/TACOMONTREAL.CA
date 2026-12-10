@@ -13,6 +13,9 @@ describe("Taco pending catalogue metadata", () => {
     expect(brandSeo(taco).description).toContain("temporairement indisponible");
     expect(llmsTxt(taco)).not.toContain("prix en dollars canadiens");
     expect(llmsTxt(taco)).not.toContain("Commande en ligne directe");
+    expect(llmsTxt(taco)).toContain("Los pedidos en línea no están disponibles.");
+    expect(llmsTxt(taco)).not.toContain("Livraison et cueillette.");
+    expect(llmsTxt(taco)).not.toContain("Au menu :");
   });
   it("does not publish offers or order actions", () => {
     const json = JSON.stringify(brandJsonLd(taco));
