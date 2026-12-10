@@ -1,3 +1,4 @@
+import { useBrand } from "@/context/brand";
 import { createFileRoute, Outlet } from "@tanstack/react-router";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -11,6 +12,8 @@ export const Route = createFileRoute("/support")({
 });
 
 function SupportLayout() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") return <Outlet />;
   return (
     <div className="min-h-screen bg-background pb-16 lg:pb-0">
       <PPPHeader />
