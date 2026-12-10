@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { useBrand } from "@/context/brand";
+import { currentBrandId } from "@/lib/brand/current";
 import { createFileRoute } from "@tanstack/react-router";
 import { Gift, Mail, Store, Check } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
@@ -13,7 +15,7 @@ import { canonicalUrl } from "@/config/site";
 import { PPPLogo } from "@/components/brand/ppp-logo";
 
 export const Route = createFileRoute("/gift-cards")({
-  head: () => ({
+  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Cartes-cadeaux" }, { name: "description", content: "Cartes-cadeaux non disponibles actuellement." }, { name: "robots", content: "noindex" }] }) : ({
     meta: [
       { title: "PPP Gift Cards | Notre-Dame-de-Grâce, Montréal" },
       {
@@ -37,6 +39,12 @@ export const Route = createFileRoute("/gift-cards")({
 const AMOUNTS = [25, 50, 75, 100, 150];
 
 function GiftCards() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") return <main className="p-8"><h1>Taco Montréal — Cartes-cadeaux</h1><p>Cartes-cadeaux non disponibles actuellement. Gift cards are not currently available. Las tarjetas de regalo no están disponibles actualmente.</p><a href="/">Taco Montréal</a></main>;
+  return <PPPGiftCards />;
+}
+
+function PPPGiftCards() {
   const { t } = usePPP();
   const [amount, setAmount] = useState(50);
   const [custom, setCustom] = useState("");
