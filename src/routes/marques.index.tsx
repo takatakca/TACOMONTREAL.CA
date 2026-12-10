@@ -1,9 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import { FranchiseShell } from "@/components/franchise/franchise-shell";
 import { KitchenView } from "@/components/franchise/brand-store";
 import { KITCHENS, defaultKitchen, listKitchens, type KitchenId } from "@/config/brands";
 import { useBrand } from "@/context/brand";
-import { currentBrand } from "@/lib/brand/current";
+import { currentBrand, currentBrandId } from "@/lib/brand/current";
 import { brandsInKitchen } from "@/lib/brand/facts";
 import { kitchenListJsonLd } from "@/lib/brand/schema";
 import { canonicalUrl } from "@/config/site";
@@ -11,6 +11,9 @@ import { currentOrigin } from "@/lib/brand/current";
 
 /** Every restaurant of a kitchen in one list (?cuisine=ndg | st-leonard | hochelaga). */
 export const Route = createFileRoute("/marques/")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/", statusCode: 302 });
+  },
   validateSearch: (search: Record<string, unknown>): { cuisine?: KitchenId | undefined } => ({
     cuisine:
       search["cuisine"] === "st-leonard" ||
