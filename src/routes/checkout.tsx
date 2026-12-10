@@ -1,3 +1,4 @@
+import { currentBrandId } from "@/lib/brand/current";
 import { useBrand } from "@/context/brand";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -49,7 +50,7 @@ import { DEFAULT_TIP_PERCENT, checkoutTotals } from "@/lib/pricing";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/checkout")({
-  head: () => ({
+  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Commande" }, { name: "description", content: "La commande en ligne n’est pas encore disponible." }, { name: "robots", content: "noindex" }], links: [{ rel: "canonical", href: canonicalUrl("/checkout") }] }) : ({
     meta: [
       { title: "Checkout | PPP Pizzeria NDG" },
       {
