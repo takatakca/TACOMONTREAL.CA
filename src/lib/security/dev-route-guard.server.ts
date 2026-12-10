@@ -1,5 +1,5 @@
 /** Fail-closed protection for internal /dev pages before the SSR router runs. */
-import { adminConfigured, verifyAdminSession } from "./admin.server";
+import { adminRequestAuthorized } from "./admin.server";
 
 const SESSION_COOKIE = "ppp_admin_session";
 
@@ -21,7 +21,6 @@ export function isProtectedDevPath(pathname: string): boolean {
 
 /** Validate the existing signed admin cookie without relying on request-scoped helpers. */
 export function devRequestAuthorized(request: Request): boolean {
-  if (!adminConfigured()) return false;
 
   let session: string | undefined;
   for (const entry of (request.headers.get("cookie") ?? "").split(";")) {
@@ -32,8 +31,7 @@ export function devRequestAuthorized(request: Request): boolean {
     session = entry.slice(separator + 1).trim();
   }
 
-  const signing = process.env["PPP_ADMIN_SESSION_SECRET"]?.trim() ?? "";
-  return verifyAdminSession(session, signing);
+  return session !== undefined && adminRequestAuthorized(request);
 }
 
 export function devUnauthorizedResponse(): Response {
