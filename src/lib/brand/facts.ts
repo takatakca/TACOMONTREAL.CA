@@ -152,6 +152,7 @@ export function h1Line(brand: Brand, lang: "fr" | "en"): string {
  * Saint-Léonard alone closes at 23 h: never "ouvert tard" there.
  */
 export function brandSeo(brand: Brand): { title: string; description: string } {
+  if (brand.id === "tacomontreal") return { title: "Taco Montréal — NDG et Saint-Léonard", description: "Tacos, burritos et nachos à Montréal, ouvert tous les jours jusqu’à 23 h. Commande en ligne temporairement indisponible." };
   const place = mainPlace(brand);
   const ndg = place === "NDG";
   const lateAt = lateAtNdg(brand);
@@ -278,6 +279,10 @@ export function llmsTxt(brand: Brand): string {
       `- ${brand.name} (${k.labelFr}) : ${kitchenAddress(k)}, Canada · ${hoursText(k, "fr")} · ${phone.display}` +
         (googleCid ? ` · Google : ${googleMapsUrl(googleCid)}` : ""),
     );
+  }
+  if (brand.id === "tacomontreal") {
+    lines.push("", "## Commande", "Commande en ligne temporairement indisponible. Catalogue et tarifs en vérification.", `- Téléphone : ${phone.display}`, `- Accueil : ${origin}/`);
+    return `${lines.join("\n")}\n`;
   }
   lines.push("", "## Commander");
   if (brand.kitchens.some((k) => k.kitchen === "ndg")) {
