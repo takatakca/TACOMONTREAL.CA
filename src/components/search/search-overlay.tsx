@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Mic, MicOff, Search, X, Loader2, ArrowRight } from "lucide-react";
 import { MenuImage } from "@/components/menu/menu-item-image";
+import { useBrand } from "@/context/brand";
 import { usePPP } from "@/context/ppp-store";
 import { useVoiceSearch } from "@/hooks/use-voice-search";
 import { categories } from "@/data/menu";
@@ -33,6 +34,7 @@ function Highlighted({ label, terms }: { label: string; terms: string[] }) {
 }
 
 export function SearchOverlay() {
+  const brand = useBrand();
   const {
     searchOpen,
     searchSeed,
@@ -82,6 +84,7 @@ export function SearchOverlay() {
   const hasQuery = query.trim().length > 0;
 
   if (!searchOpen) return null;
+  if (brand.id === "tacomontreal") return <div role="dialog" className="fixed inset-0 z-[70] bg-card p-6"><p>{t("Browse the Taco menu instead.", "Consultez le menu Taco.", "Consulta el menú Taco.")}</p><a href="/menu">{t("Menu", "Menu", "Menú")}</a><button onClick={closeSearch}>{t("Close", "Fermer", "Cerrar")}</button></div>;
 
   const voiceLabel =
     voice.status === "listening"
