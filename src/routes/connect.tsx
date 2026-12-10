@@ -1,4 +1,5 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
 import { ArrowUpRight, MapPin, Phone, Star } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -16,6 +17,9 @@ import { trackExternalOrder, trackSocialLink } from "@/lib/analytics";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/connect")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/support", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "Find PPP Pizzeria Online | NDG Montréal" },
