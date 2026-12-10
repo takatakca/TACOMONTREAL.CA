@@ -1,0 +1,31 @@
+name: Taco technical verification
+on:
+  push:
+    branches: [taktak/site-v1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: oven-sh/setup-bun@v2
+      - name: Install locked dependencies
+        run: bun install --frozen-lockfile
+      - name: Vitest
+        run: bun run test
+      - name: TypeScript
+        if: success() || failure()
+        run: bun run typecheck
+      - name: Nitro build
+        if: success() || failure()
+        env:
+          NITRO_PRESET: node-server
+        run: bun run build
