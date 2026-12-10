@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { AuthShell } from "@/components/account/auth-shell";
 import { GoogleButton } from "@/components/auth/google-button";
 import { GOOGLE_SIGN_IN_ENABLED } from "@/config/auth-flags";
@@ -10,6 +11,9 @@ import { emailError, safeReturnTo } from "@/lib/customer/validation";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/account_/sign-in")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/account", statusCode: 302 });
+  },
   validateSearch: (search: Record<string, unknown>): { returnTo?: string | undefined } => ({
     returnTo: typeof search["returnTo"] === "string" ? (search["returnTo"] as string) : undefined,
   }),
