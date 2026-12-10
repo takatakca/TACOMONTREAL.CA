@@ -37,7 +37,7 @@ function SupportIndexPage() {
   const brand = useBrand();
   if (brand.id === "tacomontreal") {
     const phone = brandPhone(brand);
-    return <main className="mx-auto max-w-3xl p-8 pt-24"><h1>Taco Montréal — Assistance / Support / Ayuda</h1><p>Le suivi en ligne n’est pas encore disponible. Online order tracking is not yet available. El seguimiento en línea aún no está disponible.</p><p><a href={`tel:${phone.e164}`}>{phone.display}</a></p><p>Pour les commandes sur une plateforme de livraison, utilisez l’assistance de cette plateforme. For marketplace orders, use the app’s support. Para pedidos de plataformas de entrega, use la ayuda de la aplicación.</p><Link to="/locations">Succursales / Locations / Sucursales</Link></main>;
+    return <main className="mx-auto max-w-3xl p-8 pt-24"><h1>Taco Montréal — Assistance / Support / Ayuda</h1><p>Le suivi en ligne n’est pas encore disponible. Online order tracking is not yet available. El seguimiento en línea aún no está disponible.</p><p><a href={`tel:${phone.e164}`}>{phone.display}</a></p><p>Pour les commandes sur une plateforme de livraison, utilisez l’assistance de cette plateforme. For marketplace orders, use the app’s support. Para pedidos de plataformas de entrega, use la ayuda de la aplicación.</p><a href="/locations">Succursales / Locations / Sucursales</a></main>;
   }
   return <PPPSupportIndexPage />;
 }
