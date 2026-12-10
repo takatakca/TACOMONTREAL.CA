@@ -1,3 +1,5 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink, Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
@@ -20,7 +22,9 @@ import { brandSeo } from "@/lib/brand/facts";
 export const Route = createFileRoute("/contact")({
   head: () => {
     const brand = currentBrand();
-    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Contact` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/contact") }] }; }
+    if (brand.id === "tacomontreal") return tacoAnnexHead("contact", currentOrigin());
+    if (brand.id === "tacomontreal") return <TacoAnnexPage page="contact" />;
+  if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Contact` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/contact") }] }; }
     return {
     meta: [
       { title: "Contact | PPP Pizzeria Montréal" },
