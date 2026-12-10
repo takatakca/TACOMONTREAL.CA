@@ -1,5 +1,4 @@
 import { describe, expect, it, vi } from "vitest";
-import type { CustomerSessionView } from "../takatak-auth.functions";
 
 const mocks = vi.hoisted(() => ({
   brand: vi.fn(),
@@ -7,18 +6,13 @@ const mocks = vi.hoisted(() => ({
   configured: vi.fn(),
 }));
 
-// Exercise the actual server handler, not the HTTP transport.
-vi.mock("@tanstack/react-start", () => ({
-  createServerFn: () => ({ handler: (fn: unknown) => fn }),
-}));
 vi.mock("@/lib/brand/current", () => ({ currentBrandId: mocks.brand }));
 vi.mock("../takatak-auth.server", () => ({
   currentTakatakCustomer: mocks.customer,
   takatakAuthConfigured: mocks.configured,
 }));
 
-import { getCustomerSession } from "../takatak-auth.functions";
-const read = getCustomerSession as unknown as () => Promise<CustomerSessionView>;
+import { readCustomerSession as read } from "../customer-session.server";
 
 describe("Taco session isolation", () => {
   it("does not read a shared customer or provider configuration on Taco", async () => {
