@@ -25,6 +25,23 @@ export function OrderSheet() {
   const [address, setAddress] = useState<string | null>(null);
   if (!orderSheetOpen) return null;
 
+  // Until Taco checkout and branch routing are certified, expose only the confirmed contact.
+  if (brand.id === "tacomontreal") {
+    const phone = brandPhone(brand);
+    return (
+      <div className="fixed inset-0 z-[85] flex items-end justify-center bg-background/85 sm:items-center">
+        <div role="dialog" aria-label={brand.name} className="w-full max-w-xl border border-border bg-card p-5">
+          <div className="flex items-center justify-between">
+            <h2 className="font-display text-2xl">{brand.name}</h2>
+            <button onClick={closeOrderSheet} aria-label={t("Close", "Fermer", "Cerrar")}><X className="h-5 w-5" /></button>
+          </div>
+          <p className="mt-4">{t("Online ordering is not yet available. Contact the restaurant for availability.", "La commande en ligne n’est pas encore disponible. Contactez le restaurant pour connaître les disponibilités.", "Los pedidos en línea aún no están disponibles. Contacta con el restaurante para consultar la disponibilidad.")}</p>
+          <a className="mt-4 block underline" href={`tel:${phone.e164}`}>{phone.display}</a>
+        </div>
+      </div>
+    );
+  }
+
   const channels = orderChannels(location, mode);
   const direct = channels.find((c) => c.id === "direct");
   const pppPhone = channels.find((c) => c.id === "phone");
