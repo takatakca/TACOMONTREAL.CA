@@ -102,6 +102,7 @@ export const cloverPhotoIds: string[] = [
   "JE8906EWHC53T",
   "JJRB835A5C4V2",
   "JX7E4HAPBSHAA",
+  "K199BVVZJ3WEP",
   "K3GJ1FFGXMXH0",
   "K594K709BHENC",
   "KAHRY3GB43ZR8",
