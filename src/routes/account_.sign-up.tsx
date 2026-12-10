@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { MailCheck } from "lucide-react";
 import { AuthShell } from "@/components/account/auth-shell";
 import { GoogleButton } from "@/components/auth/google-button";
@@ -18,6 +19,9 @@ import {
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/account_/sign-up")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/account", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "Create your PPP account | PPP Pizzeria NDG" },
