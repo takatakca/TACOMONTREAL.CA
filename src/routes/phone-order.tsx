@@ -161,7 +161,10 @@ function PhoneOrderPage() {
                   to="/order"
                   className="mt-2 inline-block font-display text-sm uppercase leading-none text-primary hover:underline"
                 >
-                  {t("Go to Taco Mexican Direct ordering", "Aller à la commande Taco Mexican Direct")}
+                  {t(
+                    "Go to Taco Mexican Direct ordering",
+                    "Aller à la commande Taco Mexican Direct",
+                  )}
                 </Link>
               </div>
             </div>

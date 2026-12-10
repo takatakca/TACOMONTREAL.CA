@@ -234,7 +234,10 @@ function GiftCards() {
               className="mt-5 flex w-full items-center justify-center bg-primary px-4 py-3.5 text-center font-display text-xl uppercase leading-none text-primary-foreground focus-ppp"
               style={{ boxShadow: "var(--shadow-glow)" }}
             >
-              {t("Call Taco Mexican for availability", "Appeler Taco Mexican pour la disponibilité")}
+              {t(
+                "Call Taco Mexican for availability",
+                "Appeler Taco Mexican pour la disponibilité",
+              )}
             </a>
             <p className="mt-3 text-center text-sm text-muted-foreground">
               {t(

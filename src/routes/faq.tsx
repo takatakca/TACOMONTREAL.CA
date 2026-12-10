@@ -22,7 +22,8 @@ export const Route = createFileRoute("/faq")({
       { property: "og:title", content: "Taco Mexican FAQ" },
       {
         property: "og:description",
-        content: "Searchable answers about ordering, delivery, accounts and Taco Mexican locations.",
+        content:
+          "Searchable answers about ordering, delivery, accounts and Taco Mexican locations.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -44,7 +44,10 @@ export function buildStoryTimeline(
     const current = lifecycleCopy[location.lifecycleStatus];
     let note = current.note;
     if (id === "loc-montreal-nord" && location.lifecycleStatus === "closed") {
-      note = { en: "Where Taco Mexican started · closed", fr: "Là où Taco Mexican a commencé · fermé" };
+      note = {
+        en: "Where Taco Mexican started · closed",
+        fr: "Là où Taco Mexican a commencé · fermé",
+      };
     }
     if (id === "loc-ndg-somerled" && location.lifecycleStatus === "open") {
       note = { en: "Flagship kitchen · open", fr: "Cuisine phare · ouverte" };

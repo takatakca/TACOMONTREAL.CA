@@ -20,7 +20,8 @@ export const Route = createFileRoute("/support/")({
       { property: "og:title", content: "Taco Mexican Support" },
       {
         property: "og:description",
-        content: "Order help, routed intelligently — Taco Mexican Direct, phone or marketplace orders.",
+        content:
+          "Order help, routed intelligently — Taco Mexican Direct, phone or marketplace orders.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

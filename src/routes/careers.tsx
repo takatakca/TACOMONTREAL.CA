@@ -67,7 +67,10 @@ const roles = [
   {
     icon: Wrench,
     en: { t: "Management", d: "Shift leads and store management across Taco Mexican locations." },
-    fr: { t: "Gestion", d: "Chefs de quart et gestion de commerce dans les emplacements Taco Mexican." },
+    fr: {
+      t: "Gestion",
+      d: "Chefs de quart et gestion de commerce dans les emplacements Taco Mexican.",
+    },
   },
 ];
 

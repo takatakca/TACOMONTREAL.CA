@@ -248,7 +248,10 @@ function TrackPage() {
                   to="/order"
                   className="press-tap inline-flex items-center border border-border px-4 py-2.5 font-display text-sm uppercase leading-none hover:border-primary focus-ppp"
                 >
-                  {t("Place a Taco Mexican Direct order", "Passer une commande Taco Mexican Direct")}
+                  {t(
+                    "Place a Taco Mexican Direct order",
+                    "Passer une commande Taco Mexican Direct",
+                  )}
                 </Link>
                 <CallbackSheet defaultReason="order_issue" />
               </div>

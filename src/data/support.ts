@@ -352,8 +352,10 @@ export const faqEntries: FaqEntry[] = [
   {
     id: "marketplace-vs-direct",
     category: "ordering",
-    questionEn: "What's the difference between Taco Mexican Direct and ordering through a delivery app?",
-    questionFr: "Quelle est la différence entre Taco Mexican Direct et une application de livraison?",
+    questionEn:
+      "What's the difference between Taco Mexican Direct and ordering through a delivery app?",
+    questionFr:
+      "Quelle est la différence entre Taco Mexican Direct et une application de livraison?",
     answerEn:
       "Taco Mexican Direct means you're ordering straight from this website or by phone — Taco Mexican handles the whole order. Uber Eats, DoorDash and SkipTheDishes are separate marketplaces: they own the order, the courier and the refund process for anything placed through them.",
     answerFr:

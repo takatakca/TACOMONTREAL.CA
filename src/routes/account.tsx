@@ -19,7 +19,8 @@ export const Route = createFileRoute("/account")({
       { name: "robots", content: "noindex" },
       {
         name: "description",
-        content: "Your Taco Mexican NDG account: recent orders, rewards points, favourites and gift cards.",
+        content:
+          "Your Taco Mexican NDG account: recent orders, rewards points, favourites and gift cards.",
       },
       { property: "og:title", content: "My Taco Mexican Account" },
       { property: "og:description", content: "Recent orders, rewards, favourites and gift cards." },

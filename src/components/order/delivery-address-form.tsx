@@ -101,7 +101,10 @@ export function DeliveryAddressForm({
             onChange={(e) => set("save", e.target.checked)}
             className="h-4 w-4 accent-[oklch(0.55_0.2_25)]"
           />
-          {t("Save this address to my Taco Mexican account", "Enregistrer cette adresse à mon compte Taco Mexican")}
+          {t(
+            "Save this address to my Taco Mexican account",
+            "Enregistrer cette adresse à mon compte Taco Mexican",
+          )}
         </label>
       )}
 

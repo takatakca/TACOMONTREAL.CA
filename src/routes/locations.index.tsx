@@ -22,7 +22,8 @@ export const Route = createFileRoute("/locations/")({
       { property: "og:title", content: "Taco Mexican Locations" },
       {
         property: "og:description",
-        content: "Find an open Taco Mexican, see what's coming soon, and read our location history.",
+        content:
+          "Find an open Taco Mexican, see what's coming soon, and read our location history.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/locations") },

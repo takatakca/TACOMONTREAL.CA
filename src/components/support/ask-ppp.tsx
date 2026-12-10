@@ -109,7 +109,10 @@ export function AskPPP({ onEscalate }: { onEscalate?: () => void }) {
                       </Link>
                     )}
                     <p className="mt-2 text-[0.6rem] uppercase tracking-[0.2em] text-muted-foreground/70">
-                      {t("Source: Taco Mexican help article", "Source : article d'aide Taco Mexican")}
+                      {t(
+                        "Source: Taco Mexican help article",
+                        "Source : article d'aide Taco Mexican",
+                      )}
                     </p>
                   </div>
                 );

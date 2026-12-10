@@ -25,7 +25,8 @@ export const Route = createFileRoute("/franchise")({
       { property: "og:title", content: "Franchise With Taco Mexican" },
       {
         property: "og:description",
-        content: "The brand, the food, the customer experience and the digital system behind Taco Mexican.",
+        content:
+          "The brand, the food, the customer experience and the digital system behind Taco Mexican.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
