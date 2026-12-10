@@ -1,0 +1,17 @@
+import { describe, expect, it } from "vitest";
+import { BRANDS } from "@/config/brands";
+import { brandSeo, llmsTxt } from "@/lib/brand/facts";
+import { brandJsonLd } from "@/lib/brand/schema";
+const taco = BRANDS.find(b => b.id === "tacomontreal")!;
+describe("Taco pending catalogue metadata", () => {
+  it("does not promise online ordering or expose historical prices", () => {
+    expect(brandSeo(taco).description).toContain("temporairement indisponible");
+    expect(llmsTxt(taco)).not.toContain("prix en dollars canadiens");
+    expect(llmsTxt(taco)).not.toContain("Commande en ligne directe");
+  });
+  it("does not publish offers or order actions", () => {
+    const json = JSON.stringify(brandJsonLd(taco));
+    expect(json).not.toContain('"@type":"Offer"');
+    expect(json).not.toContain('"@type":"OrderAction"');
+  });
+});
