@@ -1,4 +1,5 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ExternalLink, MapPin, Phone } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
@@ -12,6 +13,9 @@ import { orderingChannels } from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/locations/$slug")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/locations", statusCode: 302 });
+  },
   loader: ({ params }) => {
     const loc = locationBySlug(params.slug);
     if (!loc) throw notFound();
