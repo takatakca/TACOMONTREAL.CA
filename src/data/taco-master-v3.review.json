@@ -8,119 +8,153 @@
       "nameFr": "Nachos Steak",
       "basePriceCents": 1599,
       "pickupPriceCents": 1839,
-      "deliveryPriceCents": 1919
+      "deliveryPriceCents": 1919,
+      "cloverItemId": "NRZZ3XN458F8E",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "quesadillas-steak",
       "nameFr": "Quesadillas Steak",
       "basePriceCents": 1299,
       "pickupPriceCents": 1494,
-      "deliveryPriceCents": 1559
+      "deliveryPriceCents": 1559,
+      "cloverItemId": "7EF6BC6506X2A",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "tacos-boeuf-viande-hache",
       "nameFr": "Tacos Boeuf (Viande Hache)",
       "basePriceCents": 429,
       "pickupPriceCents": 493,
-      "deliveryPriceCents": 515
+      "deliveryPriceCents": 515,
+      "cloverItemId": "K199BVVZJ3WEP",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "quesadillas-buf",
       "nameFr": "Quesadillas Bœuf",
       "basePriceCents": 1333,
       "pickupPriceCents": 1533,
-      "deliveryPriceCents": 1600
+      "deliveryPriceCents": 1600,
+      "cloverItemId": "XN2YG06BHX63W",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "quesadillas-poulet",
       "nameFr": "Quesadillas Poulet",
       "basePriceCents": 1299,
       "pickupPriceCents": 1494,
-      "deliveryPriceCents": 1559
+      "deliveryPriceCents": 1559,
+      "cloverItemId": "G9ZZ2BG8P5J7P",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "nachos-buf",
       "nameFr": "Nachos Bœuf",
       "basePriceCents": 1499,
       "pickupPriceCents": 1724,
-      "deliveryPriceCents": 1799
+      "deliveryPriceCents": 1799,
+      "cloverItemId": "43W3XWAZ78VKA",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "nachos-poulet",
       "nameFr": "Nachos Poulet",
       "basePriceCents": 1599,
       "pickupPriceCents": 1839,
-      "deliveryPriceCents": 1919
+      "deliveryPriceCents": 1919,
+      "cloverItemId": "DAZQFAT9RX7DY",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "tacos-haricots-noir",
       "nameFr": "Tacos Haricots Noir",
       "basePriceCents": 389,
       "pickupPriceCents": 447,
-      "deliveryPriceCents": 467
+      "deliveryPriceCents": 467,
+      "cloverItemId": "9VT50FXQ4RFA6",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "tacos-poulet",
       "nameFr": "Tacos Poulet",
       "basePriceCents": 479,
       "pickupPriceCents": 551,
-      "deliveryPriceCents": 575
+      "deliveryPriceCents": 575,
+      "cloverItemId": "JDE3K8K9ETDB2",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "tacos-steak",
       "nameFr": "Tacos Steak",
       "basePriceCents": 479,
       "pickupPriceCents": 551,
-      "deliveryPriceCents": 575
+      "deliveryPriceCents": 575,
+      "cloverItemId": "CC2JG7EYN9QTG",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "quesadillas-haricots-noirs",
       "nameFr": "Quesadillas Haricots Noirs",
       "basePriceCents": 1233,
       "pickupPriceCents": 1418,
-      "deliveryPriceCents": 1480
+      "deliveryPriceCents": 1480,
+      "cloverItemId": "TQ3WPBPYVFH20",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "burritos-haricots-noirs",
       "nameFr": "Burritos Haricots Noirs",
       "basePriceCents": 849,
       "pickupPriceCents": 976,
-      "deliveryPriceCents": 1019
+      "deliveryPriceCents": 1019,
+      "cloverItemId": "CSH40D9HQ784J",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "burritos-buf",
       "nameFr": "Burritos Bœuf",
       "basePriceCents": 949,
       "pickupPriceCents": 1091,
-      "deliveryPriceCents": 1139
+      "deliveryPriceCents": 1139,
+      "cloverItemId": "D7D8QVXBP0HSJ",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "burritos-poulet",
       "nameFr": "Burritos Poulet",
       "basePriceCents": 999,
       "pickupPriceCents": 1149,
-      "deliveryPriceCents": 1199
+      "deliveryPriceCents": 1199,
+      "cloverItemId": "TJFWSWFXW2XDP",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "burritos-steak",
       "nameFr": "Burritos Steak",
       "basePriceCents": 999,
       "pickupPriceCents": 1149,
-      "deliveryPriceCents": 1199
+      "deliveryPriceCents": 1199,
+      "cloverItemId": "Q8T19M23HZB8P",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "nachos-haricots-noirs",
       "nameFr": "Nachos Haricots Noirs",
       "basePriceCents": 1149,
       "pickupPriceCents": 1321,
-      "deliveryPriceCents": 1379
+      "deliveryPriceCents": 1379,
+      "cloverItemId": "PSV66A91RNA7E",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "nachos-fromage-en-sauce",
       "nameFr": "Nachos Fromage en Sauce",
       "basePriceCents": 999,
       "pickupPriceCents": 1149,
-      "deliveryPriceCents": 1199
+      "deliveryPriceCents": 1199,
+      "cloverItemId": "HY7370H42A8PJ",
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     },
     {
       "id": "tacos-trio-familiale",
@@ -137,7 +171,8 @@
         "PHM7GRQTSRGAR",
         "T5CV37PHXR2SC",
         "1Y5KHW7HFBRTJ"
-      ]
+      ],
+      "cloverMappingSource": "src/config/clover-item-map.ts"
     }
   ]
 }
