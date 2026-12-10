@@ -1,6 +1,8 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
+import { currentOrigin } from "@/lib/brand/current";
 import { useBrand } from "@/context/brand";
 import { currentBrandId } from "@/lib/brand/current";
-import { KITCHENS, hoursText } from "@/config/brands";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight, MapPin, Navigation } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
@@ -34,7 +36,7 @@ const DESC_EN =
   "PPP Pizzeria started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
 
 export const Route = createFileRoute("/about")({
-  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — À propos" }, { name: "description", content: "Tacos, burritos, quesadillas et nachos à NDG et Saint-Léonard." }], links: [{ rel: "canonical", href: canonicalUrl("/about") }] }) : ({
+  head: () => currentBrandId() === "tacomontreal" ? tacoAnnexHead("about", currentOrigin()) : ({
     meta: [
       { title: TITLE_EN },
       { name: "description", content: DESC_EN },
@@ -95,7 +97,7 @@ function Rule() {
 
 function AboutPage() {
   const brand = useBrand();
-  if (brand.id === "tacomontreal") return <main className="mx-auto max-w-3xl p-8"><h1>Taco Montréal — À propos / About / Acerca de</h1><p>{brand.description.fr}</p><p>{brand.description.en}</p><p>Tacos, burritos, quesadillas y nachos en NDG y Saint-Léonard.</p><ul>{brand.kitchens.map(({ kitchen }) => { const k = KITCHENS[kitchen]; return <li key={kitchen}>{k.labelFr} — {k.street}, {hoursText(k, "fr")}</li>; })}</ul><a href="/support">Assistance / Support / Ayuda</a></main>;
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="about" />;
   return <PPPAboutPage />;
 }
 
