@@ -13,6 +13,8 @@ import { MenuImage } from "@/components/menu/menu-item-image";
 import { DeliveryAddressSheet } from "@/components/order/delivery-address-sheet";
 import { usePPP, useSelectedLocation } from "@/context/ppp-store";
 import { menuRepository } from "@/lib/menu-repository";
+import { useBrand } from "@/context/brand";
+import { brandItems } from "@/lib/brand/facts";
 import { cartTotals } from "@/lib/cart";
 import { useVoiceSearch } from "@/hooks/use-voice-search";
 import type { MenuItem } from "@/data/menu";
@@ -55,7 +57,17 @@ function OrderPage() {
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/order" });
   const location = useSelectedLocation();
-  const categories = menuRepository.getCategories(locationId);
+  const brand = useBrand();
+  // Une marque franchise ne commande que ses propres plats (jamais le catalogue complet de PPP).
+  const own = useMemo(
+    () => (brand.id === "ppp" ? null : new Set(brandItems(brand).map((i) => i.id))),
+    [brand],
+  );
+  const categories = menuRepository
+    .getCategories(locationId)
+    .filter(
+      (c) => !own || menuRepository.getItemsInCategory(c.id, locationId).some((i) => own.has(i.id)),
+    );
   const [activeCategory, setActiveCategory] = useState(search.category || categories[0]?.id || "");
   const [query, setQuery] = useState(search.q ?? "");
   const [filter, setFilter] = useState<"all" | "popular" | "deals">("all");
@@ -91,17 +103,21 @@ function OrderPage() {
     voice.status === "denied" || voice.status === "unsupported" || voice.status === "error";
 
   const results = useMemo(() => {
-    const base =
+    let base =
       query.trim().length > 0
         ? menuRepository.search({ query, language: lang, locationId }).items
         : menuRepository.getItemsInCategory(activeCategory, locationId);
+    if (own) base = base.filter((i) => own.has(i.id));
     if (filter === "popular") return base.filter((i) => i.badges.includes("popular"));
     if (filter === "deals") return base.filter((i) => i.compareAtPrice != null);
     return base;
-  }, [query, lang, locationId, activeCategory, filter]);
+  }, [query, lang, locationId, activeCategory, filter, own]);
 
   const activeName = categories.find((c) => c.id === activeCategory);
-  const popular = useMemo(() => menuRepository.getPopularItems(locationId, 10), [locationId]);
+  const popular = useMemo(() => {
+    const all = menuRepository.getPopularItems(locationId, 40);
+    return (own ? all.filter((i) => own.has(i.id)) : all).slice(0, 10);
+  }, [locationId, own]);
 
   return (
     <div className="min-h-dvh bg-background pb-28 lg:pb-0">

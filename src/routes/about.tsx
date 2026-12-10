@@ -24,6 +24,10 @@ import {
   type RestaurantLocation,
 } from "@/config/locations";
 import { externalPresence } from "@/config/external-presence";
+import { useBrand, brandKitchens } from "@/context/brand";
+import { currentBrand } from "@/lib/brand/current";
+import { brandPhone, hoursText, type Brand } from "@/config/brands";
+import { factualAbout } from "@/lib/brand/facts";
 
 const TITLE_EN = "Our Story | PPP Pizzeria Montreal";
 const TITLE_FR = "Notre histoire | PPP Pizzeria Montréal";
@@ -31,49 +35,67 @@ const DESC_EN =
   "PPP Pizzeria started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: TITLE_EN },
-      { name: "description", content: DESC_EN },
-      { property: "og:title", content: TITLE_EN },
-      { property: "og:description", content: DESC_EN },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: canonicalUrl("/about") },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: canonicalUrl("/about") }],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "AboutPage",
-              "@id": canonicalUrl("/about"),
-              url: canonicalUrl("/about"),
-              name: TITLE_EN,
-              description: DESC_EN,
-              about: { "@type": "Organization", name: "PPP Pizzeria", url: SITE_URL },
-            },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Our Story",
-                  item: canonicalUrl("/about"),
-                },
-              ],
-            },
-          ],
-        }),
-      },
-    ],
-  }),
+  head: () => {
+    const b = currentBrand();
+    if (b.id !== "ppp") {
+      const d = `À propos de ${b.name} : adresses, téléphone et menu.`;
+      return {
+        meta: [
+          { title: `À propos | ${b.name}` },
+          { name: "description", content: d },
+          { property: "og:title", content: `À propos | ${b.name}` },
+          { property: "og:description", content: d },
+          { property: "og:url", content: canonicalUrl("/about") },
+        ],
+        links: [{ rel: "canonical", href: canonicalUrl("/about") }],
+      };
+    }
+    return pppAboutHead();
+  },
   component: AboutPage,
+});
+
+const pppAboutHead = () => ({
+  meta: [
+    { title: TITLE_EN },
+    { name: "description", content: DESC_EN },
+    { property: "og:title", content: TITLE_EN },
+    { property: "og:description", content: DESC_EN },
+    { property: "og:type", content: "website" },
+    { property: "og:url", content: canonicalUrl("/about") },
+    { name: "twitter:card", content: "summary_large_image" },
+  ],
+  links: [{ rel: "canonical", href: canonicalUrl("/about") }],
+  scripts: [
+    {
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AboutPage",
+            "@id": canonicalUrl("/about"),
+            url: canonicalUrl("/about"),
+            name: TITLE_EN,
+            description: DESC_EN,
+            about: { "@type": "Organization", name: "PPP Pizzeria", url: SITE_URL },
+          },
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Our Story",
+                item: canonicalUrl("/about"),
+              },
+            ],
+          },
+        ],
+      }),
+    },
+  ],
 });
 
 /* ------------------------------- helpers -------------------------------- */
@@ -91,6 +113,63 @@ function Rule() {
 /* --------------------------------- page --------------------------------- */
 
 function AboutPage() {
+  const brand = useBrand();
+  return brand.id === "ppp" ? <PppAboutPage /> : <BrandAboutPage brand={brand} />;
+}
+
+/** Page « À propos » d'une marque franchise : uniquement les textes et données de la marque (aucune histoire PPP). */
+function BrandAboutPage({ brand }: { brand: Brand }) {
+  const { lang } = usePPP();
+  const l = lang === "fr" ? "fr" : "en";
+  const phone = brandPhone(brand);
+  return (
+    <div className="min-h-screen bg-background pb-16 lg:pb-0">
+      <PPPHeader />
+      <main className="mx-auto max-w-3xl px-4 pb-16 pt-20 lg:pt-28">
+        <h1 className="font-display text-4xl uppercase">
+          {l === "fr" ? `À propos de ${brand.name}` : `About ${brand.name}`}
+        </h1>
+        <div className="mt-4 space-y-3 text-muted-foreground">
+          <p>{factualAbout(brand, l)}</p>
+          {brand.about[l].map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
+        <h2 className="mt-8 font-display text-2xl uppercase">
+          {l === "fr" ? "Adresses, heures et téléphone" : "Addresses, hours and phone"}
+        </h2>
+        <div className="mt-3 grid gap-4 sm:grid-cols-2">
+          {brandKitchens(brand, lang).map(({ kitchen }) => (
+            <address key={kitchen.id} className="not-italic text-sm text-muted-foreground">
+              <p className="font-semibold text-foreground">
+                {brand.name} · {l === "fr" ? kitchen.labelFr : kitchen.labelEn}
+              </p>
+              <p>
+                {kitchen.street}, {kitchen.city} (Québec) {kitchen.postalCode}
+              </p>
+              <p>{hoursText(kitchen, lang)}</p>
+              <a href={`tel:${phone.e164}`} className="underline">
+                {phone.display}
+              </a>
+            </address>
+          ))}
+        </div>
+        <p className="mt-8">
+          <Link to="/menu" className="font-semibold text-accent underline">
+            {l === "fr" ? "Voir le menu" : "See the menu"}
+          </Link>
+        </p>
+      </main>
+      <PPPFooter />
+      <MobileOrderBar />
+      <SearchOverlay />
+      <LocationSheet />
+      <OrderSheet />
+    </div>
+  );
+}
+
+function PppAboutPage() {
   const { t } = usePPP();
   const { containerRef, layer } = usePointerDepth(5);
 
