@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { currentBrandId } from "@/lib/brand/current";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { MailCheck } from "lucide-react";
 import { AuthShell } from "@/components/account/auth-shell";
 import { Field } from "@/components/account/field";
@@ -9,6 +10,9 @@ import { emailError, maskEmail } from "@/lib/customer/validation";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/account_/forgot-password")({
+  beforeLoad: () => {
+    if (currentBrandId() === "tacomontreal") throw redirect({ to: "/account", statusCode: 302 });
+  },
   head: () => ({
     meta: [
       { title: "Reset your PPP password | PPP Pizzeria NDG" },
