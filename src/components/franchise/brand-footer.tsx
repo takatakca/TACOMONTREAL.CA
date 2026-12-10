@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { tacoDescriptionEs, tacoHours } from "@/lib/brand/taco-public";
 import { usePPP } from "@/context/ppp-store";
 import { useBrand } from "@/context/brand";
 import { KITCHENS, brandPhone, hoursText } from "@/config/brands";
@@ -17,7 +18,7 @@ export function BrandFooter() {
         <div>
           <PPPLogo variant="footer" withWordmark />
           <p className="mt-3 max-w-sm text-sm text-muted-foreground">
-            {lang === "fr" ? brand.description.fr : brand.description.en}
+            {brand.id === "tacomontreal" && lang === "es" ? tacoDescriptionEs : lang === "fr" ? brand.description.fr : brand.description.en}
           </p>
           <a
             href={`tel:${phone.e164}`}
@@ -39,7 +40,7 @@ export function BrandFooter() {
                   <br />
                   {k.city} (Québec) {k.postalCode}
                 </p>
-                <p className="mt-1">{hoursText(k, lang)}</p>
+                <p className="mt-1">{brand.id === "tacomontreal" ? tacoHours(k, lang) : hoursText(k, lang)}</p>
               </address>
             );
           })}
