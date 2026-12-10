@@ -35,7 +35,7 @@ export const Route = createFileRoute("/faq")({
   component: FaqPage,
 });
 
-function FaqPage() {
+export function FaqPage() {
   const brand = useBrand();
   if (brand.id === "tacomontreal") return <main className="mx-auto max-w-3xl p-8"><h1>Taco Montréal — FAQ</h1><h2>Succursales / Locations / Sucursales</h2><ul>{brand.kitchens.map(({ kitchen }) => { const k = KITCHENS[kitchen]; return <li key={kitchen}>{k.labelFr} — {k.street}, {k.city}</li>; })}</ul><h2>Commandes en ligne / Online orders / Pedidos en línea</h2><p>Non disponibles actuellement. Not currently available. No disponibles actualmente.</p><h2>Comptes clients / Customer accounts / Cuentas de clientes</h2><p>Non disponibles actuellement. Not currently available. No disponibles actualmente.</p><a href="/support">Assistance / Support / Ayuda</a></main>;
   return <PPPFaqPage />;
