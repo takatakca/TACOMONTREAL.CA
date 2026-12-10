@@ -1,4 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useBrand } from "@/context/brand";
+import { currentBrandId } from "@/lib/brand/current";
 import { PPPHeader } from "@/components/layout/ppp-header";
 import { PPPFooter } from "@/components/layout/ppp-footer";
 import { MobileOrderBar } from "@/components/layout/mobile-order-bar";
@@ -13,7 +15,7 @@ import { useCustomerSession } from "@/lib/customer/session";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/account")({
-  head: () => ({
+  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Compte client" }, { name: "robots", content: "noindex" }] }) : ({
     meta: [
       { title: "My PPP Account | PPP Pizzeria NDG" },
       { name: "robots", content: "noindex" },
@@ -33,6 +35,12 @@ export const Route = createFileRoute("/account")({
 });
 
 function AccountPage() {
+  const brand = useBrand();
+  if (brand.id === "tacomontreal") return <main className="p-8"><h1>Taco Montréal — Compte client</h1><p>Les comptes clients ne sont pas encore disponibles. Customer accounts are not yet available. Las cuentas de clientes aún no están disponibles.</p><Link to="/">Taco Montréal</Link></main>;
+  return <PPPAccountPage />;
+}
+
+function PPPAccountPage() {
   const { t } = usePPP();
   const { status, customer, accountsAvailable } = useCustomerSession();
 
