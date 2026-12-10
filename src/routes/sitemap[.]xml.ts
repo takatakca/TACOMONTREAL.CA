@@ -22,8 +22,17 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/order", changefreq: "daily", priority: "0.6" },
           { path: "/gift-cards", changefreq: "monthly", priority: "0.4" },
         ];
+        const taco: SitemapEntry[] = [
+          { path: "/", changefreq: "weekly", priority: "1.0" },
+          { path: "/menu", changefreq: "weekly", priority: "0.6" },
+          { path: "/locations", changefreq: "weekly", priority: "0.8" },
+          { path: "/about", changefreq: "monthly", priority: "0.5" },
+          { path: "/support", changefreq: "monthly", priority: "0.5" },
+          { path: "/faq", changefreq: "monthly", priority: "0.5" },
+          { path: "/phone-order", changefreq: "monthly", priority: "0.5" },
+        ];
         const entries: SitemapEntry[] =
-          currentBrand().id !== "ppp"
+          currentBrand().id === "tacomontreal" ? taco : currentBrand().id !== "ppp"
             ? franchise
             : [
                 { path: "/marques", changefreq: "weekly", priority: "0.8" },
