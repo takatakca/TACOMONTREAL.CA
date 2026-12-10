@@ -136,6 +136,8 @@ export function toView(order: InternalOrder): OrderView {
 export const checkOrder = createServerFn({ method: "POST" })
   .inputValidator((input: PlaceOrderInput) => input)
   .handler(async ({ data }): Promise<{ valid: boolean; errors: OrderError[] }> => {
+    const { currentBrandId } = await import("@/lib/brand/current");
+    if (currentBrandId() === "tacomontreal") { const { orderError } = await import("./errors"); return { valid: false, errors: [orderError("provider_unavailable")] }; }
     const { validateOrder } = await import("./order-service");
     return validateOrder(data);
   });
@@ -193,6 +195,8 @@ export const cancelMyOrder = createServerFn({ method: "POST" })
   .handler(async ({ data }): Promise<PlaceOrderResponse> => {
     const { canReadOrder } = await import("@/lib/security/order-access.server");
     const { orderError } = await import("./errors");
+    const { currentBrandId } = await import("@/lib/brand/current");
+    if (currentBrandId() === "tacomontreal") return { ok: false, order: null, error: orderError("order_not_found") };
     if (!isGuestOrderCancelInput(data) || !canReadOrder(data.orderId)) {
       return { ok: false, order: null, error: orderError("order_not_found") };
     }
@@ -209,6 +213,8 @@ export const listMyOrders = createServerFn({ method: "POST" })
   .handler(async ({ data }): Promise<{ orders: OrderView[] }> => {
     // Never allow malformed JSON or a non-string phone to throw on .replace().
     // A valid phone is just a filter, never an authorization to read a receipt.
+    const { currentBrandId } = await import("@/lib/brand/current");
+    if (currentBrandId() === "tacomontreal") return { orders: [] };
     if (!isGuestOrderListInput(data)) return { orders: [] };
     // A phone is only an additional filter. It NEVER authorizes an order by itself.
     const { readableOrderIds } = await import("@/lib/security/order-access.server");
@@ -231,6 +237,8 @@ export const listMyOrders = createServerFn({ method: "POST" })
 export const getOrderById = createServerFn({ method: "POST" })
   .inputValidator((input: { orderId: string }) => input)
   .handler(async ({ data }): Promise<{ order: OrderView | null }> => {
+    const { currentBrandId } = await import("@/lib/brand/current");
+    if (currentBrandId() === "tacomontreal") return { order: null };
     if (!isGuestOrderReadInput(data)) return { order: null };
     const { canReadOrder } = await import("@/lib/security/order-access.server");
     const { currentTakatakCustomer } = await import("@/lib/security/takatak-auth.server");
