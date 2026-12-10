@@ -25,7 +25,42 @@ jobs:
         if: success() || failure()
         run: bun run typecheck
       - name: Nitro build
+        id: build
         if: success() || failure()
         env:
           NITRO_PRESET: node-server
         run: bun run build
+      - name: Set up Python for browser checks
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chromium test runtime
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Local mobile Chromium checks
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        env:
+          NITRO_HOST: '127.0.0.1'
+          NITRO_PORT: '4173'
+        run: |
+          mkdir -p artifacts/taco-browser
+          node .output/server/index.mjs > artifacts/taco-browser/server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:4173/healthz >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://localhost:4173/healthz
+          python tests/taco_browser.py
+      - name: Retain local browser evidence
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: taco-browser-evidence
+          path: artifacts/taco-browser/
+          if-no-files-found: ignore
+          retention-days: 7
