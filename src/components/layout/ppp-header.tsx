@@ -41,6 +41,16 @@ const mobileLinks: Array<{ key: TranslationKey; href: string }> = [
 ];
 
 export function PPPHeader() {
+  const brand = useBrand();
+  return brand.id === "tacomontreal" ? <TacoHeader /> : <SharedHeader />;
+}
+
+function TacoHeader() {
+  const { t } = usePPP();
+  return <header className="fixed inset-x-0 top-0 z-[60] border-b border-border bg-background"><div className="mx-auto flex min-h-14 max-w-[110rem] flex-wrap items-center justify-between gap-2 px-3 py-2"><a href="/" className="font-display text-lg uppercase">Taco Montréal</a><nav aria-label={t("Navigation", "Navigation", "Navegación")} className="flex flex-wrap items-center gap-3 text-sm"><a href="/menu">{t("Menu", "Menu", "Menú")}</a><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a><LanguageSwitcher variant="compact" /></nav></div></header>;
+}
+
+function SharedHeader() {
   const { mode, openSearch, openLocationSheet, openOrderSheet, t, tr } = usePPP();
   const location = useSelectedRestaurantLocation();
   const [open, setOpen] = useState(false);
