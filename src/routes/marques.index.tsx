@@ -40,7 +40,7 @@ export const Route = createFileRoute("/marques/")({
         {
           type: "application/ld+json",
           children: JSON.stringify(
-            kitchenListJsonLd(currentOrigin(), brandsInKitchen(kitchen), k.labelFr),
+            kitchenListJsonLd(currentOrigin(), brandsInKitchen(kitchen, currentBrand().id), k.labelFr),
           ),
         },
       ],

@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { isNotFound, isRedirect } from "@tanstack/react-router";
 import { currentBrandId } from "@/lib/brand/current";
+import { brandsInKitchen } from "@/lib/brand/facts";
 import { Route as BrandPage } from "@/routes/marques.$brandId";
 import { Route as KitchenPage } from "@/routes/marques.index";
 
@@ -33,5 +34,22 @@ describe("Taco cross-brand routing", () => {
     vi.mocked(currentBrandId).mockReturnValue("ppp");
     expect(() => detail({params: {brandId: "ooeuf"}})).not.toThrow();
     expect(() => index()).not.toThrow();
+  });
+});
+
+describe("Taco kitchen brand scope (PR #4 reconciliation)", () => {
+  it("returns only Taco in the two authorized kitchens", () => {
+    for (const kitchen of ["ndg", "st-leonard"] as const) {
+      expect(brandsInKitchen(kitchen, "tacomontreal").map((brand) => brand.id)).toEqual(["tacomontreal"]);
+    }
+  });
+  it("does not expose Taco or other brands for the excluded Hochelaga kitchen", () => {
+    expect(brandsInKitchen("hochelaga", "tacomontreal")).toEqual([]);
+  });
+  it("keeps the historical shared-kitchen list for PPP and other domains", () => {
+    const historical = brandsInKitchen("ndg");
+    expect(historical.some((brand) => brand.id === "ppp")).toBe(true);
+    expect(brandsInKitchen("ndg", "ppp")).toEqual(historical);
+    expect(brandsInKitchen("ndg", "ooeuf")).toEqual(historical);
   });
 });

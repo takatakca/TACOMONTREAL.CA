@@ -457,7 +457,7 @@ function SameKitchen({ brand }: { brand: Brand }) {
   const options = listKitchens(site);
   const kitchen: KitchenId =
     brand.kitchens.map((k) => k.kitchen).find((k) => options.includes(k)) ?? defaultKitchen(site);
-  const others = brandsInKitchen(kitchen).filter((b) => b.id !== brand.id);
+  const others = brandsInKitchen(kitchen, site.id).filter((b) => b.id !== brand.id);
   if (others.length === 0) return null;
   return (
     <section aria-labelledby="same-kitchen" className="border-t border-border">
@@ -553,7 +553,8 @@ export function CartBar() {
  */
 export function KitchenView({ kitchen, options }: { kitchen: KitchenId; options: KitchenId[] }) {
   const { t, lang } = usePPP();
-  const brands = brandsInKitchen(kitchen);
+  const site = useBrand();
+  const brands = brandsInKitchen(kitchen, site.id);
   const k = KITCHENS[kitchen];
   const l = lang === "fr" ? "fr" : "en";
 

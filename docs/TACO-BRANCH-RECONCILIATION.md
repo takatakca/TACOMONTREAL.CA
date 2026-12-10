@@ -1,0 +1,47 @@
+# Taco Montréal — Réconciliation technique PR #4 / site-v1 (revue du 10 décembre 2026)
+
+Base de travail 7560417fd2d74257ab6ab184ec015a0d80a2f7b6 ; PR #4 d28bc103ad1ea169fab5f386bd267ec36d3e8879 ; ancêtre commun d28285ea41a00a4823210aa4fcef535a6d616d38. Comparaison bidirectionnelle : 197/57 commits propres, 95/107 chemins modifiés, 33 chemins communs. Revue des contenus aux deux SHA, différences de lignes et protections existantes. Ne constitue ni un merge Git ni une résolution exhaustive des 74 fichiers exclusifs clone. Conserver site-v1 comme base de travail, pas une décision de branche production. Portage manuel limité des 3 chemins compatibles et 3 cas de test ; aucune activation marchande. CI de cette nouvelle révision obligatoire.
+
+| Chemin commun | Décision de réconciliation |
+|---|---|
+| NOTES.md | Conserver les deux historiques par référence ; lire WORKLOG et NOTES du clone ; ne pas remplacer le journal certifié. |
+| src/components/franchise/brand-store.tsx | Porter le filtrage contextuel des marques par cuisine ; garder TacoPendingStore, absence de panier, prix et liens marchands. |
+| src/components/layout/location-sheet.tsx | site-v1 : deux cuisines de la marque, pas de sélecteur PPP. |
+| src/components/layout/order-sheet.tsx | site-v1 : téléphone et avis indisponible ; ne pas rétablir checkout partagé. |
+| src/components/layout/ppp-header.tsx | site-v1 : TacoHeader distinct FR/EN/ES, garder PPP pour PPP. |
+| src/context/brand.tsx | site-v1 : sémantique PPP explicite ; ne pas renommer commentaires PPP en Taco. |
+| src/lib/brand/facts.ts | Porter le paramètre optionnel siteBrandId de PR4 ; garder les faits/SEO/llms et garde checkout Taco. |
+| src/routes/about.tsx | site-v1 : annexes trilingues et métadonnées propres ; ne pas reprendre le rendu générique sans contrôle. |
+| src/routes/account.tsx | site-v1 : notice sans compte PPP, pas de collecte. |
+| src/routes/account_.forgot-password.tsx | site-v1 : redirection /account ; pas de réinitialisation non certifiée. |
+| src/routes/account_.sign-in.tsx | site-v1 : redirection /account ; pas de login PPP sous nom Taco. |
+| src/routes/account_.sign-up.tsx | site-v1 : redirection /account ; pas de création de compte/récompenses fictive. |
+| src/routes/api/public/webhooks/provider.ts | site-v1 : refus Taco 503/no-store ; ne pas retirer garde. |
+| src/routes/careers.tsx | site-v1 : redirection /support ; clone décrit pizza/rôtisserie sous Taco. |
+| src/routes/checkout.tsx | site-v1 : annexe sans paiement ; clone affiche Clover/Interac non certifiés. |
+| src/routes/connect.tsx | site-v1 : redirection /support ; filtrage liens vides du clone utile seulement après confirmation des canaux. |
+| src/routes/contact.tsx | site-v1 : annexe trilingue sans collecte/promesse de suivi non certifiée. |
+| src/routes/faq.tsx | site-v1 : FAQ Taco vérifiée et trilingue. |
+| src/routes/franchise.tsx | site-v1 : redirection /support ; pas d'offre franchise non certifiée. |
+| src/routes/gift-cards.tsx | site-v1 : notice sans achat ; conserver idée aperçu clone uniquement si programme validé. |
+| src/routes/help.tsx | site-v1 : redirection /support. |
+| src/routes/index.tsx | site-v1 : OG non certifiée retirée, pas de métadonnées pizza/poulet/poutine Taco. |
+| src/routes/locations.$slug.tsx | site-v1 : redirection /locations pour ne pas exposer lieux hérités. |
+| src/routes/locations.index.tsx | site-v1 : deux succursales, exclut Hochelaga et Montréal-Nord. |
+| src/routes/marques.index.tsx | Porter le filtre du JSON-LD avec siteBrandId, garder redirection Taco vers accueil. |
+| src/routes/menu.tsx | site-v1 : menu en vérification, vitrine isolée. Reprendre filtre produits PR4 uniquement après validation catalogue et prix. |
+| src/routes/offers.tsx | site-v1 : annexe sans rabais fictif (clone mentionne poulet/pizza). |
+| src/routes/order.tsx | site-v1 : annexe noindex, sans panier/commande ; filtre produits clone à revoir après preuves commerciales. |
+| src/routes/phone-order.tsx | site-v1 : téléphone de marque, sans callback ni commande en ligne non certifiés. |
+| src/routes/rewards.tsx | site-v1 : annexe sans points ou inscription, conserver transparence clone. |
+| src/routes/support.index.tsx | site-v1 : assistance trilingue sans formulaires ou plateformes non certifiés. |
+| src/routes/support.order.tsx | site-v1 : redirection /support, pas de recherche de commandes PPP. |
+| src/routes/track.tsx | site-v1 : redirection /support ; clone conserve clé ppp_direct, pas de suivi LIVE Taco. |
+
+## Modificateurs — revue de source complète des 306 candidats
+
+Fichier original Drive 1TFxZ6e1STsdkwZpFL3kSZqFNeP2KIkp6, lignes de groupes 700–708 et 709–717, snapshot Git blob 1bd184958f9da3acf176adc26202a65834d6edf3 (29 oct.), master review blob 29cd4b4a29a2df023e4cf328943b0bfafdce4b39, registre docs/taco-modifier-reconciliation.json. Contrôles indépendants sur toutes les occurrences : 306/306 clés uniques, article/groupe maître, groupe attaché au snapshot, ID et libellé choix, disponibilité historique, prix et delta, calcul canal, boisson exacte normalisée, choix/prix dans export original. Aucun échec documentaire. Deux groupes Clover 3QY9F5VJ8QFNP (trio) et R7GHZXQY7WSFM (combo), min 0/max 1, neuf choix chacun, 17 articles chacun. Trio 153 occurrences : maître 542 vs snapshot 500, delta 42, ramassage 623/livraison 650 cents. Combo 153 : 758 vs 700, delta 58, ramassage 872/livraison 910 cents. Les portions petites dans Clover ne sont pas prouvées équivalentes au maître ; politique de ramassage magasin distincte. 0/306 commercialement approuvés ; 613/919 correspondances antérieures inchangées. Aucune modification du registre, prix, ou Clover. Décision documentée sur portions et politique de prix indispensable avant activation.
+
+## Suite
+
+Vérifier CI exacte du commit de portage ; conserver les protections, examiner 74 chemins exclusifs PR4 (dont identité, marketing, mobile), réconcilier sans fusion jusqu'à preuve complète. Coolify bloqué ; aucune demande d'approbation ni connexion. PostgreSQL/SMTP/Clover/LIVE non certifiés. Aucun achat/paiement/commande/déploiement/merge.
