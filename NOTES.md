@@ -91,3 +91,22 @@ Notes GitHub/Drive relus. Commit aea25b2308990136ec578db2a640125f16e1fd4f : dial
 
 ### 2026-12-07 — Reprise inscription
 Notes GitHub/Drive relus. CI aea25b23 run 47957667486 job 147111650864 et 903a25ab run 47957700034 job 147111763565 success; logs PASS mobile 320/390/430 dans les deux, 24 étapes CI. Ces runs ne testent pas le dialogue. Test dédié FR/EN/ES Chromium ajouté 16c3a0b3 et workflow 09b6c017. Etat observé {"workflow_runs":[{"id":47964649723,"name":"Site build","status":"queued","conclusion":null,"run_number":38,"jobs_url":"https://api.github.com/repos/takatakca/TACOMONTREAL.CA/actions/runs/47964649723/jobs","logs_url":"https://api.github.com/repos/takatakca/TACOMONTREAL.CA/actions/runs/47964649723/logs","workflow_id":444065406}]}. Ne pas certifier dialogue avant logs PASS; backend PostgreSQL/SMTP/Clover non commencé conformément à ordre de validation préalable. Aucun rabais ni collecte, 18/198 prix, 180 restants, LIVE non certifié, aucun courriel final.
+
+## 2026-12-06 — Reprise : copie de pppmtl (Taktak)
+
+**Correction.** La première livraison (site statique reconstruit) contredisait la méthode de Matt. Elle est retirée. Le dépôt contient maintenant la copie de la base pppmtl (commit `2eaf298`, sans modification, notes marketing PPP exclues).
+
+**Vérifié (local).** Base copiée : 288 tests passés avec `bun install --frozen-lockfile` (npm résout d'autres versions de TanStack : à éviter). Après les changements ci-dessous : 288 tests passés, `tsc --noEmit` sans erreur, build Nitro réussi, serveur démarré : `/`, `/menu`, `/offers`, `/rewards`, `/order`, `/contact`, `/healthz` répondent 200 sur l'hôte `tacomontreal.ca`.
+
+**Changé.** Marque par défaut = `tacomontreal` (`DEFAULT_BRAND_ID`) ; NDG 11:00–23:00 (l'exception 16:00–3:00 est PPP NDG seulement) ; liste des cuisines Taco = NDG et Saint-Léonard (Hochelaga exclu) ; courriel de marque ajouté ; tests alignés.
+
+**PAS fait (non vérifié, ne pas annoncer « 100 % »).**
+- `/menu` affiche encore le titre « PPP Pizzeria NDG » et la pile PPP : les pages « maison » PPP (`src/config/business.ts` `pppBusiness`, `locations.ts`, en-tête/pied `ppp-*`, logo `public/brand/ppp-pizzeria-logo.*`, accueil) ne sont pas encore rebrandées (≈2500 mentions de PPP dans `src`).
+- Logo Taco réel : aucun fichier fourni ; la marque utilise pour l'instant la marque texte générée (`brand-mark`).
+- Menu : catalogue maître v3 et correspondance Clover des 12 plats Taco (`brands.ts`) à valider contre les prix v3 ; « boisson » à chasser dans les textes.
+- Analyse d'un site concurrent direct : non commencée.
+- Aucune vérification en direct (Clover, commande, paiement) : le déploiement est bloqué.
+
+**Prochaine étape exacte.** Remplacer `pppBusiness`/`locations.ts`/en-tête/pied/accueil par la configuration de la marque `tacomontreal` en réutilisant le chemin « franchise » déjà présent, puis rebalayer `grep -ri ppp src` jusqu'à zéro résultat hors historique.
+
+— Taktak

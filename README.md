@@ -1,16 +1,9 @@
-# Taco Montréal
+# Taco Montréal (tacomontreal.ca)
 
-**Taco Montréal** — une des 18 franchises de restaurants du groupe. Voir [COMPANY-INFORMATION.md](COMPANY-INFORMATION.md) pour l'information complète de la compagnie et la liste des 18 franchises.
+Copie de la base de code de [pppmtl](https://github.com/takatakca/pppmtl) (commit `db018e1`), ordre de Matt : même structure, mêmes pages et fonctions, avec la marque, les textes, le menu et les données de Taco.
 
-| Élément | Information |
-|---|---|
-| Marque | Taco Montréal |
-| Domaine | tacomontreal.ca |
-| Courriel de marque | tacomontreal.ca@gmail.com |
-| Téléphone | +1 450-999-4999 |
-| Heures | 11:00 – 23:00, tous les jours |
-| NDG | 6280 av. Somerled, Montréal QC H3X 2B6 |
-| Saint-Léonard | 5839 rue Jean-Talon E, Montréal QC H1S 1M4 |
-| Nom public | Groupe TAKATAK |
+- `src/` : application (copie pppmtl, marque par défaut `tacomontreal`). Développement : `bun install --frozen-lockfile`, `npx vitest run`, `npx tsc --noEmit`, `NITRO_PRESET=node-server npx vite build`.
+- `static-site/` : le site statique v1 (générateur Python, 18 articles du catalogue v3, avis de confidentialité, fenêtre d'inscription, module de devis Clover). Conservé tel quel, avec sa CI (`static-site-build.yml`). C'est le travail de l'agent TAKATAK MARKETING, ne pas supprimer.
+- `COMPANY-INFORMATION.md` : données d'entreprise canoniques (v3). `NOTES.md` : journal. `BLOCAGES.md` : décisions requises de Matt. `docs/` : relève de production et documentation.
 
-> Information légale : Quadro Holdings Ltée, NEQ 1176760537.
+Téléphone 450-999-4999 ; NDG 6280 av. Somerled ; Saint-Léonard 5839 rue Jean-Talon E ; 11 h–23 h ; « breuvage », jamais « boisson ».
