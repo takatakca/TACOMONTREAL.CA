@@ -33,7 +33,7 @@ export const Route = createFileRoute("/support/")({
   component: SupportIndexPage,
 });
 
-function SupportIndexPage() {
+export function SupportIndexPage() {
   const brand = useBrand();
   if (brand.id === "tacomontreal") {
     const phone = brandPhone(brand);
