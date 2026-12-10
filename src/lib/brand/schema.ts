@@ -65,7 +65,7 @@ export function brandJsonLd(brand: Brand) {
 
   const restaurants = brand.kitchens.map(({ kitchen: id, googleCid }) => {
     const k = KITCHENS[id];
-    const links = liveLinks(brand, id).map((l) => orderLinkUrl(l, "fr"));
+    const links = pending ? [] : liveLinks(brand, id).map((l) => orderLinkUrl(l, "fr"));
     return {
       "@type": "Restaurant",
       "@id": `${origin}/#${id}`,
@@ -78,7 +78,7 @@ export function brandJsonLd(brand: Brand) {
       ...(!pending && heroImages.length ? { image: heroImages } : {}),
       servesCuisine: ["Fast food", ...brand.cuisine.fr],
       areaServed: AREA_SERVED[id].map((name) => ({ "@type": "Place", name })),
-      priceRange: "$",
+      ...(!pending ? { priceRange: "$" } : {}),
       address: {
         "@type": "PostalAddress",
         streetAddress: k.street,
@@ -136,7 +136,7 @@ export function brandJsonLd(brand: Brand) {
     "@id": `${origin}/#website`,
     url: `${origin}/`,
     name: brand.name,
-    inLanguage: ["fr-CA", "en-CA"],
+    inLanguage: pending ? ["fr-CA", "en-CA", "es"] : ["fr-CA", "en-CA"],
   };
 
   return { "@context": "https://schema.org", "@graph": [website, ...restaurants, ...(pending ? [] : [menu])] };
