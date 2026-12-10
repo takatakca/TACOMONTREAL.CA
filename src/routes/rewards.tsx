@@ -19,8 +19,7 @@ export const Route = createFileRoute("/rewards")({
   head: () => {
     const brand = currentBrand();
     if (brand.id === "tacomontreal") return tacoAnnexHead("rewards", currentOrigin());
-    if (brand.id === "tacomontreal") return <TacoAnnexPage page="rewards" />;
-  if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Rewards` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/rewards") }] }; }
+    if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Rewards` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/rewards") }] }; }
     return {
     meta: [
       { title: "PPP Rewards | PPP Pizzeria Montréal" },
@@ -47,6 +46,7 @@ export const Route = createFileRoute("/rewards")({
 function RewardsPage() {
   const brand = useBrand();
   const { t } = usePPP();
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="rewards" />;
   if (brand.id !== "ppp") return <FranchiseShell><BrandStorePage brand={brand} origin={currentOrigin()} /></FranchiseShell>;
 
   return (
