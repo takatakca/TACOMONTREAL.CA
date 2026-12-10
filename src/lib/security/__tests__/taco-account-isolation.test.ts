@@ -6,6 +6,7 @@ import { Route as SignUp } from "@/routes/account_.sign-up";
 import { Route as Reset } from "@/routes/account_.forgot-password";
 import { Route as Orders } from "@/routes/orders";
 import { Route as SupportOrder } from "@/routes/support.order";
+import { Route as Help } from "@/routes/help";
 import { Route as Track } from "@/routes/track";
 import { Route as Location } from "@/routes/locations.$slug";
 import { Route as TakatakStart } from "@/routes/auth.takatak.start";
@@ -19,7 +20,7 @@ vi.mock("@/lib/brand/current", async (importOriginal) => ({
 }));
 
 describe("pending Taco account and location isolation", () => {
-  it.each([["sign-in", SignIn], ["sign-up", SignUp], ["password reset", Reset], ["legacy location", Location], ["orders", Orders], ["order support", SupportOrder], ["track", Track]] as const)("redirects %s only on Taco", (_name, route) => {
+  it.each([["sign-in", SignIn], ["sign-up", SignUp], ["password reset", Reset], ["legacy location", Location], ["orders", Orders], ["order support", SupportOrder], ["track", Track], ["help", Help]] as const)("redirects %s only on Taco", (_name, route) => {
     const before = route.options.beforeLoad as unknown as () => unknown;
     vi.mocked(currentBrandId).mockReturnValue("tacomontreal");
     let caught: unknown;
