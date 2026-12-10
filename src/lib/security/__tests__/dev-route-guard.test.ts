@@ -69,6 +69,12 @@ describe("internal /dev route access control", () => {
     expect(devRequestAuthorized(request(`ppp_admin_session=${cookie}`))).toBe(false);
   });
 
+  it("rejects a valid PPP cookie on Taco dev routes even with a forwarded PPP host", () => {
+    vi.stubEnv("PPP_ADMIN_ACCESS_TOKEN", access);
+    vi.stubEnv("PPP_ADMIN_SESSION_SECRET", signing);
+    expect(devRequestAuthorized(new Request("https://tacomontreal.ca/dev/menu-audit", { headers: { cookie: `ppp_admin_session=${signedCookie()}`, "x-forwarded-host": "pppmtl.com" } }))).toBe(false);
+  });
+
   it("returns a non-cacheable HTTP 401 rather than rendering internal audit content", () => {
     const response = devUnauthorizedResponse();
     expect(response.status).toBe(401);
