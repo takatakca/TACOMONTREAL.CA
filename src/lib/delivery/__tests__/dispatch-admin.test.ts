@@ -7,6 +7,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 const cookie = vi.hoisted(() => ({ value: undefined as string | undefined }));
 vi.mock("@tanstack/react-start/server", () => ({
+  getRequestHeader: (name: string) => name === "host" ? "pppmtl.com" : undefined,
   getCookie: () => cookie.value,
   setCookie: vi.fn(),
   deleteCookie: vi.fn(),
