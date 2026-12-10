@@ -10,7 +10,6 @@ const COOKIE = "ppp_admin_session";
 const LIFETIME_SECONDS = 8 * 60 * 60;
 
 function secrets(): { access: string; signing: string } | null {
-  if (currentBrandId() === "tacomontreal") return null;
   const access = process.env["PPP_ADMIN_ACCESS_TOKEN"]?.trim() ?? "";
   const signing = process.env["PPP_ADMIN_SESSION_SECRET"]?.trim() ?? "";
   if (access.length < 32 || signing.length < 32 || access === signing) return null;
@@ -29,6 +28,7 @@ export function isReasonableAdminCredential(value: unknown): value is string {
 }
 
 export function adminConfigured(): boolean {
+  if (currentBrandId() === "tacomontreal") return false;
   return Boolean(secrets());
 }
 
@@ -68,11 +68,13 @@ export function verifyAdminSession(
 }
 
 export function adminSessionActive(): boolean {
+  if (currentBrandId() === "tacomontreal") return false;
   const config = secrets();
   return Boolean(config && verifyAdminSession(getCookie(COOKIE), config.signing));
 }
 
 export function openAdminSession(credential: string): boolean {
+  if (currentBrandId() === "tacomontreal") return false;
   const config = secrets();
   if (!config || !isReasonableAdminCredential(credential) || !equals(credential, config.access)) {
     return false;
