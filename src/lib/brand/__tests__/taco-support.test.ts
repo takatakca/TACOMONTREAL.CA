@@ -1,0 +1,23 @@
+import { createElement, type ComponentType } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { describe, expect, it } from "vitest";
+import { BrandProvider } from "@/context/brand";
+import { brandPhone, getBrand } from "@/config/brands";
+import { Route } from "@/routes/support.index";
+
+describe("Taco support rendering", () => {
+  it("renders brand contact and honest tracking status, without PPP forms", () => {
+    const Page = Route.options.component as ComponentType;
+    const html = renderToStaticMarkup(createElement(BrandProvider, {
+      brandId: "tacomontreal", children: createElement(Page),
+    }));
+    expect(html).toContain("Taco Montréal");
+    expect(html).toContain("Online order tracking is not yet available");
+    expect(html).toContain("El seguimiento en línea");
+    expect(html).toContain("tel:" + brandPhone(getBrand("tacomontreal")).e164);
+    expect(html).toContain('href="/locations"');
+    expect(html).not.toContain("PPP");
+    expect(html).not.toContain("<form");
+    expect(html).not.toContain("<input");
+  });
+});
