@@ -24,7 +24,7 @@ export const Route = createFileRoute("/offers")({
       const seo = brandSeo(brand);
       return { meta: [{ title: `${seo.title} — Offers` }, { name: "description", content: seo.description }, { property: "og:title", content: `${seo.title} — Offers` }, { property: "og:description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/offers") }] };
     }
-    return ({
+    return {
     meta: [
       { title: "Offers & Deals | PPP Pizzeria NDG Montréal" },
       {
@@ -42,6 +42,7 @@ export const Route = createFileRoute("/offers")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/offers") }],
+    };
   },
   component: OffersPage,
 });
