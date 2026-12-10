@@ -1,0 +1,143 @@
+{
+  "source": "main:data/menu.json",
+  "sourceBlob": "b7f26531e205cf4956baaf914bb0631508b60c09",
+  "status": "review-only; not fresh workbook verification or live merchant certification",
+  "items": [
+    {
+      "id": "nachos-steak",
+      "nameFr": "Nachos Steak",
+      "basePriceCents": 1599,
+      "pickupPriceCents": 1839,
+      "deliveryPriceCents": 1919
+    },
+    {
+      "id": "quesadillas-steak",
+      "nameFr": "Quesadillas Steak",
+      "basePriceCents": 1299,
+      "pickupPriceCents": 1494,
+      "deliveryPriceCents": 1559
+    },
+    {
+      "id": "tacos-boeuf-viande-hache",
+      "nameFr": "Tacos Boeuf (Viande Hache)",
+      "basePriceCents": 429,
+      "pickupPriceCents": 493,
+      "deliveryPriceCents": 515
+    },
+    {
+      "id": "quesadillas-buf",
+      "nameFr": "Quesadillas Bœuf",
+      "basePriceCents": 1333,
+      "pickupPriceCents": 1533,
+      "deliveryPriceCents": 1600
+    },
+    {
+      "id": "quesadillas-poulet",
+      "nameFr": "Quesadillas Poulet",
+      "basePriceCents": 1299,
+      "pickupPriceCents": 1494,
+      "deliveryPriceCents": 1559
+    },
+    {
+      "id": "nachos-buf",
+      "nameFr": "Nachos Bœuf",
+      "basePriceCents": 1499,
+      "pickupPriceCents": 1724,
+      "deliveryPriceCents": 1799
+    },
+    {
+      "id": "nachos-poulet",
+      "nameFr": "Nachos Poulet",
+      "basePriceCents": 1599,
+      "pickupPriceCents": 1839,
+      "deliveryPriceCents": 1919
+    },
+    {
+      "id": "tacos-haricots-noir",
+      "nameFr": "Tacos Haricots Noir",
+      "basePriceCents": 389,
+      "pickupPriceCents": 447,
+      "deliveryPriceCents": 467
+    },
+    {
+      "id": "tacos-poulet",
+      "nameFr": "Tacos Poulet",
+      "basePriceCents": 479,
+      "pickupPriceCents": 551,
+      "deliveryPriceCents": 575
+    },
+    {
+      "id": "tacos-steak",
+      "nameFr": "Tacos Steak",
+      "basePriceCents": 479,
+      "pickupPriceCents": 551,
+      "deliveryPriceCents": 575
+    },
+    {
+      "id": "quesadillas-haricots-noirs",
+      "nameFr": "Quesadillas Haricots Noirs",
+      "basePriceCents": 1233,
+      "pickupPriceCents": 1418,
+      "deliveryPriceCents": 1480
+    },
+    {
+      "id": "burritos-haricots-noirs",
+      "nameFr": "Burritos Haricots Noirs",
+      "basePriceCents": 849,
+      "pickupPriceCents": 976,
+      "deliveryPriceCents": 1019
+    },
+    {
+      "id": "burritos-buf",
+      "nameFr": "Burritos Bœuf",
+      "basePriceCents": 949,
+      "pickupPriceCents": 1091,
+      "deliveryPriceCents": 1139
+    },
+    {
+      "id": "burritos-poulet",
+      "nameFr": "Burritos Poulet",
+      "basePriceCents": 999,
+      "pickupPriceCents": 1149,
+      "deliveryPriceCents": 1199
+    },
+    {
+      "id": "burritos-steak",
+      "nameFr": "Burritos Steak",
+      "basePriceCents": 999,
+      "pickupPriceCents": 1149,
+      "deliveryPriceCents": 1199
+    },
+    {
+      "id": "nachos-haricots-noirs",
+      "nameFr": "Nachos Haricots Noirs",
+      "basePriceCents": 1149,
+      "pickupPriceCents": 1321,
+      "deliveryPriceCents": 1379
+    },
+    {
+      "id": "nachos-fromage-en-sauce",
+      "nameFr": "Nachos Fromage en Sauce",
+      "basePriceCents": 999,
+      "pickupPriceCents": 1149,
+      "deliveryPriceCents": 1199
+    },
+    {
+      "id": "tacos-trio-familiale",
+      "nameFr": "Tacos Trio Familiale",
+      "basePriceCents": 3599,
+      "pickupPriceCents": 4139,
+      "deliveryPriceCents": 4319,
+      "cloverItemId": "MT73HS8BAH52C",
+      "modifierGroupIds": [
+        "2YBFPPWQHNCZR",
+        "DSKEY0CSPKJSJ",
+        "BG1047G35EAVP",
+        "H2MHYQ35DKGCW",
+        "PHM7GRQTSRGAR",
+        "T5CV37PHXR2SC",
+        "1Y5KHW7HFBRTJ"
+      ]
+    }
+  ]
+}
