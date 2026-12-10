@@ -68,3 +68,6 @@
 **Statut : NON FINALISÉ.** Aucun déploiement, paiement, commande réelle ou courriel TERMINÉ. Aucun envoi externe.
 
 — ChatGPT / Taktak, 2026-12-09 17:23 EST
+
+## 2026-12-10 05:48 EST — Reprise technique
+Notes GitHub et deux documents Drive relus. Terminal Node 22.16.0 disponible, Bun absent, git ls-remote échoue DNS github.com (128). CI 22ea48ff et c51fb507 : aucun run push trouvé. Quatre contrôles non exécutés. Correction de quatre erreurs syntaxiques des fonctions head sur offers (616ab2bf), rewards (5cbc952d), contact (406012bc), order (8a40b28b). Correction c51fb507 : useIsPPP et useOrderingChannels comparent désormais explicitement à ppp, car DEFAULT_BRAND_ID=tacomontreal; évite héritage des liens marchands PPP. Corrections non compilées. Analyse Quesada déjà consignée, conservée sans doublon; pas de nouvelle vérification publique. NDG et Saint-Léonard seuls, Hochelaga exclu. Aucun achat, commande, fusion ou déploiement. Inscription, PostgreSQL, SMTP, catalogue v3, Canva, Clover, DoorDash, Uber Eats, Loi 25, Contabo et LIVE non certifiés. Prochain geste : obtenir checkout complet et Bun dans environnement autorisé, exécuter quatre contrôles, auditer routes et références PPP, puis poursuivre intégrations. NON FINALISÉ. — Taktak / ChatGPT
