@@ -111,7 +111,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   {
     id: NDG_LOCATION_ID,
     slug: "ndg",
-    displayName: "PPP Pizzeria — Notre-Dame-de-Grâce",
+    displayName: "Taco Mexican — Notre-Dame-de-Grâce",
     neighborhood: "Notre-Dame-de-Grâce",
     address: pppBusiness.address.line1,
     city: pppBusiness.address.city,
@@ -262,7 +262,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   {
     id: "loc-saint-leonard",
     slug: "saint-leonard",
-    displayName: "PPP Pizzeria — Saint-Léonard",
+    displayName: "Taco Mexican — Saint-Léonard",
     neighborhood: "Saint-Léonard",
     address: "5839 Rue Jean-Talon E",
     city: "Saint-Léonard",
