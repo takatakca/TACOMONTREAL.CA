@@ -45,3 +45,15 @@ Fichier original Drive 1TFxZ6e1STsdkwZpFL3kSZqFNeP2KIkp6, lignes de groupes 700�
 ## Suite
 
 Vérifier CI exacte du commit de portage ; conserver les protections, examiner 74 chemins exclusifs PR4 (dont identité, marketing, mobile), réconcilier sans fusion jusqu'à preuve complète. Coolify bloqué ; aucune demande d'approbation ni connexion. PostgreSQL/SMTP/Clover/LIVE non certifiés. Aucun achat/paiement/commande/déploiement/merge.
+
+## Vérification post-portage — 2026-12-10
+
+La révision de portage est maintenant testée : `taktak/site-v1` SHA `8bc2cc37ba7a9a81e589bd447be8b6e8fdea0fa0`, GitHub Actions [Taco technical verification #48647738979](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/48647738979) terminée SUCCESS. Le job `verify` a exécuté et réussi l'installation verrouillée, Vitest, TypeScript, build Nitro, installation Chromium et les contrôles navigateur mobile locaux. La certification concerne cette révision source et son navigateur local CI seulement.
+
+PR #4 sur `taktak/pppmtl-clone` demeure OPEN + DRAFT, HEAD `d28bc103ad1ea169fab5f386bd267ec36d3e8879`, avec CI de qualité/PostgreSQL `48578811589` SUCCESS et CI native Android/iOS `48578811600` SUCCESS. Ces deux branches ne sont pas alignées et PR #4 n'est pas fusionnée.
+
+La comparaison bidirectionnelle reste : 197/57 commits propres, 95/107 chemins modifiés, 33 chemins communs et 74 chemins propres au clone encore à examiner. La présente vérification CI ne ferme pas cette revue de 74 chemins et ne donne pas l'autorisation de fusionner ou de basculer la branche de production. Conserver `site-v1` comme branche de travail; aucune décision de release n'a été prise.
+
+**Commercial / sécurité :** 18/18 articles source du master ont une paire d'images WebP 1200/400; la photo `K199BVVZJ3WEP` est présente depuis `7560417fd2d74257ab6ab184ec015a0d80a2f7b6`. Le logo officiel reste manquant. Les 18 prix de base sont revus dans le fichier JSON, mais aucun n'est certifié ou publié LIVE. Les 613 correspondances et 306 candidats de modificateurs sont documentés; 0/306 approbation commerciale. Aucun changement Clover.
+
+**Production :** lors de la vérification publique du 10 décembre, `https://tacomontreal.ca/` servait toujours une page d'attente « Taco Mexican — Notre nouveau site arrive bientôt ». Aucun SHA d'exécution, UUID Coolify, test /healthz du nouveau runtime ni rollback n'a été capturé. CI vert ≠ déploiement LIVE. Aucun paiement, commande réelle, activation d'intégration, merge ou déploiement n'a été effectué.
