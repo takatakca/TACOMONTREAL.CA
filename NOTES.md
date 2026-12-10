@@ -155,3 +155,7 @@ GitHub/Drive relus. CI 48583294622 et 48583353431 FAILURE définitifs. Logs têt
 
 ## 2026-12-10 — Métadonnées publiques Taco
 GitHub/Drive relus. CI e53ad086 run 48586092457 FAILURE définitif. Browser list_tabs refuse contexte navigateur originel; aucun outil export Canva disponible. 594ac855 corrige SEO/llms.txt Taco pour ne pas promettre commande ni afficher prix historiques; 9b57b3a2 retire offres/menu/actions et images hero du JSON-LD Taco pendant attente, autres marques inchangées. Deux tests métadonnées ajoutés, CI non certifiée. 17/18 photos, 613/919 modificateurs, 306 en attente Matt sans sollicitation. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. Prochain geste CI exacte, corriger régression éventuelle, obtenir export officiel via contexte authentifié. NON FINALISÉ.
+
+
+## 2026-12-10 11:00 EST — Certification métadonnées
+GitHub/Drive relus. CI 48586684564 tête 6a55c7d3 FAILURE définitif; taco-metadata.test.ts 2/2 PASS, 319 PASS,1 FAIL,14 SKIP; install/typecheck/Nitro PASS. Unique échec photo K199BVVZJ3WEP. Aucun nouveau contexte authentifié ni export Canva disponible; ne pas répéter les tentatives identiques. Aucun PNG/WebP intégré. 17/18 photos, 613/919 modificateurs, 306 en attente Matt. Prochain geste sur nouvelle source: PNG officiel page 1 DAHL_-9YXhM, inspection, conversion, intégration et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
