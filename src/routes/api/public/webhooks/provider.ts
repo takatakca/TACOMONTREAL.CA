@@ -7,12 +7,16 @@
  *
  * Food Hub has a separate first-party ingress; it is NOT this route.
  */
+import { resolveBrandId } from "@/config/brands";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/api/public/webhooks/provider")({
   server: {
     handlers: {
       POST: async ({ request }) => {
+        if (resolveBrandId(new URL(request.url).host) === "tacomontreal") {
+          return new Response("Integration unavailable", { status: 503, headers: { "cache-control": "no-store" } });
+        }
         const provider = new URL(request.url).searchParams.get("provider");
         if (provider === "urbanpiper") {
           return new Response("Integration retired", {
