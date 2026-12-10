@@ -1,5 +1,7 @@
+import { TacoAnnexPage } from "@/components/franchise/taco-annex-page";
+import { tacoAnnexHead } from "@/lib/brand/taco-public";
+import { currentOrigin } from "@/lib/brand/current";
 import { useBrand } from "@/context/brand";
-import { brandPhone } from "@/config/brands";
 import { currentBrandId } from "@/lib/brand/current";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Phone, Info } from "lucide-react";
@@ -14,7 +16,7 @@ import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { canonicalUrl } from "@/config/site";
 
 export const Route = createFileRoute("/phone-order")({
-  head: () => currentBrandId() === "tacomontreal" ? ({ meta: [{ title: "Taco Montréal — Téléphone" }, { name: "description", content: "Communiquez avec Taco Montréal pour confirmer les possibilités de commande." }], links: [{ rel: "canonical", href: canonicalUrl("/phone-order") }] }) : ({
+  head: () => currentBrandId() === "tacomontreal" ? tacoAnnexHead("phone", currentOrigin()) : ({
     meta: [
       { title: "Order by phone | PPP Pizzeria Montréal" },
       {
@@ -37,10 +39,7 @@ export const Route = createFileRoute("/phone-order")({
 
 export function PhoneOrderPage() {
   const brand = useBrand();
-  if (brand.id === "tacomontreal") {
-    const phone = brandPhone(brand);
-    return <main className="mx-auto max-w-3xl p-8"><h1>Taco Montréal — Téléphone / Phone / Teléfono</h1><p>Appelez pour confirmer les possibilités de commande, les prix et la disponibilité. Call to confirm ordering options, prices and availability. Llame para confirmar las opciones de pedido, los precios y la disponibilidad.</p><p><a href={`tel:${phone.e164}`}>{phone.display}</a></p><a href="/locations">Succursales / Locations / Sucursales</a></main>;
-  }
+  if (brand.id === "tacomontreal") return <TacoAnnexPage page="phone" />;
   return <PPPPhoneOrderPage />;
 }
 
