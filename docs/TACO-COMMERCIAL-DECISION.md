@@ -27,4 +27,4 @@ Décision 1: confirmer que frite = petite frite et appliquer le maître 542 cent
 Décision 2: confirmer que poutine classique = petite poutine et appliquer le maître 758 cents, ou documenter une autre portion.
 Décision 3: confirmer la politique ramassage site vs feuille interne magasin.
 
-Photo K199BVVZJ3WEP: Canva DAHL_-9YXhM, export officiel et inspection requis. CI rouge conservée. Catalogue désactivé.
+Photo K199BVVZJ3WEP : résolue côté source le 10 décembre 2026. La paire officielle 1200/400 est ajoutée dans `public/menu/clover/` et dans `photos.generated.ts` (commit `7560417fd2d74257ab6ab184ec015a0d80a2f7b6`). Les 18 plats source du catalogue ont désormais tous une paire d'images. Cette résolution ne fournit pas le logo officiel et ne lève aucun blocage commercial. La CI de la branche de travail est maintenant verte au SHA `8bc2cc37ba7a9a81e589bd447be8b6e8fdea0fa0` (run `48647738979`). Catalogue toujours non publié/non activé : 0/306 approbation commerciale; les trois décisions de portion et prix ci-dessus restent requises.
