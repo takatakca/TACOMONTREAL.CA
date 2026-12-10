@@ -67,10 +67,14 @@ describe("brand registry", () => {
     for (const b of franchise) expect(b.primary, b.id).toMatch(/^#[0-9a-f]{6}$/i);
   });
 
-  it("puts every brand in its kitchens, and every brand at Hochelaga (owner, 2026-10-10)", () => {
+  it("puts every brand in its kitchens, and excludes Taco from Hochelaga", () => {
     expect(brandsInKitchen("ndg").length).toBeGreaterThan(10);
     expect(brandsInKitchen("st-leonard").length).toBeGreaterThan(10);
-    expect(brandsInKitchen("hochelaga").length).toBe(BRANDS.length);
+    expect(brandsInKitchen("hochelaga").length).toBe(BRANDS.length - 1);
+    const taco = BRANDS.find((b) => b.id === "tacomontreal")!;
+    expect(listKitchens(taco)).toEqual(["ndg", "st-leonard"]);
+    expect(llmsTxt(taco)).not.toContain("Hochelaga");
+    expect(JSON.stringify(brandJsonLd(taco))).not.toContain("hochelaga");
     expect(brandsInKitchen("ndg").some((b) => b.id === "popoulet")).toBe(false);
     const popoulet = BRANDS.find((b) => b.id === "popoulet")!;
     expect(listKitchens(popoulet)).toEqual(["st-leonard", "hochelaga"]);
