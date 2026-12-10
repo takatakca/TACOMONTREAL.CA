@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { TacoPendingStore } from "@/components/franchise/taco-pending-store";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowUpRight,
@@ -201,6 +202,12 @@ function OrderButtons({
  * of menu sections, then the dishes. "À propos" and the addresses stay folded until opened.
  */
 export function BrandStorePage({ brand, origin }: { brand: Brand; origin: string }) {
+  const { lang } = usePPP();
+  if (brand.id === "tacomontreal") return <TacoPendingStore brand={brand} lang={lang} />;
+  return <SharedBrandStorePage brand={brand} origin={origin} />;
+}
+
+function SharedBrandStorePage({ brand, origin }: { brand: Brand; origin: string }) {
   const { t, lang } = usePPP();
   const [active, setActive] = useState<MenuItem | null>(null);
   const l = lang === "fr" ? "fr" : "en";
