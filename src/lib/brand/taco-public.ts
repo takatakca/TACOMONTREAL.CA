@@ -38,11 +38,11 @@ export type TacoAnnex = "about" | "locations" | "support" | "phone" | "faq" | "a
 const annexPaths: Record<TacoAnnex, string> = { about: "/about", locations: "/locations", support: "/support", phone: "/phone-order", faq: "/faq", account: "/account", gift: "/gift-cards", checkout: "/checkout", offers: "/offers", rewards: "/rewards", contact: "/contact" };
 
 /** French canonical metadata: one URL per page, not invented language-specific URLs. */
-export function tacoAnnexHead(page: TacoAnnex, origin: string) {
+export function tacoAnnexHead(page: TacoAnnex, origin: string, path = annexPaths[page]) {
   const copy = tacoAnnexCopy.fr;
   const blocked = ["account", "gift", "checkout", "offers", "rewards"].includes(page);
   const description = page === "account" ? copy.accountNotice : page === "gift" ? copy.giftNotice : page === "checkout" ? copy.checkoutNotice : page === "offers" ? copy.offersNotice : page === "rewards" ? copy.rewardsNotice : page === "support" ? copy.tracking : page === "phone" || page === "contact" ? copy.call : "Renseignements sur Taco Montréal, NDG et Saint-Léonard.";
   const title = "Taco Montréal — " + copy[page];
-  const url = origin + annexPaths[page];
+  const url = origin + path;
   return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: url }, ...(blocked ? [{ name: "robots", content: "noindex" }] : [])], links: [{ rel: "canonical", href: url }] };
 }
