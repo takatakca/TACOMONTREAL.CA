@@ -1,0 +1,27 @@
+{
+  "marque": "Taco Montréal",
+  "url": "https://tacomontreal.ca",
+  "nom_public": "Groupe TAKATAK",
+  "entite_legale": "Quadro Holdings Ltée",
+  "neq": "1176760537",
+  "telephone": "+1 450-999-4999",
+  "telephone_tel": "+14509994999",
+  "courriel": "tacomontreal.ca@gmail.com",
+  "commande_url": "https://on2go.ca/restaurants/taco-mexican/",
+  "emplacements": [
+    {
+      "nom": "NDG",
+      "adresse": "6280 av. Somerled",
+      "ville": "Montréal QC",
+      "code_postal": "H3X 2B6"
+    },
+    {
+      "nom": "Saint-Léonard",
+      "adresse": "5839 rue Jean-Talon E",
+      "ville": "Montréal QC",
+      "code_postal": "H1S 1M4"
+    }
+  ],
+  "_notes": "Horaires confirmés par Matt le 6 décembre 2026. Hochelaga inactif, exclu.",
+  "heures": "11:00–23:00"
+}

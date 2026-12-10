@@ -1,0 +1,31 @@
+name: Static site build (legacy v1)
+on:
+  push:
+    paths: ['static-site/**', '.github/workflows/static-site-build.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: static-site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/build.py
+      - run: |
+          test -s index.html
+          grep -q 'Livraison / Delivery / Entrega' index.html
+          grep -q '11:00–23:00' index.html
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/mobile_help.py
+      - run: python tests/signup_dialog.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rebuilt-site
+          path: static-site/index.html
