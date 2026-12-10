@@ -159,3 +159,7 @@ GitHub/Drive relus. CI e53ad086 run 48586092457 FAILURE définitif. Browser list
 
 ## 2026-12-10 11:00 EST — Certification métadonnées
 GitHub/Drive relus. CI 48586684564 tête 6a55c7d3 FAILURE définitif; taco-metadata.test.ts 2/2 PASS, 319 PASS,1 FAIL,14 SKIP; install/typecheck/Nitro PASS. Unique échec photo K199BVVZJ3WEP. Aucun nouveau contexte authentifié ni export Canva disponible; ne pas répéter les tentatives identiques. Aucun PNG/WebP intégré. 17/18 photos, 613/919 modificateurs, 306 en attente Matt. Prochain geste sur nouvelle source: PNG officiel page 1 DAHL_-9YXhM, inspection, conversion, intégration et CI. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. NON FINALISÉ.
+
+
+## 2026-12-10 — Périmètre succursales Taco
+GitHub/Drive relus. CI 48587302866 FAILURE définitif. Aucun nouvel accès export Canva authentifié. Travail indépendant: 2062da23 retire Hochelaga du registre Taco et descriptions FR/EN conformément exclusion documentée; a3c1a921 adapte test historique toutes marques Hochelaga pour exception Taco et vérifie liste NDG/SL, llms et JSON-LD. Autres marques inchangées, contrôle photo intact. CI nouvelle tête à certifier. 17/18 photos, 613/919 modificateurs, 306 en attente Matt. Aucun achat, paiement, commande, fusion, déploiement ou Gmail. Prochain geste CI et export PNG officiel, inspection, WebP. NON FINALISÉ.
