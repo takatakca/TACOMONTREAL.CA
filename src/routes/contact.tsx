@@ -21,7 +21,7 @@ export const Route = createFileRoute("/contact")({
   head: () => {
     const brand = currentBrand();
     if (brand.id !== "ppp") { const seo = brandSeo(brand); return { meta: [{ title: `${seo.title} — Contact` }, { name: "description", content: seo.description }], links: [{ rel: "canonical", href: canonicalUrl("/contact") }] }; }
-    return ({
+    return {
     meta: [
       { title: "Contact | PPP Pizzeria Montréal" },
       {
@@ -38,6 +38,7 @@ export const Route = createFileRoute("/contact")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: canonicalUrl("/contact") }],
+    };
   },
   component: ContactPage,
 });
