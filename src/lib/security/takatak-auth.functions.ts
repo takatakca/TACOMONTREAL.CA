@@ -1,5 +1,6 @@
 /** The customer's TAKATAK sign-in, as the checkout and account pages see it (no token ever reaches the browser). */
 import { createServerFn } from "@tanstack/react-start";
+import { currentBrandId } from "@/lib/brand/current";
 
 export interface CustomerSessionView {
   /** "Continue with Google" via takatak.ca can be offered (the TAKATAK OAuth client is configured). */
@@ -9,6 +10,7 @@ export interface CustomerSessionView {
 
 export const getCustomerSession = createServerFn({ method: "GET" }).handler(
   async (): Promise<CustomerSessionView> => {
+    if (currentBrandId() === "tacomontreal") return { available: false, customer: null };
     const { currentTakatakCustomer, takatakAuthConfigured } = await import("./takatak-auth.server");
     const customer = currentTakatakCustomer();
     return {
