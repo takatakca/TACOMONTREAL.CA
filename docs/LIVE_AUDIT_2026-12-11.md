@@ -79,7 +79,7 @@ Le domaine et la fiche ON2GO utilisent **Taco Mexican**; le dépôt utilise **Ta
 
 ## 5. Concurrents — repères publics
 
-- **Calient-Eh**, 5152 rue Sherbrooke Ouest, NDG : concurrent direct de restauration mexicaine rapide. Son site officiel présente un menu détaillé, plusieurs protéines, tacos personnalisables, burrito/bowls, photos et commande en ligne. Son menu indique trois tacos à 13,95 $. À titre de simple repère arithmétique, trois tacos Taco Mexican à 4,79 $ chacun totalisent 14,37 $; les recettes, portions et garnitures ne sont pas nécessairement comparables.
+- **Calient-Eh**, 5152 rue Sherbrooke Ouest, NDG : concurrent direct de restauration mexicaine rapide. Son site officiel présente un menu détaillé, plusieurs protéines, tacos personnalisables, burrito/bowls, photos et commande en ligne. La vitrine officielle affiche trois tacos à 13,95 $, alors que le site séparé de commande affichait 10,75 $ lors de cette vérification; le prix concurrent n'est donc pas une base de comparaison définitive. À titre de repère arithmétique seulement, trois tacos Taco Mexican à 4,79 $ chacun totalisent 14,37 $; recettes, portions et garnitures ne sont pas nécessairement comparables.
 - **Carlos & Pepe's**, 6820 rue Jean-Talon Est, Saint-Léonard : offre mexicaine/Tex-Mex davantage axée restauration sur place et réservation; concurrent adjacent plutôt qu'équivalent exact du comptoir Taco.
 
 Positionnement possible, après confirmation des heures et des prix : tacos à prix unitaire accessible et service rapide. Calient-Eh communique mieux sur le choix, la personnalisation, les photos et la commande directe; Taco doit améliorer la découvrabilité du menu, la sélection de succursale et la clarté de ses canaux.
