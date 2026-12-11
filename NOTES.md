@@ -264,3 +264,9 @@ GitHub et Drive relus à 0c266dbc. Nouvelle preuve: manifeste Drive du 27 octobr
 **Actions interdites/non effectuées.** Aucun secret lu ou consigné, aucune écriture de base de production, aucun appel Clover d'écriture, aucun paiement/achat/commande réelle, aucune fusion/activation de paiement, aucun déploiement, aucun message externe. Le courriel demandé sera seulement préparé en brouillon, sans envoi, et devra rester explicitement non final avant preuve LIVE.
 
 **Statut final de cette passe : NON FINALISÉ — site public encore en page d'attente; blocage Matt/production identifié.**
+
+## 10 décembre 2026, 19 h 37 HNE — reprise après 0e7a8b71
+
+[État de production et CI](docs/TACO-LIVE-HANDOFF.md) · [74 décisions par fichier de la PR nº 4](docs/TACO-PR4-74.md) · [306 candidats](docs/TACO-COMMERCIAL-DECISION.md).
+
+La CI 48647738979 est certifiée sur 8bc2cc37. Le correctif 06c54be1 identifie Taco sur /healthz et ajoute les contrôles HTTP et commerciaux. CI 48682636847 réussie avec 372 tests, zéro échec, 14 ignorés. Contrôle élargi à /llms.txt dans la révision suivante, résultat et SHA au ticket nº 1. Les 17 chemins publics contrôlés hors accueil rendent la même page 404 nginx. Le blocage de production demeure en vigueur. Aucune modification du registre, des prix ou des comptes, aucune transaction, aucun déploiement ni courriel final.

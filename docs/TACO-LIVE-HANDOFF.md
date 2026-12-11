@@ -3,29 +3,38 @@
 **Mise à jour : 10 décembre 2026 (America/Toronto)**  
 **Dépôt :** `takatakca/TACOMONTREAL.CA`  
 **Branche de travail :** `taktak/site-v1`  
-**SHA source application vérifié :** `8bc2cc37ba7a9a81e589bd447be8b6e8fdea0fa0`  
-**CI source :** [Taco technical verification #48647738979 — SUCCESS](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/48647738979)
+**Dernier correctif applicatif vérifié** [06c54be17738c7154e898d75b4860dbcfe8d120b](https://github.com/takatakca/TACOMONTREAL.CA/commit/06c54be17738c7154e898d75b4860dbcfe8d120b)
 
-## Décision de release
+## État du 10 décembre 2026 à 19 h 37 HNE
 
-<badge>NON LIVE — ne pas annoncer TERMINÉ</badge>
+**NON FINALISÉ.** La page publique est toujours une page d’attente. Les domaines avec et sans www servent le même HTML (200, 1 889 octets). Le lien https://on2go.ca/restaurants/taco-mexican/ retourne 200 avec le titre Taco Mexican. Aucune commande n’a été engagée.
 
-La page publique `https://tacomontreal.ca/` affiche encore la page d'attente « Taco Mexican — Notre nouveau site arrive bientôt » et un lien On2Go. Le SHA `8bc2cc37` n'est pas prouvé comme revision exécutée par l'hébergeur. Aucun UUID de déploiement Coolify, log de conteneur, preuve /healthz associée au SHA ou rollback n'a été vérifié.
+Les contrôles directs sont issus des routes du dépôt et de ses tests. Aucune liste distincte de 404 n’a été retrouvée dans les commentaires GitHub ou le journal Drive. Les 17 chemins suivants sur https://tacomontreal.ca répondent tous HTTP 404 avec le même corps nginx de 153 octets.
 
-Aucun accès Coolify/Contabo ou terminal de production n'est disponible dans cette session. Le ticket Contabo `16240531435` est mentionné dans l'ancien blocage, mais son statut actuel n'a pas été vérifié.
+| Portée | Chemins |
+|---|---|
+| Santé et indexation | `/healthz`, `/robots.txt`, `/sitemap.xml`, `/llms.txt` |
+| Information | `/menu`, `/locations`, `/about`, `/support`, `/faq`, `/phone-order`, `/contact` |
+| Pages informatives sans transaction | `/order`, `/checkout`, `/account`, `/gift-cards`, `/offers`, `/rewards` |
 
-## CI et lignes de code
+Les routes existent sur la branche. L’hôte public ne fournit aucune preuve qu’il sert cette application. Ne pas rediriger les 404 vers l’accueil ni fabriquer de réponse de santé statique.
 
-- `taktak/site-v1` à `8bc2cc37...` : le workflow de vérification Taco #48647738979 a réussi Vitest, TypeScript, build Nitro et Chromium local mobile.
-- PR #4 `taktak/pppmtl-clone` à `d28bc103...` : run #48578811589 (qualité + PostgreSQL 16/tenant isolation) et run #48578811600 (Android/iOS natif) réussis. La PR reste OPEN + DRAFT; elle n'est pas fusionnée.
-- La réconciliation indique 197/57 commits propres, 95/107 chemins, 33 communs et 74 chemins exclusifs au clone encore à auditer. CI verte n'est pas une résolution de cette divergence. `site-v1` reste la base de travail; aucune branche production n'a été décidée.
-- L'historique `docs/AGENT_HANDOFF.md` plus bas est une relève PPPMTL copiée avec la base. Ne pas utiliser ses secrets, noms d'application, domaines, UUID, paramètres ou tâches comme configuration Taco. Cette page est la relève Taco applicable.
+## Vérifications du code
+
+- [CI 48647738979](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/48647738979/job/149514395788), révision `8bc2cc37`. Les 17 étapes ont réussi. 368 tests réussis, zéro échec, 14 ignorés. Le fichier de routage intermarques réussit 6/6 dont les trois nouveaux cas. Chromium local réussit 9/9.
+- [CI 48682636847](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/48682636847/job/149637183486), révision `06c54be1`. Les 17 étapes ont réussi. 372 tests réussis, zéro échec, 14 ignorés. Les quatre tests de rapprochement, TypeScript, Nitro et les neuf configurations Chromium sont verts. Les 19 contrôles HTTP locaux ont réussi, dont les 17 chemins initiaux en comptant l’accueil et deux contrôles de santé supplémentaires. Le service indique désormais `tacomontreal` pour Taco et conserve `pppmtl` pour PPP.
+- La révision suivante ajoute `/llms.txt` au contrôle HTTP. Vérifier sa CI sur le SHA exact dans le [journal du projet](https://github.com/takatakca/TACOMONTREAL.CA/issues/1).
+- Les [74 chemins de la PR nº 4](TACO-PR4-74.md) ont été examinés individuellement à `d28bc103`. Il s’agit du périmètre initial, dont trois fichiers de documentation devenus communs dès `0e7a8b71`. PR en brouillon, aucune fusion ni copie du clone. Les notes de PPP après l’avis de tête dans AGENT_HANDOFF sont historiques.
+
+## Prochain contrôle en production
+
+Maintenir le blocage du déploiement indiqué au ticket nº 1. Après rétablissement et autorisation, identifier l’application, la branche servie, le SHA et le retour arrière. Vérifier que le domaine pointe vers le serveur Nitro Taco pour toutes les routes. Depuis la révision choisie, exécuter `python tests/taco_http.py --live --commit "$(git rev-parse HEAD)"`. Le script effectue uniquement des GET sur le domaine Taco, refuse les redirections et vérifie le SHA, les types de contenu et la marque. La CI utilise exclusivement la boucle locale. Les services marchands nécessitent ensuite leurs propres preuves.
 
 ## Preuves de contenu
 
 - Catalogue de revue : 18 plats et 18 prix de base identifiés/validés dans la source, mais le fichier indique expressément « no live certification or publication ». Rien ne dit que ces prix sont affichés publiquement ou chargés dans la production.
 - Photos produit : les 18 IDs Clover Taco ont chacun une paire source WebP 1200/400; le registre global a 169 IDs. `K199BVVZJ3WEP` a été ajouté au commit `7560417fd2d74257ab6ab184ec015a0d80a2f7b6`. Le logo officiel Taco reste absent.
-- Modificateurs : 613 correspondances sur 919; 306 candidats non approuvés commercialement, soit 18 choix distincts sur les groupes Trio et Combo. **0/306 approuvé.** Les portions petite frite/petite poutine et la politique tarifaire de ramassage restent à décider.
+- Modificateurs : 613 correspondances sur 919; 306 candidats non approuvés commercialement, soit 18 choix distincts sur les groupes Trio et Combo. **0/306 approuvé.** Les portions et la formule de ramassage Web ont un appui documentaire. Voir [la décision commerciale](TACO-COMMERCIAL-DECISION.md) pour les preuves, les deux écarts de prix des quesadillas et le contrôle actuel de la caisse à obtenir.
 - Heures canoniques de l'entreprise : 11:00–23:00 tous les jours; l'exception 16:00–03:00 s'applique uniquement à PPP NDG. Hochelaga reste exclu.
 
 ## Concurrence
@@ -37,7 +46,7 @@ Voir `docs/TACO-COMPETITOR-BENCHMARK.md`: Arriba Burrito, 322 avenue du Mont-Roy
 1. Nom public définitif : « Taco Mexican » affiché sur le domaine live ou « Taco Montréal » du maître et du nouveau site.
 2. Logo officiel de la marque et variantes utilisables.
 3. Statut/adresse exacte d'Hochelaga (pause/fermé/ouvert, code postal H1W 2E6 vs H1W 3E4); maintenir l'exclusion avant décision.
-4. Périmètre de menu/catégories et approbation des 18 choix distincts de modificateurs; confirmer petites portions et prix/politique ramassage.
+4. Périmètre de menu/catégories et approbation des 18 choix distincts de modificateurs; confirmer les bases de 5 $ et 7 $ et vérifier les rattachements actuels en caisse.
 5. Liens de marque officiels pour les réseaux et marchés tiers; ne pas inventer les URL.
 6. Accès autorisé à l'environnement de production Coolify/Contabo, résolution du ticket `16240531435`, et identification du service/domain/runner exact.
 
@@ -45,7 +54,7 @@ Après ces décisions et l'accès de production, il restera à vérifier dans un
 
 ## Actions de cette session
 
-Aucun merge, déploiement, écriture DB de production, écriture Clover, paiement, achat, essai payant, commande réelle, modification de prix, changement d'identifiants, ou message externe n'a été exécuté. Un brouillon Gmail peut être préparé mais ne sera pas envoyé sans accord séparé de Matt.
+Aucun merge, déploiement, écriture DB de production, écriture Clover, paiement, achat, essai payant, commande réelle, modification de prix, changement d'identifiants, ou message externe n'a été exécuté. Le courriel final demeure non envoyé jusqu’à la vérification complète.
 
 ## Documents Taco à lire
 

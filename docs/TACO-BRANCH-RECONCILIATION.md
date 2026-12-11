@@ -1,5 +1,7 @@
 # Taco Montréal — Réconciliation technique PR #4 / site-v1 (revue du 10 décembre 2026)
 
+**Complément du 10 décembre, 19 h 36 HNE.** Les [74 décisions par fichier](TACO-PR4-74.md) complètent la revue initiale et remplacent le statut « à examiner » de ce journal. Les 33 décisions initiales restent conservées. Aucune fusion.
+
 Base de travail 7560417fd2d74257ab6ab184ec015a0d80a2f7b6 ; PR #4 d28bc103ad1ea169fab5f386bd267ec36d3e8879 ; ancêtre commun d28285ea41a00a4823210aa4fcef535a6d616d38. Comparaison bidirectionnelle : 197/57 commits propres, 95/107 chemins modifiés, 33 chemins communs. Revue des contenus aux deux SHA, différences de lignes et protections existantes. Ne constitue ni un merge Git ni une résolution exhaustive des 74 fichiers exclusifs clone. Conserver site-v1 comme base de travail, pas une décision de branche production. Portage manuel limité des 3 chemins compatibles et 3 cas de test ; aucune activation marchande. CI de cette nouvelle révision obligatoire.
 
 | Chemin commun | Décision de réconciliation |

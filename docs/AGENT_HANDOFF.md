@@ -1,5 +1,7 @@
 # IMPORTANT — BRANCHE TACO (mise à jour 2026-12-10)
 
+**Relève du 10 décembre, 19 h 37 HNE — NON FINALISÉ.** Lire [le contrôle HTTP et les preuves de CI](TACO-LIVE-HANDOFF.md) avant l’historique. Correctif applicatif `06c54be1`, CI 48682636847 réussie, 74 fichiers du clone revus et 306 options étayées sans activation. La production retourne encore 17 erreurs 404. Aucune fusion ni autorisation de déploiement. Vérifier le journal du ticket nº 1 pour le dernier SHA contrôlé.
+
 Ce dépôt contient une copie de la base PPPMTL. Le document historique ci-dessous est **un handoff PPPMTL hérité**, pas l'état opérationnel de Taco Montréal. Ne pas réutiliser ses domaines, identifiants d'application, UUID, paramètres, secrets, procédures ou décisions comme configuration Taco. Lire en premier la relève propre à ce projet : [docs/TACO-LIVE-HANDOFF.md](TACO-LIVE-HANDOFF.md). Les documents PPP `PROJECT_STATUS.md`, `TASK_QUEUE.md`, `DEPLOYMENT.md`, `DECISIONS.md`, `DB_ROLLOUT.md` et `IDENTITY_INTEGRATION.md` sont également hérités et ne prouvent aucun état de service Taco.
 
 **Taco au 10 décembre 2026 : NON LIVE.** Le domaine public sert toujours la page d'attente. La CI de `taktak/site-v1` au SHA source `8bc2cc37ba7a9a81e589bd447be8b6e8fdea0fa0` est verte (run `48647738979`), mais aucune révision d'exécution/déploiement n'est prouvée. PR #4 reste OPEN + DRAFT. 18/18 photos de plats présentes côté source; 0/306 approbation commerciale de modificateurs. Voir la relève Taco pour l'ensemble des preuves, limites et décisions Matt.
