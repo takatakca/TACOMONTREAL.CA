@@ -17,3 +17,22 @@ Chaque point est un conflit de sources ou une règle qui exige l'oui de Matt. Ri
 
 ## Règles respectées
 Aucun achat. Aucun envoi externe. Aucun WordPress. Aucune base de données (site statique ; si une base devient nécessaire : PostgreSQL sur Coolify, jamais MongoDB). Aucun mode test.
+
+
+## Mise à jour 2026-12-11 — audit live / décisions encore ouvertes
+
+Le contrôle public du 2026-12-11 confirme que `https://tacomontreal.ca/` affiche encore « Notre nouveau site arrive bientôt » sous le titre « Taco Mexican ». La fiche ON2GO présente deux cuisines et 12 produits; `data/menu.json` en contient 18. Clover n'a pu être consulté qu'au niveau de l'écran d'application JavaScript. Aucun panier ni checkout n'a été soumis.
+
+| Sujet | État vérifié le 2026-12-11 | Décision / action bloquante |
+|---|---|---|
+| Production | Page d'attente toujours live; aucune preuve de SHA déployé. | Accès Coolify / ticket Contabo 16240531435 et autorisation de publication requis. Aucun déploiement fait. |
+| PR #4 | Ouverte, brouillon, branche `taktak/pppmtl-clone`; non fusionnée. | Revue et accord explicite de Matt avant toute fusion. |
+| Horaires | ON2GO direct FR : NDG 16 h–3 h, SL 9 h–21 h; PPP direct : NDG 16 h–3 h, SL 11 h–23 h; source maître Groupe / confirmation Taco du 7 déc. : 11 h–23 h. | Confirmer les heures Taco par cuisine. L'exception PPP NDG ne doit pas être copiée à Taco. |
+| Hochelaga | Anciennes notes : pause/fermé non tranché; fiches directes du jour : deux cuisines seulement; listings indexés anciens/mixtes : présence de l'adresse. Code postal historique H1W 2E6 / H1W 3E4. | Garder exclu et demander statut + adresse exacte à Matt/Pierre. |
+| Nom public | Live/ON2GO : Taco Mexican; dépôt : Taco Montréal; ancien Merchant : Taco Mexicano. | Confirmer le nom à utiliser partout. |
+| Catalogue | ON2GO : 12 produits; `data/menu.json` : 18 entrées; notes historiques : 18/198 refs rapprochées et 180 à revoir. | Rapprocher ligne par ligne catalogue maître v3, Merchant et Clover; vérifier prix/options et éviter double majoration. |
+| Clover | Lien NDG présent; lecture Web limitée à une coquille JS. SL indiqué comptoir seulement. | Accès marchand/sandbox autorisé nécessaire pour tester options et panier sans commande réelle. |
+| SEO / perf / mobile | Statut exact, headers, DNS/TLS détaillés, metadata raw, robots/sitemap et CWV non mesurés; appareil réel et accessibilité non testés. | Contrôles techniques et mobile instrumentés à effectuer avant certification. |
+| Google Drive | Connecteur désactivé par administrateur; installation non disponible. | Une réactivation administrative sera requise avant mise à jour du journal Drive. |
+
+Aucun nouvel emplacement, prix, horaire, logo, URL de plateforme ou produit n'est inventé. Aucun courriel, achat, paiement, ordre, reset, suppression, déconnexion ou déploiement n'a été réalisé. Voir `docs/LIVE_AUDIT_2026-12-11.md` pour les sources publiques, les concurrents, les correctifs P0/P1/P2 et les critères de clôture.
