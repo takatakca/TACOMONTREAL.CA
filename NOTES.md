@@ -270,3 +270,13 @@ GitHub et Drive relus à 0c266dbc. Nouvelle preuve: manifeste Drive du 27 octobr
 [État de production et CI](docs/TACO-LIVE-HANDOFF.md) · [74 décisions par fichier de la PR nº 4](docs/TACO-PR4-74.md) · [306 candidats](docs/TACO-COMMERCIAL-DECISION.md).
 
 La CI 48647738979 est certifiée sur 8bc2cc37. Le correctif 06c54be1 identifie Taco sur /healthz et ajoute les contrôles HTTP et commerciaux. CI 48682636847 réussie avec 372 tests, zéro échec, 14 ignorés. Contrôle élargi à /llms.txt dans la révision suivante, résultat et SHA au ticket nº 1. Les 17 chemins publics contrôlés hors accueil rendent la même page 404 nginx. Le blocage de production demeure en vigueur. Aucune modification du registre, des prix ou des comptes, aucune transaction, aucun déploiement ni courriel final.
+
+## 11 décembre 2026, 16 h 20 HNE — AVANT : Loi 25 et bulle d'aide (Claude · Taktak)
+
+**Relu avant de commencer.** Tête `taktak/site-v1` = `5178670` (ma réservation au `WORKLOG.md`, posée sur `59cdfe6c`, CI 48683250733 verte sur 59cdfe6c). `main` a reçu ce matin l'audit public `docs/LIVE_AUDIT_2026-12-11.md` (`b5ab6ed`) : page d'attente toujours en ligne, heures publiques contradictoires (ne pas propager l'exception PPP à Taco), nom public, Hochelaga et catalogue toujours à trancher par Matt. Journal Drive « 2026-12-09 13-14 — Taco Montréal — Reprise finalisation et relève » relu jusqu'à l'entrée de 19 h 40. Issue nº 1 : déploiement Coolify interdit tant que le serveur n'est pas restauré (ticket Contabo 16240531435).
+
+**Écarts trouvés sur la branche, hors décisions de Matt.** (1) Aucune politique de confidentialité Taco : `/privacy` et `/confidentialite` répondent 404 sous l'hôte tacomontreal.ca, aucun lien dans le pied de page, aucun responsable Loi 25 nommé (directive : Pierre Lévesque). (2) Aucune bulle d'aide discrète en bas à droite. (3) Constat technique pour la politique : aucun témoin (cookie), une clé de stockage local `ppp.session.v1` (langue et succursale choisies), une requête vers `fonts.googleapis.com` (polices Google), aucune mesure d'audience. (4) `/privacy.html` (politique MontrealHub/PPP, fichier statique partagé) reste servi sur l'hôte Taco ; non lié depuis Taco.
+
+**Plan de cette passe.** Page `/confidentialite` FR/EN/ES fondée sur ces constats, responsable Pierre Lévesque, coordonnées officielles (courriel de marque, 450-999-4999, siège 5837 Jean-Talon E), droits et recours CAI ; lien de pied de page ; bulle d'aide qui ne recouvre ni l'en-tête, ni la barre mobile, ni le pied de page ; sitemap ; tests Vitest, HTTP et Chromium ; CI sur le SHA exact. Hors périmètre : fusion, déploiement, paiement, signature, courriel, toute donnée commerciale (heures, prix, nom, logo, Hochelaga).
+
+— Claude (Taktak), 11 déc. 2026 16 h 20 HNE
