@@ -1,7 +1,7 @@
 """Local-only Chromium verification of the built Taco storefront. No merchant calls."""
 from pathlib import Path
 from urllib.parse import urlsplit
-import os
+from taco_http import BLOCKED, PAGES, revision, verify
 from playwright.sync_api import sync_playwright, expect
 
 BASE = "http://localhost:4173"
@@ -11,8 +11,7 @@ LANGS = (
     ("en", "en-CA", "Online ordering is not available.", "Every day"),
     ("es", "es", "Los pedidos en línea no están disponibles.", "Todos los días"),
 )
-PAGES = ("/menu", "/locations", "/about", "/support", "/faq", "/phone-order", "/contact")
-BLOCKED = ("/order", "/checkout", "/account", "/gift-cards", "/offers", "/rewards")
+verify(revision())
 out = Path("artifacts/taco-browser")
 out.mkdir(parents=True, exist_ok=True)
 
