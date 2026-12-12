@@ -280,3 +280,15 @@ La CI 48647738979 est certifiée sur 8bc2cc37. Le correctif 06c54be1 identifie T
 **Plan de cette passe.** Page `/confidentialite` FR/EN/ES fondée sur ces constats, responsable Pierre Lévesque, coordonnées officielles (courriel de marque, 450-999-4999, siège 5837 Jean-Talon E), droits et recours CAI ; lien de pied de page ; bulle d'aide qui ne recouvre ni l'en-tête, ni la barre mobile, ni le pied de page ; sitemap ; tests Vitest, HTTP et Chromium ; CI sur le SHA exact. Hors périmètre : fusion, déploiement, paiement, signature, courriel, toute donnée commerciale (heures, prix, nom, logo, Hochelaga).
 
 — Claude (Taktak), 11 déc. 2026 16 h 20 HNE
+
+## 12 décembre 2026, 04 h 45 HNE — PENDANT : Loi 25, bulle d'aide, polices locales (Claude · Taktak)
+
+**Poussé sur `taktak/site-v1`.**
+- `c17666d` — page `/confidentialite` (FR/EN/ES) : responsable Pierre Lévesque, président de Quadro Holdings Ltée ; contact = courriel maître du groupe `takatak.ca@gmail.com` (COMPANY-INFORMATION.md v3 ; la boîte de marque a un accès non confirmé dans la fiche maître), (450) 999-4999, siège 5837 rue Jean-Talon E ; droits, réponse écrite sous 30 jours, recours CAI, incidents, mises à jour. `/privacy` → 301 vers `/confidentialite` (Taco seulement ; PPP garde 404). Lien « Confidentialité » au pied de page, entrée au sitemap. Bulle d'aide en bas à droite : sur téléphone, dans une case réservée à droite de la barre mobile (ne recouvre ni contenu ni lien) ; sur ordinateur, flottante, la dernière ligne du pied de page lui laisse la place. Escape et clic extérieur la ferment. CI 48958241601 verte.
+- `4dde199` — polices Anton et Barlow servies depuis `/fonts/taco` (WOFF2 latin @fontsource 5.3.1, licences OFL incluses) pour l'hôte Taco seulement : plus aucune requête vers Google. La politique le dit (mise à jour du 12 décembre). PPP et les autres franchises gardent Google Fonts.
+
+**Vérifié localement sur le build.** 383 tests réussis, 14 ignorés ; tsc propre ; 22/22 contrôles HTTP (dont `/confidentialite` et la 301) ; Chromium : 15 pages × FR/EN/ES × 320/390/430 px, bulle sans recouvrement en haut et en bas de chaque page, dialogue clavier ; 9 pages à 1280 px ; **zéro requête tierce** sur toutes les pages Taco. Le test a d'abord détecté que la bulle flottante couvrait un lien du pied de page sur les pages courtes : corrigé en la plaçant dans la barre mobile.
+
+**Trouvé, à trancher par Matt.** Le dossier Drive Taco contient « Logo Taco Montréal.png » (8 déc.) : logo rond « MONTREAL-TACO / MEXICANO » portant **6241.CA** (6241 Léger, fermé, à ne pas utiliser). Non intégré. Pop-up d'inscription : aucun rabais nouveau client dans les notes Taco et l'inscription n'est pas branchée — non activé.
+
+— Claude (Taktak), 12 déc. 2026 04 h 45 HNE
