@@ -1,11 +1,24 @@
 # Taco Montréal — relève opérationnelle (source actuelle)
 
-**Mise à jour : 10 décembre 2026 (America/Toronto)**  
+**Mise à jour : 12 décembre 2026, 05 h HNE (America/Toronto) — Claude (Taktak)**  
 **Dépôt :** `takatakca/TACOMONTREAL.CA`  
 **Branche de travail :** `taktak/site-v1`  
 **Dernier correctif applicatif vérifié** [06c54be17738c7154e898d75b4860dbcfe8d120b](https://github.com/takatakca/TACOMONTREAL.CA/commit/06c54be17738c7154e898d75b4860dbcfe8d120b)
 
-## État du 10 décembre 2026 à 19 h 37 HNE
+## État du 12 décembre 2026 à 05 h HNE — la production n'est pas ce dépôt
+
+**Ce qui est en ligne (lecture seule, GET du 12 déc. 09:38 UTC).** `https://tacomontreal.ca`, `https://www.tacomontreal.ca` et `https://tacomontreal.on2go.ca` répondent 200 et servent l'application multimarque du dépôt [`takatakca/BMBD.CA`](https://github.com/takatakca/BMBD.CA) : `/healthz` = `{"status":"ok","service":"bmbd","commit":"2d547be0f50e200a4da926d0d208ee5696ef772a"}` (commit du 11 déc. 15 h 00, « menu: service traiteur NOEL »). C'est l'application des sous-domaines ON2GO décrite dans `docs/INSTRUCTIONS-MATT.md` de BMBD.CA (§4 : chaque site de franchise est un clone de pppmtl.com, même menu, commande Clover). La page d'attente nginx du 10 décembre n'est plus servie.
+
+Constats sur l'hôte Taco en production : nom affiché « Taco Mexican » ; menu commun complet avec prix et boutons « Ajouter » sur `/menu` ; pages `/order` et `/checkout` (panier vide, aucun formulaire soumis) ; **aucune politique de confidentialité ni lien Loi 25** ; **aucune bulle d'aide** ; sélecteur EN/FR/ES présent ; `/privacy.html` sert la politique MontrealHub/PPP (fichier statique) ; titres de marque BMBD sur `/locations` (« Bin Molle & Bin Dure Locations ») et `/checkout` (« Checkout | Bin Molle & Bin Dure NDG »). Contrôle `python tests/taco_http.py --live --commit 4a68b67…` : 1/20 (seul `/robots.txt` passe ; les autres échouent parce que la production n'est pas la branche Taco).
+
+**Livré sur `taktak/site-v1` (non déployé).**
+- `c17666d` — politique `/confidentialite` FR/EN/ES (responsable Pierre Lévesque, président de Quadro Holdings Ltée ; contact `takatak.ca@gmail.com`, (450) 999-4999, 5837 rue Jean-Talon E ; droits, 30 jours, CAI), `/privacy` → 301, lien de pied de page, sitemap ; bulle d'aide en bas à droite (case réservée de la barre mobile ; flottante sur ordinateur). CI [48958241601](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/48958241601) verte.
+- `4dde199` — polices Anton/Barlow servies localement (`/fonts/taco`, OFL) : zéro requête tierce sur les pages Taco. CI [48958685873](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/48958685873) verte.
+- Preuves : 383 tests réussis / 14 ignorés ; tsc ; 22 contrôles HTTP locaux ; Chromium 15 pages × 3 langues × 320/390/430 px + 9 pages à 1280 px, bulle sans recouvrement, zéro requête tierce.
+
+**Pour que ces correctifs atteignent la production (Matt).** Ils doivent être portés dans l'application qui sert réellement le domaine (BMBD.CA), avec un texte Loi 25 adapté à ce qu'elle traite (panier, commande, comptes, Clover) — les notes de BMBD.CA listent déjà « Loi 25 et conditions FR/EN non approuvées ». C'est un changement visuel d'un site vivant (oui de Matt par item) suivi d'un déploiement BMBD (jeton CD et autorisation). Aucun port n'a été poussé dans BMBD.CA.
+
+## État du 10 décembre 2026 à 19 h 37 HNE (historique)
 
 **NON FINALISÉ.** La page publique est toujours une page d’attente. Les domaines avec et sans www servent le même HTML (200, 1 889 octets). Le lien https://on2go.ca/restaurants/taco-mexican/ retourne 200 avec le titre Taco Mexican. Aucune commande n’a été engagée.
 

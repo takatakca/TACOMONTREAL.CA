@@ -37,3 +37,19 @@ Aucun achat. Aucun envoi externe. Aucun WordPress. Aucune base de données (site
 | 10 | Services transactionnels | CI PostgreSQL en base éphémère réussie sur la branche clone, mais cela ne prouve pas DB Taco appliquée/configurée en production. SMTP, OAuth TAKATAK et Clover live non vérifiés. | Accès runtime autorisé et configuration propre à Taco, via coffre sécurisé; ne pas transmettre de secrets dans GitHub, Drive ou chat. Ne pas accepter de vrais paiements avant contrôle complet. |
 
 Aucun achat, essai payant, écriture de production, appel Clover en écriture, paiement, commande réelle, fusion, déploiement ou envoi externe n'a été effectué. La revue concurrente du 10 décembre est enregistrée dans `docs/TACO-COMPETITOR-BENCHMARK.md`. Les tests CI sont verts, mais ils ne remplacent pas la preuve de déploiement, les décisions commerciales ou les validations des services réels.
+
+## Mise à jour — 2026-12-12 05 h HNE (Claude · Taktak ; supersède l'état « page d'attente » ci-dessus)
+
+**Statut : le domaine est en ligne, mais pas depuis ce dépôt.** `tacomontreal.ca`, `www` et `tacomontreal.on2go.ca` servent l'application BMBD.CA (`/healthz` : service `bmbd`, commit `2d547be0…`). Les correctifs Loi 25, bulle d'aide et polices locales sont livrés et verts sur `taktak/site-v1` (`c17666d`, `4dde199`), non déployés.
+
+| # | Sujet | Constat | Décision ou geste de Matt |
+|---|---|---|---|
+| 11 | Application de production | Le domaine Taco est servi par le clone BMBD (consigne §4 de Matt : sites de franchise = clones pppmtl, même menu, commande Clover). `taktak/site-v1` est une vitrine Taco distincte, menu masqué. | Confirmer que Taco reste sur le clone BMBD/ON2GO ; dire si ce dépôt et la PR nº 4 deviennent une référence seulement. |
+| 12 | Loi 25 et bulle d'aide en production | Aucune politique de confidentialité, aucun lien Loi 25 et aucune bulle d'aide sur l'hôte Taco en production ; `/privacy.html` y sert la politique MontrealHub/PPP. | Oui par item pour ces changements visuels du site vivant, approbation du texte Loi 25 (à adapter au panier, à la commande, aux comptes et à Clover de BMBD), puis déploiement BMBD (jeton CD). Modèle prêt : `c17666d`, `4dde199`. |
+| 13 | Nom public | Production : « Taco Mexican ». Ce dépôt : « Taco Montréal ». | Nom définitif (inchangé depuis le point 3). |
+| 14 | Logo | Drive « Taco Mexicano » : « Logo Taco Montréal.png » (8 déc.), logo rond portant **6241.CA** (6241 Léger, fermé). Les 18 nouveaux logos sont dans la librairie ChatGPT (§4), inaccessible ici. | Fournir ou valider le logo Taco officiel sans 6241.CA. |
+| 15 | Pop-up d'inscription | Aucun rabais nouveau client dans les notes Taco ; inscription TAKATAK non branchée sur la vitrine. | Montant du rabais nouveau client et activation de l'inscription. |
+| 16 | Contact Loi 25 | Politique de `site-v1` : courriel maître du groupe `takatak.ca@gmail.com` (la boîte de marque a un accès non confirmé dans la fiche maître). | Garder cette adresse ou fournir une adresse dédiée (expéditeur SMTP par produit). |
+| 17 | Résidus de marque en production | Titres « Bin Molle & Bin Dure » sur `/locations` et `/checkout` de l'hôte Taco (déjà notés « clone residue » dans BMBD.CA). | Correction dans BMBD.CA puis déploiement. |
+
+Rien n'a été fusionné, déployé, payé, signé, envoyé ni modifié dans un compte. Aucun changement dans BMBD.CA.

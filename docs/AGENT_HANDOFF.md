@@ -1,4 +1,6 @@
-# IMPORTANT — BRANCHE TACO (mise à jour 2026-12-10)
+# IMPORTANT — BRANCHE TACO (mise à jour 2026-12-12)
+
+**Relève du 12 décembre, 05 h HNE — Claude (Taktak).** Production : `tacomontreal.ca` est servi par l'application BMBD.CA (`/healthz` service `bmbd`, commit `2d547be0…`), pas par ce dépôt. Sur `taktak/site-v1` : politique Loi 25 `/confidentialite`, bulle d'aide et polices locales (`c17666d`, `4dde199`), CI verte, non déployés. Lire [la relève Taco](TACO-LIVE-HANDOFF.md) et `BLOCAGES.md` (points 11 à 17) avant toute action.
 
 **Relève du 10 décembre, 19 h 37 HNE — NON FINALISÉ.** Lire [le contrôle HTTP et les preuves de CI](TACO-LIVE-HANDOFF.md) avant l’historique. Correctif applicatif `06c54be1`, CI 48682636847 réussie, 74 fichiers du clone revus et 306 options étayées sans activation. La production retourne encore 17 erreurs 404. Aucune fusion ni autorisation de déploiement. Vérifier le journal du ticket nº 1 pour le dernier SHA contrôlé.
 

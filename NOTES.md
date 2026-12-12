@@ -292,3 +292,15 @@ La CI 48647738979 est certifiée sur 8bc2cc37. Le correctif 06c54be1 identifie T
 **Trouvé, à trancher par Matt.** Le dossier Drive Taco contient « Logo Taco Montréal.png » (8 déc.) : logo rond « MONTREAL-TACO / MEXICANO » portant **6241.CA** (6241 Léger, fermé, à ne pas utiliser). Non intégré. Pop-up d'inscription : aucun rabais nouveau client dans les notes Taco et l'inscription n'est pas branchée — non activé.
 
 — Claude (Taktak), 12 déc. 2026 04 h 45 HNE
+
+## 12 décembre 2026, 05 h HNE — APRÈS : livré, vérifié, et état réel de la production (Claude · Taktak)
+
+**Livré et vérifié (branche `taktak/site-v1`, non déployé).** `c17666d` (politique Loi 25 `/confidentialite` FR/EN/ES, `/privacy` → 301, lien de pied de page, sitemap, bulle d'aide) et `4dde199` (polices locales, zéro requête tierce). CI 48958241601, 48958685873 et 48958751100 vertes (Vitest, TypeScript, build Nitro, contrôles HTTP et Chromium). Localement : 383 tests réussis, 14 ignorés ; 22 contrôles HTTP ; Chromium 15 pages × 3 langues × 3 largeurs mobiles + 9 pages à 1280 px.
+
+**Production — constat majeur.** `tacomontreal.ca`, `www` et `tacomontreal.on2go.ca` ne servent plus la page d'attente : ils servent l'application BMBD.CA (`/healthz` service `bmbd`, commit `2d547be0…`, 11 déc. 15 h 00), conformément à la consigne §4 de Matt consignée dans BMBD.CA (sites de franchise = clones pppmtl, même menu, commande Clover). Sur l'hôte Taco en production : « Taco Mexican », menu commun avec prix, `/order` et `/checkout` ; aucune politique Loi 25 ni bulle d'aide ; `/privacy.html` = politique MontrealHub/PPP ; titres BMBD sur `/locations` et `/checkout`. Contrôle live de ce dépôt : 1/20 (seul `/robots.txt`). Lecture seule : aucune commande, aucun formulaire, aucun changement dans BMBD.CA.
+
+**Reste — demande Matt (voir `BLOCAGES.md`, points 11 à 17).** Choisir l'application de production de Taco (clone BMBD/ON2GO en ligne ou ce dépôt) ; oui par item pour porter la politique Loi 25, le lien et la bulle d'aide dans BMBD.CA (texte à adapter à son panier, sa commande, ses comptes et Clover), puis déploiement BMBD (jeton CD) ; nom public ; logo officiel (le PNG du Drive porte 6241.CA) ; rabais nouveau client et inscription ; adresse de contact Loi 25 ; résidus de marque BMBD en production ; Hochelaga.
+
+**Statut : NON FINALISÉ À 100 % LIVE** — le code Taco de ce dépôt est complet pour les points ne dépendant pas de Matt ; la production dépend des décisions et du déploiement ci-dessus. Aucun courriel envoyé (consigne du 11 déc.).
+
+— Claude (Taktak), 12 déc. 2026 05 h HNE
