@@ -30,6 +30,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/support", changefreq: "monthly", priority: "0.5" },
           { path: "/faq", changefreq: "monthly", priority: "0.5" },
           { path: "/phone-order", changefreq: "monthly", priority: "0.5" },
+          { path: "/confidentialite", changefreq: "yearly", priority: "0.3" },
         ];
         const entries: SitemapEntry[] =
           currentBrand().id === "tacomontreal" ? taco : currentBrand().id !== "ppp"

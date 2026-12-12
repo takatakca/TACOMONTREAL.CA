@@ -11,6 +11,28 @@ LANGS = (
     ("en", "en-CA", "Online ordering is not available.", "Every day"),
     ("es", "es", "Los pedidos en línea no están disponibles.", "Todos los días"),
 )
+HELP_LABEL = {"fr": "Aide", "en": "Help", "es": "Ayuda"}
+BUBBLE_OVERLAPS = """() => {
+  const root = document.querySelector('[data-help-bubble]');
+  const own = root.querySelector('button').getBoundingClientRect();
+  const hits = r => r.width > 0 && r.height > 0 && !(r.right <= own.left || r.left >= own.right || r.bottom <= own.top || r.top >= own.bottom);
+  // On phones the bubble sits in the dock's reserved right slot: the dock bar may hold it, its links may not,
+  // and page content passing under the dock is hidden by the dock itself, not by the bubble.
+  const dock = document.querySelector('nav.fixed.bottom-0');
+  const d = dock && dock.getClientRects().length ? dock.getBoundingClientRect() : null;
+  const underDock = (e, r) => d && !dock.contains(e)
+    && Math.max(r.left, own.left) >= d.left && Math.min(r.right, own.right) <= d.right
+    && Math.max(r.top, own.top) >= d.top && Math.min(r.bottom, own.bottom) <= d.bottom;
+  const covered = () => [...document.querySelectorAll('a, button, input, select, textarea, header')]
+    .filter(e => !root.contains(e) && e.getClientRects().length)
+    .filter(e => { const r = e.getBoundingClientRect(); return hits(r) && !underDock(e, r); })
+    .map(e => e.tagName + ' ' + (e.getAttribute('href') || e.getAttribute('aria-label') || e.textContent.trim().slice(0, 30)));
+  const top = covered();
+  window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' });
+  const bottom = covered();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  return { top, bottom };
+}"""
 verify(revision())
 out = Path("artifacts/taco-browser")
 out.mkdir(parents=True, exist_ok=True)
@@ -41,6 +63,30 @@ def verify_layout(page, width):
     assert page.locator('a[href*="clover.com"], a[href*="doordash.com"], a[href*="ubereats.com"], a[href*="skipthedishes.com"]').count() == 0
     assert page.locator("main form, main input").count() == 0
 
+def verify_help_bubble(page, width):
+    # The discreet bubble never covers a control or the header, at the top or the end of a page.
+    expect(page.locator("[data-help-bubble] > button")).to_be_visible()
+    found = page.evaluate(BUBBLE_OVERLAPS)
+    assert not found["top"] and not found["bottom"], f"Help bubble covers controls at {width}px: {found}"
+
+def verify_help_dialog(page, lang, width):
+    bubble = page.locator("[data-help-bubble] > button")
+    expect(bubble).to_have_attribute("aria-label", HELP_LABEL[lang])
+    bubble.click()
+    dialog = page.locator("[data-help-bubble] [role=dialog]")
+    expect(dialog).to_be_visible()
+    for href in ("tel:+14509994999", "/support", "/faq", "/confidentialite"):
+        expect(dialog.locator(f'a[href="{href}"]')).to_be_visible()
+    box = dialog.bounding_box()
+    assert box and box["x"] >= 0 and box["x"] + box["width"] <= width, f"Help dialog outside viewport at {width}px"
+    page.keyboard.press("Escape")
+    expect(dialog).to_have_count(0)
+    expect(bubble).to_be_focused()
+    bubble.click()
+    expect(dialog).to_be_visible()
+    page.locator("main h1").first.click()
+    expect(dialog).to_have_count(0)
+
 with sync_playwright() as p:
     browser = p.chromium.launch()
     for width in WIDTHS:
@@ -57,6 +103,8 @@ with sync_playwright() as p:
             expect(page.locator("main")).to_contain_text(notice)
             expect(page.locator("main")).to_contain_text(hours)
             verify_layout(page, width)
+            verify_help_bubble(page, width)
+            verify_help_dialog(page, lang, width)
             page.screenshot(path=str(out / f"{width}-{lang}-home.png"), full_page=True)
             # Use an actual visible navigation control and verify persisted language.
             page.locator('header a[href="/locations"]').click()
@@ -71,6 +119,25 @@ with sync_playwright() as p:
                 assert response and response.status == 200, f"{path}: unexpected HTTP status"
                 expect(page.locator("main section[lang]").first).to_have_attribute("lang", lang)
                 verify_layout(page, width)
-            print(f"PASS Chromium {width}px {lang}: local navigation, language, 13 pages, no merchant links")
+                verify_help_bubble(page, width)
+            response = page.goto(BASE + "/privacy", wait_until="networkidle")
+            assert response and response.status == 200 and page.url == BASE + "/confidentialite", "/privacy must lead to /confidentialite"
+            expect(page.locator("main")).to_contain_text("Pierre Lévesque")
+            page.screenshot(path=str(out / f"{width}-{lang}-confidentialite.png"), full_page=True)
+            print(f"PASS Chromium {width}px {lang}: local navigation, language, {len(PAGES + BLOCKED) + 1} pages, help bubble, no merchant links")
         context.close()
+    # Desktop: no dock, bubble 20 px from the corner, still clear of every control at the top and end of each page.
+    context = browser.new_context(viewport={"width": 1280, "height": 800})
+    context.route("**/*", local_only)
+    page = context.new_page()
+    page.set_default_timeout(15000)
+    for path in ("/",) + PAGES:
+        # Wait for hydration: the dialog below is opened by a real click on the last page.
+        response = page.goto(BASE + path, wait_until="networkidle")
+        assert response and response.status == 200, f"{path}: unexpected HTTP status"
+        verify_help_bubble(page, 1280)
+    verify_help_dialog(page, "fr", 1280)
+    page.screenshot(path=str(out / "1280-fr-contact.png"), full_page=True)
+    print(f"PASS Chromium 1280px: help bubble clear of controls on {len(PAGES) + 1} pages")
+    context.close()
     browser.close()

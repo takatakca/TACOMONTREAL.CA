@@ -14,7 +14,7 @@ export function MobileOrderBar() {
 
 function TacoMobileBar() {
   const { t } = usePPP();
-  return <nav aria-label={t("Primary", "Principal", "Principal")} className="fixed inset-x-0 bottom-0 z-[55] flex justify-around border-t border-border bg-background py-3 lg:hidden"><a href="/menu">{t("Menu", "Menu", "Menú")}</a><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a></nav>;
+  return <nav aria-label={t("Primary", "Principal", "Principal")} className="fixed inset-x-0 bottom-0 z-[55] flex justify-around border-t border-border bg-background py-3 pr-12 lg:hidden"><a href="/menu">{t("Menu", "Menu", "Menú")}</a><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a></nav>;
 }
 
 function SharedMobileOrderBar() {

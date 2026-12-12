@@ -48,7 +48,7 @@ export function BrandFooter() {
             aria-label={t("Site", "Site")}
             className="flex flex-wrap gap-x-5 gap-y-2 sm:col-span-2"
           >
-            {brand.id === "tacomontreal" ? <><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a><a href="/faq">FAQ</a><a href="/about">{t("About", "À propos", "Acerca de")}</a></> : <>
+            {brand.id === "tacomontreal" ? <><a href="/locations">{t("Locations", "Succursales", "Sucursales")}</a><a href="/support">{t("Support", "Assistance", "Ayuda")}</a><a href="/faq">FAQ</a><a href="/about">{t("About", "À propos", "Acerca de")}</a><a href="/confidentialite">{t("Privacy", "Confidentialité", "Privacidad")}</a></> : <>
             <a
               href="/#nos-plats"
               className="text-xs font-bold uppercase tracking-widest text-muted-foreground hover:text-foreground focus-ppp"
@@ -84,7 +84,8 @@ export function BrandFooter() {
         </div>
       </div>
       <div className="border-t border-border">
-        <div className="mx-auto flex max-w-[110rem] flex-wrap items-center justify-between gap-3 px-3 py-4 text-[0.65rem] uppercase tracking-widest text-muted-foreground sm:px-6">
+        {/* Taco: on desktop the right end of this row stays clear of the help bubble fixed in the corner. */}
+        <div className={`mx-auto flex max-w-[110rem] flex-wrap items-center justify-between gap-3 px-3 py-4 text-[0.65rem] uppercase tracking-widest text-muted-foreground sm:px-6${brand.id === "tacomontreal" ? " lg:pr-20" : ""}`}>
           <span>
             © {new Date().getFullYear()} {brand.name} · Montréal
           </span>

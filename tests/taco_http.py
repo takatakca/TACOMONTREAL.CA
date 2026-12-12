@@ -6,13 +6,17 @@ import re
 import subprocess
 from html import unescape
 from http.client import HTTPException
+from urllib.error import HTTPError
+from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 from xml.etree import ElementTree
 
 HOST = "tacomontreal.ca"
-PAGES = ("/menu", "/locations", "/about", "/support", "/faq", "/phone-order", "/contact")
+INDEXED = ("/menu", "/locations", "/about", "/support", "/faq", "/phone-order", "/confidentialite")
+PAGES = INDEXED + ("/contact",)
 BLOCKED = ("/order", "/checkout", "/account", "/gift-cards", "/offers", "/rewards")
 ROUTES = ("/healthz", "/robots.txt", "/sitemap.xml", "/llms.txt", "/") + PAGES + BLOCKED
+REDIRECTS = {"/privacy": "/confidentialite"}
 
 
 def check(path, kind, body, sha, host=HOST):
@@ -31,12 +35,14 @@ def check(path, kind, body, sha, host=HOST):
     elif path == "/sitemap.xml":
         assert kind == "application/xml"
         links = [e.text for e in ElementTree.fromstring(body).iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        assert sorted(links) == sorted(f"https://{HOST}{p}" for p in ("/",) + PAGES[:-1])
+        assert sorted(links) == sorted(f"https://{HOST}{p}" for p in ("/",) + INDEXED)
     else:
         assert kind == "text/html"
         heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", body, re.I | re.S)
         assert heading and "Taco Montréal" in unescape(heading[1]), "missing Taco heading"
         assert "Notre nouveau site arrive bientôt" not in body, "holding page"
+        if path == "/confidentialite":
+            assert "Pierre Lévesque" in body and "cai.gouv.qc.ca" in body, "Law 25 officer or complaint route missing"
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -64,8 +70,22 @@ def verify(sha, live=False):
         except (AssertionError, HTTPException, OSError, ValueError, KeyError, TypeError, ElementTree.ParseError) as exc:
             print(f"FAIL {host}{path} {type(exc).__name__} {exc}")
             failed.append(path)
+    for path, target in REDIRECTS.items():
+        try:
+            req = Request(base + path, headers={"Host": HOST, "Cache-Control": "no-cache"})
+            try:
+                with opener.open(req, timeout=12) as response:
+                    raise AssertionError(f"HTTP {response.status} instead of a permanent redirect")
+            except HTTPError as redirect:
+                location = redirect.headers.get("Location", "")
+                assert redirect.code == 301, f"HTTP {redirect.code}"
+                assert urlsplit(location).path == target, f"Location {location!r}"
+            print(f"PASS {'LIVE' if live else 'local'} {HOST}{path} -> {target}")
+        except (AssertionError, HTTPException, OSError, ValueError) as exc:
+            print(f"FAIL {HOST}{path} {type(exc).__name__} {exc}")
+            failed.append(path)
     if failed:
-        raise RuntimeError(f"{len(failed)} of {len(probes)} route checks failed")
+        raise RuntimeError(f"{len(failed)} of {len(probes) + len(REDIRECTS)} route checks failed")
 
 
 def revision():

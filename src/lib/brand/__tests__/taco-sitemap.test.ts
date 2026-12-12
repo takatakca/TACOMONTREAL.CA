@@ -18,10 +18,10 @@ async function urls() {
 }
 
 describe("Taco sitemap", () => {
-  it("lists only seven available informational pages on the canonical domain", async () => {
+  it("lists only the eight available informational pages, privacy policy included, on the canonical domain", async () => {
     vi.mocked(currentBrand).mockReturnValue(getBrand("tacomontreal"));
     vi.mocked(currentOrigin).mockReturnValue("https://tacomontreal.ca");
-    expect(await urls()).toEqual(["/", "/menu", "/locations", "/about", "/support", "/faq", "/phone-order"].map(p => "https://tacomontreal.ca" + p));
+    expect(await urls()).toEqual(["/", "/menu", "/locations", "/about", "/support", "/faq", "/phone-order", "/confidentialite"].map(p => "https://tacomontreal.ca" + p));
   });
   it("preserves the PPP sitemap", async () => {
     vi.mocked(currentBrand).mockReturnValue(getBrand("ppp"));
