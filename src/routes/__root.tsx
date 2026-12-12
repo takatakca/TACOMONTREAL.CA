@@ -20,6 +20,7 @@ import { currentBrand, currentBrandId, currentIsPreview } from "../lib/brand/cur
 import { brandMarkDataUrl } from "../components/brand/brand-mark";
 import { brandSeo } from "../lib/brand/facts";
 import type { Brand, BrandId } from "../config/brands";
+import { tacoFontFaceCss, tacoFontPreloads } from "../lib/brand/taco-fonts";
 
 function NotFoundComponent() {
   return (
@@ -113,16 +114,21 @@ function franchiseHead(brand: Brand, preview: boolean) {
       ...(preview ? [{ name: "robots", content: "noindex, nofollow" }] : []),
     ],
     links: [
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" as const },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap",
-      },
+      // Taco Montréal self-hosts its fonts (no third-party request, Law 25); other franchises are unchanged.
+      ...(brand.id === "tacomontreal"
+        ? tacoFontPreloads
+        : [
+            { rel: "preconnect", href: "https://fonts.googleapis.com" },
+            { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" as const },
+            {
+              rel: "stylesheet",
+              href: "https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap",
+            },
+          ]),
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/svg+xml", href: brandMarkDataUrl(brand) },
     ],
-    styles: [{ children: brandCss(brand) }],
+    styles: [{ children: (brand.id === "tacomontreal" ? tacoFontFaceCss() : "") + brandCss(brand) }],
   };
 }
 

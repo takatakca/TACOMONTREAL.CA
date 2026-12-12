@@ -3,10 +3,11 @@ import type { TacoLanguage } from "@/lib/brand/taco-public";
 /**
  * Taco Montréal privacy policy (Québec private-sector act as amended by Law 25).
  * Every statement describes what the site does today: no forms, no accounts, no online orders,
- * no cookies, one local-storage preference key, Google Fonts, hosting logs. Update before any new collection.
+ * no cookies, one local-storage preference key, no third-party request (fonts self-hosted), hosting logs.
+ * Update before any new collection.
  */
 export const TACO_PRIVACY_PATH = "/confidentialite";
-export const TACO_PRIVACY_UPDATED = "2026-12-11";
+export const TACO_PRIVACY_UPDATED = "2026-12-12";
 
 /** Operator and privacy officer, from COMPANY-INFORMATION.md v3 and the ecosystem directive (officer: Pierre Lévesque). */
 export const tacoPrivacyContact = {
@@ -45,7 +46,7 @@ export const tacoPrivacyCopy: Record<TacoLanguage, TacoPrivacyCopy> = {
     title: "Politique de confidentialité",
     description:
       "Comment le site Taco Montréal traite les renseignements personnels et comment exercer vos droits (Loi 25, Québec).",
-    updated: "Dernière mise à jour : 11 décembre 2026",
+    updated: "Dernière mise à jour : 12 décembre 2026",
     intro: `${c.operator} (${c.group}) exploite le site tacomontreal.ca pour les restaurants Taco Montréal de NDG et de Saint-Léonard. Cette politique explique quels renseignements le site traite et comment exercer vos droits en vertu de la Loi sur la protection des renseignements personnels dans le secteur privé du Québec, modifiée par la Loi 25.`,
     officerHeading: "Responsable de la protection des renseignements personnels",
     officerRole: `${c.officer}, président de ${c.operator}`,
@@ -67,7 +68,7 @@ export const tacoPrivacyCopy: Record<TacoLanguage, TacoPrivacyCopy> = {
         heading: "Données techniques",
         paragraphs: [
           "Votre navigateur garde en mémoire la langue et la succursale choisies (stockage local, sans témoin) pour conserver vos préférences d’une page à l’autre. Vous pouvez les effacer à tout moment dans les réglages de votre navigateur.",
-          "Les polices de caractères du site sont chargées depuis Google Fonts : votre navigateur transmet alors à Google son adresse IP et des données techniques usuelles.",
+          "Les polices de caractères et toutes les ressources du site sont servies par notre propre serveur : la consultation du site n’envoie aucune requête à des tiers.",
           "Comme tout site Web, notre hébergement peut consigner des journaux techniques (adresse IP, date et heure, page demandée, navigateur). Ils servent uniquement à la sécurité et au bon fonctionnement du site.",
           "Le site n’utilise aucun témoin publicitaire ni outil de mesure d’audience, et nous ne vendons aucun renseignement personnel.",
         ],
@@ -115,7 +116,7 @@ export const tacoPrivacyCopy: Record<TacoLanguage, TacoPrivacyCopy> = {
     title: "Privacy policy",
     description:
       "How the Taco Montréal website handles personal information and how to exercise your rights (Québec Law 25).",
-    updated: "Last updated: December 11, 2026",
+    updated: "Last updated: December 12, 2026",
     intro: `${c.operator} (${c.group}) operates tacomontreal.ca for the Taco Montréal restaurants in NDG and Saint-Léonard. This policy explains what information the site handles and how to exercise your rights under Québec’s Act respecting the protection of personal information in the private sector, as amended by Law 25.`,
     officerHeading: "Person in charge of the protection of personal information",
     officerRole: `${c.officer}, President of ${c.operator}`,
@@ -137,7 +138,7 @@ export const tacoPrivacyCopy: Record<TacoLanguage, TacoPrivacyCopy> = {
         heading: "Technical data",
         paragraphs: [
           "Your browser remembers the language and location you choose (local storage, no cookies) to keep your preferences from page to page. You can clear them at any time in your browser settings.",
-          "The site’s fonts are loaded from Google Fonts, so your browser sends Google its IP address and standard technical data.",
+          "The site’s fonts and all its resources are served by our own server: browsing the site sends no request to third parties.",
           "Like any website, our hosting may keep technical logs (IP address, date and time, requested page, browser). They are used only for the security and proper operation of the site.",
           "The site uses no advertising cookies or audience measurement tools, and we do not sell any personal information.",
         ],
@@ -185,7 +186,7 @@ export const tacoPrivacyCopy: Record<TacoLanguage, TacoPrivacyCopy> = {
     title: "Política de privacidad",
     description:
       "Cómo el sitio de Taco Montréal trata la información personal y cómo ejercer sus derechos (Ley 25, Quebec).",
-    updated: "Última actualización: 11 de diciembre de 2026",
+    updated: "Última actualización: 12 de diciembre de 2026",
     intro: `${c.operator} (${c.group}) opera el sitio tacomontreal.ca para los restaurantes Taco Montréal de NDG y Saint-Léonard. Esta política explica qué información trata el sitio y cómo ejercer sus derechos según la ley de Quebec sobre la protección de la información personal en el sector privado, modificada por la Ley 25.`,
     officerHeading: "Responsable de la protección de la información personal",
     officerRole: `${c.officer}, presidente de ${c.operator}`,
@@ -207,7 +208,7 @@ export const tacoPrivacyCopy: Record<TacoLanguage, TacoPrivacyCopy> = {
         heading: "Datos técnicos",
         paragraphs: [
           "Su navegador guarda el idioma y la sucursal que elige (almacenamiento local, sin cookies) para conservar sus preferencias de una página a otra. Puede borrarlos en cualquier momento en la configuración de su navegador.",
-          "Las fuentes tipográficas del sitio se cargan desde Google Fonts: su navegador envía entonces a Google su dirección IP y datos técnicos habituales.",
+          "Las fuentes tipográficas y todos los recursos del sitio se sirven desde nuestro propio servidor: navegar por el sitio no envía ninguna solicitud a terceros.",
           "Como cualquier sitio web, nuestro alojamiento puede registrar datos técnicos (dirección IP, fecha y hora, página solicitada, navegador). Solo se usan para la seguridad y el buen funcionamiento del sitio.",
           "El sitio no usa cookies publicitarias ni herramientas de medición de audiencia, y no vendemos ninguna información personal.",
         ],

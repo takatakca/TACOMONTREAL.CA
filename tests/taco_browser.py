@@ -37,9 +37,12 @@ verify(revision())
 out = Path("artifacts/taco-browser")
 out.mkdir(parents=True, exist_ok=True)
 
+third_party = []
+
 def local_only(route):
     u = urlsplit(route.request.url)
     if u.scheme in ("http", "https") and (u.hostname != "localhost" or u.port != 4173):
+        third_party.append(route.request.url)  # Law 25: the Taco pages must not contact any third party.
         route.abort()
     else:
         route.continue_()
@@ -141,3 +144,5 @@ with sync_playwright() as p:
     print(f"PASS Chromium 1280px: help bubble clear of controls on {len(PAGES) + 1} pages")
     context.close()
     browser.close()
+assert not third_party, f"Third-party requests: {sorted(set(third_party))[:10]}"
+print("PASS Chromium: no third-party request on any Taco page")

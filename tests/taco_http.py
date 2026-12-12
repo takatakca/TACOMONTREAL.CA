@@ -41,6 +41,7 @@ def check(path, kind, body, sha, host=HOST):
         heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", body, re.I | re.S)
         assert heading and "Taco Montréal" in unescape(heading[1]), "missing Taco heading"
         assert "Notre nouveau site arrive bientôt" not in body, "holding page"
+        assert "fonts.googleapis.com" not in body and "fonts.gstatic.com" not in body, "third-party font request"
         if path == "/confidentialite":
             assert "Pierre Lévesque" in body and "cai.gouv.qc.ca" in body, "Law 25 officer or complaint route missing"
 

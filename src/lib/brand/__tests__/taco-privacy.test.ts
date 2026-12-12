@@ -39,7 +39,7 @@ describe("Taco Law 25 privacy policy", () => {
       expect(html).toContain('href="mailto:takatak.ca@gmail.com"');
       expect(html).toContain('href="tel:+14509994999"');
       expect(html).toContain('href="https://www.cai.gouv.qc.ca/"');
-      expect(html).toContain('dateTime="2026-12-11"');
+      expect(html).toContain('dateTime="2026-12-12"');
       for (const section of copy.sections) expect(html).toContain(section.heading);
       expect(copy.sections.map((s) => s.id)).toEqual(tacoPrivacyCopy.fr.sections.map((s) => s.id));
       expect(html).not.toMatch(/PPP|Pizzeria|Hochelaga|MontrealHub|<form|<input|\$/);
@@ -49,7 +49,13 @@ describe("Taco Law 25 privacy policy", () => {
   it("states only processing that the site performs today", () => {
     for (const lang of langs) {
       const text = JSON.stringify(tacoPrivacyCopy[lang]);
-      expect(text).toContain("Google Fonts");
+      // Fonts are self-hosted; the only Google mention left is the mail service in the contact section.
+      expect(
+        text.replace(/fournie par Google|provided by Google|lo proporciona Google/, ""),
+      ).not.toContain("Google");
+      expect(text).toMatch(
+        /aucune requête à des tiers|no request to third parties|ninguna solicitud a terceros/,
+      );
       expect(text).toMatch(/30 (jours|days|días)/);
       expect(text).not.toMatch(/Clover|Stripe|analytics|Analytics|newsletter|infolettre/);
     }
