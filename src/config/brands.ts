@@ -53,7 +53,14 @@ export type BrandIcon =
 
 export type OrderLink =
   | { platform: "doordash"; store: string; live: boolean; note?: string }
-  | { platform: "ubereats"; uuid: string; slug: string; live: boolean; note?: string }
+  | {
+      platform: "ubereats";
+      uuid: string;
+      slug: string;
+      live: boolean;
+      menuOnly?: boolean;
+      note?: string;
+    }
   | { platform: "skip"; url: string; live: boolean; note?: string };
 
 export interface Kitchen {
@@ -106,6 +113,9 @@ export interface Brand {
   id: BrandId;
   /** Main host, without www (the canonical address). */
   domain: string;
+  /** Public directory page while a dedicated domain is unavailable. */
+  publicListingUrl?: string;
+  directOrdering?: false;
   name: string;
   /** Other names the same restaurant is known by (schema.org alternateName). */
   alternateNames?: string[];
@@ -130,7 +140,12 @@ export interface Brand {
   /** Clover item ids shown in the hero composition (first three). */
   heroItems: string[];
   /** googleCid: the Google Maps place id (cid) of that kitchen's verified profile, for schema.org sameAs. */
-  kitchens: Array<{ kitchen: KitchenId; orderLinks: OrderLink[]; googleCid?: string }>;
+  kitchens: Array<{
+    kitchen: KitchenId;
+    orderLinks: OrderLink[];
+    googleCid?: string;
+    hours?: Kitchen["hours"];
+  }>;
   phone: { display: string; e164: string } | null;
   email: string | null;
 }
@@ -166,8 +181,7 @@ export const KITCHENS: Record<KitchenId, Kitchen> = {
     city: "Montréal",
     region: "QC",
     postalCode: "H3X 2B6",
-    // 11 h–23 h : l'exception 16 h–3 h vaut pour PPP NDG seulement (COMPANY-INFORMATION v3).
-    hours: { opens: "11:00", closes: "23:00" },
+    hours: { opens: "16:00", closes: "03:00" },
   },
   "st-leonard": {
     id: "st-leonard",
@@ -204,14 +218,19 @@ const both = (
     orderLinks: stLeonard,
     ...(google.stLeonard ? { googleCid: google.stLeonard } : {}),
   },
-  // Owner, 2026-10-10: every brand is also served at Hochelaga. No store links recorded there yet.
-  { kitchen: "hochelaga", orderLinks: [] },
 ];
 
 const KITCHENS_FR =
-  "dans nos cuisines de Notre-Dame-de-Grâce (NDG), de Saint-Léonard et d’Hochelaga, à Montréal";
-const KITCHENS_EN =
-  "in our kitchens in Notre-Dame-de-Grâce (NDG), Saint-Léonard and Hochelaga, Montréal";
+  "dans nos cuisines de Notre-Dame-de-Grâce (NDG) et de Saint-Léonard, à Montréal";
+const KITCHENS_EN = "in our kitchens in Notre-Dame-de-Grâce (NDG) and Saint-Léonard, Montréal";
+
+/** The app lists active kitchens separately from the brand introduction. */
+export function mobileBrandDescription(brand: Brand): BrandText {
+  return {
+    fr: brand.description.fr.replace(KITCHENS_FR, "à Montréal"),
+    en: brand.description.en.replace(KITCHENS_EN, "in Montréal"),
+  };
+}
 
 export const BRANDS: Brand[] = [
   {
@@ -259,12 +278,13 @@ export const BRANDS: Brand[] = [
           {
             platform: "ubereats",
             uuid: "627d09f0-8fb4-57f2-8ec1-6a71984ad267",
-            slug: "ppp-pizzeria-hochelaga",
-            live: true,
+            slug: "ppp-pizzeria-saint-leonard",
+            live: false,
+            menuOnly: true,
+            note: "Menu confirmed at 5839 Jean-Talon E on 2026-12-10. Delivery unavailable without a destination, so this is a menu link only.",
           },
         ],
       },
-      { kitchen: "hochelaga", orderLinks: [] },
     ],
     phone: null,
     email: null,
@@ -445,9 +465,15 @@ export const BRANDS: Brand[] = [
           platform: "ubereats",
           uuid: "6cbb374c-c3a2-5951-b88c-11142bd5121a",
           slug: "ooeufs-express-ndg",
-          live: true,
+          live: false,
+          note: "Delivery unavailable in LIVE audit 2026-12-10; keep hidden until reverified.",
         },
-        { platform: "doordash", store: "34525477", live: true },
+        {
+          platform: "doordash",
+          store: "34525477",
+          live: false,
+          note: "DoorDash storefront reported not active in LIVE audit 2026-12-10.",
+        },
       ],
       [
         {
@@ -472,6 +498,7 @@ export const BRANDS: Brand[] = [
   {
     id: "dejeuner",
     domain: "dejeuner.ooeuf.ca",
+    publicListingUrl: "https://pppmtl.com/marques/dejeuner",
     name: "Déjeuner Montréal",
     icon: "burger",
     primary: "#8a5a00",
@@ -611,7 +638,8 @@ export const BRANDS: Brand[] = [
           platform: "ubereats",
           uuid: "c8390129-1c18-5c51-800e-d9be32a865a3",
           slug: "pi-pita-ndg",
-          live: true,
+          live: false,
+          note: "Delivery unavailable in LIVE audit 2026-12-10; keep hidden until reverified.",
         },
         { platform: "doordash", store: "27986352", live: false, note: "inactive" },
       ],
@@ -633,6 +661,8 @@ export const BRANDS: Brand[] = [
   {
     id: "pitalibanais",
     domain: "pitalibanais.pppmtl.com",
+    publicListingUrl: "https://pppmtl.com/marques/pitalibanais",
+    directOrdering: false,
     name: "Pita Libanais",
     icon: "pita",
     primary: "#b3261e",
@@ -663,12 +693,12 @@ export const BRANDS: Brand[] = [
     seoDish: { fr: "shish taouk et shawarma libanais", en: "Lebanese shish taouk and shawarma" },
     hook: { en: ["Lebanese", "to share?"], fr: ["Libanais", "à partager ?"] },
     description: {
-      fr: `Pita Libanais, ce sont les repas libanais à partager : quatre assiettes ou quatre pitas pour la famille, trios pour deux, et le shish taouk et le shawarma en sous-marin, en poutine ou sur pizza, ${KITCHENS_FR}.`,
-      en: `Pita Libanais is Lebanese food to share: four plates or four pitas for the family, combos for two, and shish taouk and shawarma as a sub, a poutine or a pizza, ${KITCHENS_EN}.`,
+      fr: `Pita Libanais, ce sont les repas libanais à partager : quatre assiettes ou quatre pitas pour la famille, trios pour deux, et le shish taouk et le shawarma en sous-marin, en poutine ou sur pizza, à Notre-Dame-de-Grâce et à Saint-Léonard, à Montréal.`,
+      en: `Pita Libanais is Lebanese food to share: four plates or four pitas for the family, combos for two, and shish taouk and shawarma as a sub, a poutine or a pizza, in Notre-Dame-de-Grâce and Saint-Léonard, Montréal.`,
     },
     about: {
       fr: [
-        "Pour la famille : quatre assiettes libanaises ou quatre pitas au choix, avec frites et boissons. Pour deux : deux pitas avec deux mini poutines, ou deux assiettes avec deux breuvages.",
+        "Pour la famille : quatre assiettes libanaises ou quatre pitas au choix, avec frites et breuvages. Pour deux : deux pitas avec deux mini poutines, ou deux assiettes avec deux breuvages.",
         "Le shish taouk et le shawarma se prennent aussi en sous-marin, en poutine ou sur une pizza.",
       ],
       en: [
@@ -695,35 +725,45 @@ export const BRANDS: Brand[] = [
           "3KEZ2GZT59MC2",
         ],
       },
+      {
+        title: { fr: "Pitas, assiettes et salades", en: "Pitas, plates and salads" },
+        items: [
+          "597X8A3860936",
+          "WVP2PV58R83VT",
+          "MKHYNCFYDQXQY",
+          "4MY54W143VJKA",
+          "KAHRY3GB43ZR8",
+          "727Z9F3YVT1HW",
+          "9WJ119FVZ9CZG",
+          "4BZ1WR4YF7QDT",
+        ],
+      },
     ],
     heroItems: ["G52E2A8PG9WZC", "PJE3BX3HBY6XM", "TFF125JTRPYZ6"],
-    kitchens: both(
-      [
-        { platform: "doordash", store: "28719391", live: false, note: "inactive (POS outage)" },
-        {
-          platform: "ubereats",
-          uuid: "ad89eb6f-9244-53fc-b6a7-cd0086e70b43",
-          slug: "pita-libanais-montreal",
-          live: false,
-          note: "hidden",
-        },
-      ],
-      [
-        {
-          platform: "ubereats",
-          uuid: "c6b9e38d-15da-4771-9bcc-7cfa9f9abea9",
-          slug: "pita-libanais-hochelaga",
-          live: false,
-          note: "hidden",
-        },
-      ],
-    ),
+    kitchens: [
+      {
+        kitchen: "ndg",
+        hours: { opens: "11:00", closes: "23:00" },
+        orderLinks: [
+          { platform: "doordash", store: "28719391", live: false, note: "inactive (POS outage)" },
+          {
+            platform: "ubereats",
+            uuid: "ad89eb6f-9244-53fc-b6a7-cd0086e70b43",
+            slug: "pita-libanais-montreal",
+            live: false,
+            note: "hidden",
+          },
+        ],
+      },
+      { kitchen: "st-leonard", orderLinks: [] },
+    ],
     phone: null,
-    email: null,
+    email: "pitalibanais.ca@gmail.com",
   },
   {
     id: "mythos",
     domain: "mythos.pppmtl.com",
+    publicListingUrl: "https://pppmtl.com/marques/mythos",
     name: "Mythos & Go",
     icon: "skewer",
     primary: "#1f4e9c",
@@ -805,7 +845,8 @@ export const BRANDS: Brand[] = [
           platform: "ubereats",
           uuid: "203c8294-81e6-4fde-ad04-e7158a66f4b4",
           slug: "mythos-and-go-montreal",
-          live: true,
+          live: false,
+          note: "Delivery unavailable in LIVE audit 2026-12-10; keep hidden until reverified.",
         },
       ],
     ),
@@ -959,7 +1000,8 @@ export const BRANDS: Brand[] = [
           platform: "ubereats",
           uuid: "58f2a0dd-a9da-5a27-a130-d858a52e18f9",
           slug: "nutri-shake-ndg",
-          live: true,
+          live: false,
+          note: "Delivery unavailable in LIVE audit 2026-12-10; keep hidden until reverified.",
         },
         { platform: "doordash", store: "27510307", live: true },
       ],
@@ -968,7 +1010,8 @@ export const BRANDS: Brand[] = [
           platform: "ubereats",
           uuid: "8c0a69ee-1667-5aa7-a8e6-7fdb707095da",
           slug: "nutri-shake-hochelaga",
-          live: true,
+          live: false,
+          note: "Delivery unavailable in LIVE audit 2026-12-10; keep hidden until reverified.",
         },
         {
           platform: "doordash",
@@ -1337,11 +1380,12 @@ export const BRANDS: Brand[] = [
       [{ platform: "doordash", store: "33597179", live: false, note: "inactive (POS outage)" }],
     ),
     phone: null,
-    email: "tacomontreal.ca@gmail.com",
+    email: null,
   },
   {
     id: "inntime",
     domain: "inntime.ca",
+    publicListingUrl: "https://pppmtl.com/marques/inntime",
     name: "Pizza Inntime",
     icon: "pizza",
     primary: "#9a1f17",
@@ -1426,6 +1470,7 @@ export const BRANDS: Brand[] = [
   {
     id: "pizzaalgerie",
     domain: "pizzaalgerie.pppmtl.com",
+    publicListingUrl: "https://pppmtl.com/marques/pizzaalgerie",
     name: "Pizza Algérie",
     icon: "pizza",
     primary: "#166534",
@@ -1496,7 +1541,6 @@ export const BRANDS: Brand[] = [
           },
         ],
       },
-      { kitchen: "hochelaga", orderLinks: [] },
     ],
     phone: null,
     email: null,
@@ -1578,7 +1622,6 @@ export const BRANDS: Brand[] = [
           },
         ],
       },
-      { kitchen: "hochelaga", orderLinks: [] },
     ],
     phone: null,
     email: null,
@@ -1586,6 +1629,7 @@ export const BRANDS: Brand[] = [
   {
     id: "pouletpoulet",
     domain: "pouletpoulet.popoulet.ca",
+    publicListingUrl: "https://pppmtl.com/marques/pouletpoulet",
     name: "Poulet Poulet",
     // Never advertise "24/7": the kitchens close at 3:15 at NDG and 23:00 at Saint-Léonard.
     alternateNames: ["Poulet Express"],
@@ -1656,8 +1700,8 @@ export const BRANDS: Brand[] = [
         {
           platform: "doordash",
           store: "32501399",
-          live: true,
-          note: "Poulet Express, Active (closed)",
+          live: false,
+          note: "Storefront resolves to an inactive Po Poulet/Poulet Express listing in LIVE audit 2026-12-10.",
         },
         {
           platform: "doordash",
@@ -1755,7 +1799,8 @@ export const BRANDS: Brand[] = [
           platform: "ubereats",
           uuid: "8d911a03-247c-53a2-92da-593808f33592",
           slug: "bolon-cafe-ndg",
-          live: true,
+          live: false,
+          note: "Delivery unavailable in LIVE audit 2026-12-10; keep hidden until reverified.",
         },
         { platform: "doordash", store: "30831269", live: false, note: "deactivated" },
       ],
@@ -1776,6 +1821,7 @@ export const BRANDS: Brand[] = [
   {
     id: "placeafrique",
     domain: "placeafrique.bolon.ca",
+    publicListingUrl: "https://pppmtl.com/marques/placeafrique",
     name: "Place Afrique",
     alternateNames: ["Place d'Afrique"],
     icon: "flame",
@@ -1842,7 +1888,6 @@ export const BRANDS: Brand[] = [
   },
 ];
 
-// Dépôt TACOMONTREAL : la marque par défaut est Taco (copie de pppmtl, ordre de Matt 2026-12-05).
 export const DEFAULT_BRAND_ID: BrandId = "tacomontreal";
 
 const byId = new Map(BRANDS.map((b) => [b.id, b]));
@@ -1887,6 +1932,20 @@ export function isPreviewHost(rawHost: string | null | undefined): boolean {
 
 export function brandOrigin(brand: Brand): string {
   return `https://${brand.domain}`;
+}
+
+export function brandPageUrl(brand: Brand): string {
+  return brand.publicListingUrl ?? `${brandOrigin(brand)}/`;
+}
+
+export function brandKitchen(brand: Brand, id: KitchenId): Kitchen {
+  const kitchen = KITCHENS[id];
+  const hours = brand.kitchens.find((entry) => entry.kitchen === id)?.hours;
+  return hours === undefined ? kitchen : { ...kitchen, hours };
+}
+
+export function canOrderDirectly(brand: Brand): boolean {
+  return brand.directOrdering !== false && brand.kitchens.some((entry) => entry.kitchen === "ndg");
 }
 
 export function brandPhone(brand: Brand): { display: string; e164: string } {
@@ -1935,9 +1994,7 @@ export function uuidToBase64Url(uuid: string): string {
  * NDG is never shown or linked, owner's order).
  */
 export function listKitchens(site: Brand): KitchenId[] {
-  // Taco : NDG et Saint-Léonard seulement (Hochelaga en pause/fermé, décision de Matt requise).
-  if (site.id === "tacomontreal") return ["ndg", "st-leonard"];
-  return site.id === "popoulet" ? ["st-leonard", "hochelaga"] : ["ndg", "st-leonard", "hochelaga"];
+  return site.id === "popoulet" ? ["st-leonard"] : ["ndg", "st-leonard"];
 }
 
 /** The kitchen a site shows first: its own brand's first kitchen, if listed. */

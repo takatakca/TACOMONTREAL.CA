@@ -111,7 +111,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   {
     id: NDG_LOCATION_ID,
     slug: "ndg",
-    displayName: "Taco Mexican — Notre-Dame-de-Grâce",
+    displayName: "PPP Pizzeria — Notre-Dame-de-Grâce",
     neighborhood: "Notre-Dame-de-Grâce",
     address: pppBusiness.address.line1,
     city: pppBusiness.address.city,
@@ -119,7 +119,7 @@ export const restaurantLocations: RestaurantLocation[] = [
     postalCode: pppBusiness.address.postalCode,
     phone: { display: pppBusiness.phone.display, e164: pppBusiness.phone.e164 },
     lifecycleStatus: "open",
-    statusNote: pppBusiness.hours.currentStatusNote,
+    statusNote: null,
     openingHours: null,
     specialHours: null,
     google: {
@@ -205,9 +205,9 @@ export const restaurantLocations: RestaurantLocation[] = [
       titleEn: "PPP Pizzeria Sainte-Catherine E — Montréal",
       titleFr: "PPP Pizzeria Sainte-Catherine E — Montréal",
       descriptionEn:
-        "PPP Pizzeria on Rue Sainte-Catherine E in Montréal. Store details, directions and how to order.",
+        "PPP Pizzeria on Rue Sainte-Catherine E is temporarily closed. Find another PPP location in Montréal.",
       descriptionFr:
-        "PPP Pizzeria rue Sainte-Catherine E à Montréal. Coordonnées, itinéraire et façons de commander.",
+        "PPP Pizzeria de la rue Sainte-Catherine E est temporairement fermée. Trouvez une autre succursale à Montréal.",
     },
     storyEn: "PPP's Sainte-Catherine E kitchen — temporarily paused.",
     storyFr: "La cuisine PPP de Sainte-Catherine E — en pause temporaire.",
@@ -262,7 +262,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   {
     id: "loc-saint-leonard",
     slug: "saint-leonard",
-    displayName: "Taco Mexican — Saint-Léonard",
+    displayName: "PPP Pizzeria — Saint-Léonard",
     neighborhood: "Saint-Léonard",
     address: "5839 Rue Jean-Talon E",
     city: "Saint-Léonard",
@@ -290,9 +290,13 @@ export const restaurantLocations: RestaurantLocation[] = [
       lastSyncedAt: null,
     },
     social: emptySocial,
+    // PPP's own Saint-Léonard location page links to this exact Uber Eats storefront.
+    // The storefront is address-gated for delivery and also exposes pickup; availability
+    // is controlled by Uber Eats. Do not inherit NDG's DoorDash or Skip destinations.
     ordering: {
       ...emptyOrdering,
-      doorDash: "https://www.doordash.com/en-CA/store/33598081/",
+      uberEats:
+        "https://www.ubereats.com/ca/store/ppp-pizzeria-saint-leonard/Yn0J8I-0V_KOwWpxmErSZw",
     },
     discovery: { birdeye: null, restoEnLigne: null },
     legacy: {},
@@ -307,9 +311,9 @@ export const restaurantLocations: RestaurantLocation[] = [
       titleEn: "PPP Pizzeria Saint-Léonard — 5839 Rue Jean-Talon E, Montréal",
       titleFr: "PPP Pizzeria Saint-Léonard — 5839 rue Jean-Talon E, Montréal",
       descriptionEn:
-        "Order pizza, rotisserie and fried chicken, poutine and subs for pickup or delivery from PPP Pizzeria in Saint-Léonard.",
+        "Find PPP Pizzeria on Jean-Talon East in Saint-Léonard. See regular hours, phone number and directions.",
       descriptionFr:
-        "Commandez pizza, poulet rôti et frit, poutine et sous-marins pour emporter ou en livraison chez PPP Pizzeria à Saint-Léonard.",
+        "Consultez les heures habituelles, le numéro de téléphone et l’itinéraire du PPP Pizzeria de Saint-Léonard.",
     },
     storyEn: null,
     storyFr: null,
@@ -345,9 +349,8 @@ export const restaurantLocations: RestaurantLocation[] = [
     seo: {
       titleEn: "PPP Pizzeria Chambly — Coming Soon",
       titleFr: "PPP Pizzeria Chambly — Bientôt ouvert",
-      descriptionEn: "PPP Pizzeria is coming to Rue Saint-Pierre in Chambly. Get opening updates.",
-      descriptionFr:
-        "PPP Pizzeria arrive rue Saint-Pierre à Chambly. Recevez les nouvelles d'ouverture.",
+      descriptionEn: "PPP Pizzeria is coming to Rue Saint-Pierre in Chambly.",
+      descriptionFr: "PPP Pizzeria arrive rue Saint-Pierre à Chambly.",
     },
     storyEn: null,
     storyFr: null,
@@ -383,9 +386,8 @@ export const restaurantLocations: RestaurantLocation[] = [
     seo: {
       titleEn: "PPP Pizzeria Brossard — Coming Soon",
       titleFr: "PPP Pizzeria Brossard — Bientôt ouvert",
-      descriptionEn: "PPP Pizzeria is coming to Bd Taschereau in Brossard. Get opening updates.",
-      descriptionFr:
-        "PPP Pizzeria arrive sur le boul. Taschereau à Brossard. Recevez les nouvelles d'ouverture.",
+      descriptionEn: "PPP Pizzeria is coming to Bd Taschereau in Brossard.",
+      descriptionFr: "PPP Pizzeria arrive sur le boul. Taschereau à Brossard.",
     },
     storyEn: null,
     storyFr: null,

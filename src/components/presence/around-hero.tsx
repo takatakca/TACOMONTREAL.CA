@@ -26,19 +26,19 @@ export function AroundHero() {
     <section className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-12">
       <div className="min-w-0">
         <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-          {t("Taco Mexican around the web", "Taco Mexican partout sur le web")}
+          {t("PPP around the web", "PPP partout sur le web")}
         </p>
         <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] sm:text-7xl">
           {t("Real places.", "Vrais endroits.")}
           <br />
           {t("Real reviews.", "Vrais avis.")}
           <br />
-          <span className="text-flame">{t("Real Taco Mexican.", "Vrai Taco Mexican.")}</span>
+          <span className="text-flame">{t("Real PPP.", "Vrai PPP.")}</span>
         </h1>
         <p className="mt-4 max-w-lg text-sm text-muted-foreground">
           {t(
-            "People find Taco Mexican in more than one place. Here are the profiles, reviews and ordering pages that are actually ours — plus where the very first Taco Mexican kitchen lives on in the record.",
-            "On trouve Taco Mexican à plus d'un endroit. Voici nos vrais profils, avis et pages de commande — et l'endroit où la toute première cuisine Taco Mexican demeure inscrite en ligne.",
+            "People find PPP in more than one place. Here are the profiles, reviews and ordering pages that are actually ours — plus where the very first PPP kitchen lives on in the record.",
+            "On trouve PPP à plus d'un endroit. Voici nos vrais profils, avis et pages de commande — et l'endroit où la toute première cuisine PPP demeure inscrite en ligne.",
           )}
         </p>
 
@@ -46,13 +46,12 @@ export function AroundHero() {
           {stats.map((s) => (
             <div
               key={s.label}
-              className="border-l border-border pl-3 first:border-l-0 first:pl-0 sm:pl-4"
+              className="flex flex-col border-l border-border pl-3 first:border-l-0 first:pl-0 sm:pl-4"
             >
-              <dt className="sr-only">{s.label}</dt>
-              <dd className="font-display text-4xl leading-none">{s.value}</dd>
-              <p className="mt-1 text-[0.55rem] font-bold uppercase tracking-[0.25em] text-muted-foreground">
+              <dt className="order-2 mt-1 text-[0.55rem] font-bold uppercase tracking-[0.25em] text-muted-foreground">
                 {s.label}
-              </p>
+              </dt>
+              <dd className="order-1 font-display text-4xl leading-none">{s.value}</dd>
             </div>
           ))}
         </dl>
@@ -63,8 +62,8 @@ export function AroundHero() {
           <img
             src={storefrontNight}
             alt={t(
-              "The Taco Mexican storefront in Notre-Dame-de-Grâce at night",
-              "La devanture de Taco Mexican à Notre-Dame-de-Grâce, le soir",
+              "The PPP Pizzeria storefront in Notre-Dame-de-Grâce at night",
+              "La devanture de PPP Pizzeria à Notre-Dame-de-Grâce, le soir",
             )}
             loading="eager"
             decoding="async"

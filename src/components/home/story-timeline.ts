@@ -21,7 +21,7 @@ const lifecycleCopy: Record<
   LocationLifecycle,
   { status: StoryStatus; note: StoryMilestone["note"] }
 > = {
-  open: { status: "present", note: { en: "Open now", fr: "Ouvert" } },
+  open: { status: "present", note: { en: "In operation", fr: "Ouvert" } },
   temporarily_closed: {
     status: "paused",
     note: { en: "Temporarily closed", fr: "Fermé temporairement" },
@@ -39,15 +39,12 @@ export function buildStoryTimeline(
 ): StoryMilestone[] {
   return storyPlaces.map(({ id, place }) => {
     const location = locations.find((entry) => entry.id === id);
-    if (!location) throw new Error(`Missing Taco Mexican story location: ${id}`);
+    if (!location) throw new Error(`Missing PPP story location: ${id}`);
 
     const current = lifecycleCopy[location.lifecycleStatus];
     let note = current.note;
     if (id === "loc-montreal-nord" && location.lifecycleStatus === "closed") {
-      note = {
-        en: "Where Taco Mexican started · closed",
-        fr: "Là où Taco Mexican a commencé · fermé",
-      };
+      note = { en: "Where PPP started · closed", fr: "Là où PPP a commencé · fermé" };
     }
     if (id === "loc-ndg-somerled" && location.lifecycleStatus === "open") {
       note = { en: "Flagship kitchen · open", fr: "Cuisine phare · ouverte" };

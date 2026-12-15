@@ -1,9 +1,12 @@
-# Taco Montréal (tacomontreal.ca)
+# Taco Mexican (TACOMONTREAL.CA)
 
-Copie de la base de code de [pppmtl](https://github.com/takatakca/pppmtl) (commit `db018e1`), ordre de Matt : même structure, mêmes pages et fonctions, avec la marque, les textes, le menu et les données de Taco.
+Clone exact de [pppmtl](https://github.com/takatakca/pppmtl) à
+`3eb25f2b7e9f68342f9fd2d461a626fcfd32b02d` (ordre de Matt, 2026-12-14), sauf logo/textes de la marque
+(marque par défaut `tacomontreal`) + les 72 emplacements en centres
+d'achat (67 affichés, 5 à venir). Recette prouvée BMBD : arbre app
+`src/ public/ scripts/ db/` + configs racine + `Dockerfile` Coolify.
+Détails : `docs/CLONE-72-2026-12-14.md`, `BRAND.md`.
 
-- `src/` : application (copie pppmtl, marque par défaut `tacomontreal`). Développement : `bun install --frozen-lockfile`, `npx vitest run`, `npx tsc --noEmit`, `NITRO_PRESET=node-server npx vite build`.
-- `static-site/` : le site statique v1 (générateur Python, 18 articles du catalogue v3, avis de confidentialité, fenêtre d'inscription, module de devis Clover). Conservé tel quel, avec sa CI (`static-site-build.yml`). C'est le travail de l'agent TAKATAK MARKETING, ne pas supprimer.
-- `COMPANY-INFORMATION.md` : données d'entreprise canoniques (v3). `NOTES.md` : journal. `BLOCAGES.md` : décisions requises de Matt. `docs/` : relève de production et documentation.
+Canonique : (450) 999-4999, livraison 5,00 $.
 
-Téléphone 450-999-4999 ; NDG 6280 av. Somerled ; Saint-Léonard 5839 rue Jean-Talon E ; 11 h–23 h ; « breuvage », jamais « boisson ».
+— Taktak

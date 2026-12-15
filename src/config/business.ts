@@ -33,11 +33,10 @@ export interface HoursConfig {
 const e164 = "+14509994999";
 
 export const pppBusiness = {
-  // Nom de variable conservé (utilisé dans ~19 fichiers) : les valeurs sont celles de TACOMONTREAL (COMPANY-INFORMATION v3).
-  brandName: "Taco Mexican",
+  brandName: "PPP Pizzeria Montreal",
   locationName: "Notre Dame de Grace",
   shortLocationName: "NDG",
-  displayName: "Taco Mexican (Notre Dame de Grace)",
+  displayName: "PPP Pizzeria Montreal (Notre Dame de Grace)",
   neighbourhood: "Notre-Dame-de-Grâce",
 
   address: {
@@ -60,36 +59,31 @@ export const pppBusiness = {
   /** Dedicated AI ordering line — null until provisioned. */
   aiOrderPhone: null as { display: string; e164: string; href: string } | null,
 
-  website: "https://tacomontreal.ca/",
+  website: "https://pppmtl.com/",
 
-  // Identifiants Google de Taco NON confirmés (vérification Google en attente, gestes de Matt) : jamais ceux de PPP.
   google: {
-    fid: "",
-    ludocid: "",
-    listingUrl:
-      "https://www.google.com/maps/search/?api=1&query=" +
-      encodeURIComponent("Taco Mexican, 6280 Av. Somerled, Montréal, QC H3X 2B6"),
-    reviewsUrl:
-      "https://www.google.com/maps/search/?api=1&query=" +
-      encodeURIComponent("Taco Mexican, 6280 Av. Somerled, Montréal, QC H3X 2B6"),
+    fid: "0x4cc917b87ac80faf:0x548f0d6034204d6b",
+    ludocid: "6093103527698124139",
+    /** Canonical Google entity for this restaurant. */
+    listingUrl: "https://www.google.com/maps?cid=6093103527698124139",
+    reviewsUrl: "https://www.google.com/maps?cid=6093103527698124139",
     directionsUrl:
       "https://www.google.com/maps/dir/?api=1&destination=" +
-      encodeURIComponent("Taco Mexican, 6280 Av. Somerled, Montréal, QC H3X 2B6"),
+      encodeURIComponent("PPP Pizzeria Montreal, 6280 Av. Somerled, Montréal, QC H3X 2B6"),
     embedUrl:
       "https://www.google.com/maps?q=" +
-      encodeURIComponent("Taco Mexican, 6280 Av. Somerled, Montréal, QC H3X 2B6") +
+      encodeURIComponent("PPP Pizzeria Montreal, 6280 Av. Somerled, Montréal, QC H3X 2B6") +
       "&output=embed",
   },
 
-  /** Aucune note ni fourchette de prix confirmée pour Taco : rien d'inventé. */
+  /** Owner-supplied listing snapshot. Sync from Google Business Profile later. */
   googleProfile: {
-    rating: null as number | null,
-    reviewCount: null as number | null,
-    priceRange: null as string | null,
-    lastSyncedAt: null as string | null,
+    rating: 4.0,
+    reviewCount: 21,
+    priceRange: "$10–20",
+    lastSyncedAt: "2026-08-09",
   } satisfies GoogleProfileSnapshot,
 
-  /** 11 h–23 h tous les jours (COMPANY-INFORMATION v3) ; semaine détaillée non saisie. */
   hours: {
     weekly: null,
     specialHours: null,
@@ -98,20 +92,31 @@ export const pppBusiness = {
     currentStatusNote: null,
   } satisfies HoursConfig,
 
+  /** Confirmed by the Google listing. */
   serviceOptions: [
     { id: "pickup", en: "Pickup", fr: "Cueillette" },
     { id: "delivery", en: "Delivery", fr: "Livraison" },
+    { id: "live-music", en: "Live music", fr: "Musique live" },
+    { id: "sports", en: "Sports", fr: "Sports" },
+    { id: "wifi", en: "Wi-Fi", fr: "Wi-Fi" },
   ],
 
-  /** Profils sociaux de Taco : non confirmés (accès en attente de Matt). */
-  social: {},
+  social: {
+    instagram: "https://www.instagram.com/ppp_pizzeria/",
+    facebook: "https://www.facebook.com/pppmtl.com1",
+    x: "https://x.com/pppmtlnord",
+    pinterest: "https://ca.pinterest.com/pppmtl",
+  },
 
-  /** Lien historique PPP Montréal-Nord : n'appartient pas à Taco. */
-  legacyExternalMenuUrl: "",
+  /**
+   * Listed on Google but named for Montréal-Nord — kept as a legacy external
+   * link only. NOT the canonical NDG ordering menu.
+   */
+  legacyExternalMenuUrl: "https://linktr.ee/pppmontrealnord",
 } as const;
 
 /**
- * Only current Taco-brand profiles. Legacy Montréal-Nord directory records are
+ * Only current PPP-brand profiles. Legacy Montréal-Nord directory records are
  * deliberately excluded so NDG structured data stays unambiguous.
  */
 export const businessSameAs = [pppBusiness.website, ...currentBrandSameAs];
@@ -125,7 +130,7 @@ export function businessJsonLd() {
     url: pppBusiness.website,
     telephone: pppBusiness.phone.e164,
     priceRange: pppBusiness.googleProfile.priceRange ?? undefined,
-    servesCuisine: ["Mexican", "Tacos", "Burritos", "Nachos"],
+    servesCuisine: ["Pizza", "Rotisserie Chicken", "Poutine"],
     address: {
       "@type": "PostalAddress",
       streetAddress: pppBusiness.address.line1,

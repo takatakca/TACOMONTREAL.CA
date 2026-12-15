@@ -1,3 +1,4 @@
+import { itemCopy, categoryCopy } from "./menu-copy";
 import foodPizza from "@/assets/food-pizza.jpg";
 import foodChicken from "@/assets/food-chicken.jpg";
 import foodPoutine from "@/assets/food-poutine.jpg";
@@ -119,10 +120,10 @@ export interface Location {
 
 const NDG = "loc-ndg-somerled";
 
-export const categories: MenuCategory[] = generatedCategories.map((c) => ({ ...c }));
+export const categories: MenuCategory[] = generatedCategories.map(categoryCopy);
 
 /**
- * 175 published NDG items across 17 categories, generated from the restaurant's
+ * NDG menu items across 17 categories, generated from the restaurant's
  * live ordering menu. Facts (names, prices, promos, option groups) are real;
  * customer-facing wording is PPP's own.
  */
@@ -133,7 +134,7 @@ const popularSet = new Set(mostOrderedItemIds);
  * names, categories and placement stay the site's own.
  */
 export const menuItems: MenuItem[] = generatedItems.map((generated) => {
-  const i = withClover(generated);
+  const i = itemCopy(withClover(generated));
   return {
     ...i,
     badges: [
@@ -196,16 +197,16 @@ export const locations: Location[] = [
   {
     id: NDG,
     slug: "notre-dame-de-grace",
-    name: `${pppBusiness.brandName} ${pppBusiness.shortLocationName}`,
+    name: `PPP ${pppBusiness.shortLocationName}`,
     address: pppBusiness.address.line1,
     city: pppBusiness.address.city,
     province: pppBusiness.address.province,
     postalCode: pppBusiness.address.postalCode,
     phone: pppBusiness.phone.display,
     hours: null,
-    services: ["Pickup", "Delivery"],
+    services: ["Pickup", "Delivery", "Live music", "Sports", "Wi-Fi"],
     channels: [
-      { id: "direct", label: "Direct", kind: "direct" },
+      { id: "direct", label: "PPP Direct", kind: "direct" },
       { id: "ubereats", label: "Uber Eats", kind: "marketplace" },
       { id: "doordash", label: "DoorDash", kind: "marketplace" },
       { id: "skip", label: "SkipTheDishes", kind: "marketplace" },

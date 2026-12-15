@@ -16,48 +16,33 @@ import { menuRepository } from "@/lib/menu-repository";
 import { localizedName } from "@/lib/search";
 import type { MenuItem } from "@/data/menu";
 import { canonicalUrl } from "@/config/site";
-import { useBrand } from "@/context/brand";
-import { currentBrand } from "@/lib/brand/current";
-import { brandItems } from "@/lib/brand/facts";
 
 export const Route = createFileRoute("/menu")({
-  head: () => {
-    const brand = currentBrand();
-    return {
-      meta: [
-        { title: `Menu — ${brand.name} | ${brand.seoDish.fr}` },
-        {
-          name: "description",
-          content: `Le menu de ${brand.name} : ${brand.seoDish.fr}. Commandez en ligne.`,
-        },
-        { property: "og:title", content: `Menu — ${brand.name}` },
-        {
-          property: "og:description",
-          content: `Le menu de ${brand.name}, prêt à commander.`,
-        },
-        { property: "og:type", content: "website" },
-        { name: "twitter:card", content: "summary_large_image" },
-      ],
-      links: [{ rel: "canonical", href: canonicalUrl("/menu") }],
-    };
-  },
+  head: () => ({
+    meta: [
+      { title: "Full Menu — PPP Pizzeria NDG | Chicken, Pizza, Poutine" },
+      {
+        name: "description",
+        content:
+          "Browse every PPP Pizzeria NDG category in one clean grid: fried chicken, trios, pizza, subs, poutine, pita plates, mexicain, desserts and drinks.",
+      },
+      { property: "og:title", content: "Full Menu — PPP Pizzeria NDG" },
+      {
+        property: "og:description",
+        content: "One grid per category. Every product, every option, ready to order.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: canonicalUrl("/menu") }],
+  }),
   component: MenuPage,
 });
 
 function MenuPage() {
   const { lang, locationId, t, openSearch } = usePPP();
-  const brand = useBrand();
-  // Le menu d'une marque franchise = ses propres plats seulement (jamais le catalogue complet de PPP).
-  const own = brand.id === "ppp" ? null : new Set(brandItems(brand).map((i) => i.id));
-  const ownOnly = <T extends { id: string }>(list: T[]) =>
-    own ? list.filter((i) => own.has(i.id)) : list;
-  const ownItems = menuRepository.getItems(locationId);
-  const categories = menuRepository
-    .getCategories(locationId)
-    .filter((c) => !own || ownItems.some((i) => i.categoryId === c.id && own.has(i.id)));
-  const popular = ownOnly(menuRepository.getPopularItems(locationId, 14)).length
-    ? ownOnly(menuRepository.getPopularItems(locationId, 14))
-    : ownOnly(ownItems).slice(0, 6);
+  const categories = menuRepository.getCategories(locationId);
+  const popular = menuRepository.getPopularItems(locationId, 14);
   const [active, setActive] = useState<MenuItem | null>(null);
   const [activeCat, setActiveCat] = useState("most-ordered");
   const navRef = useRef<HTMLDivElement>(null);
@@ -127,7 +112,7 @@ function MenuPage() {
     });
   };
 
-  const total = ownOnly(ownItems).length;
+  const total = menuRepository.getItems(locationId).length;
 
   return (
     <div className="min-h-screen bg-background pb-16 lg:pb-0">
@@ -139,18 +124,19 @@ function MenuPage() {
               {t(
                 `${categories.length} categories · ${total} products`,
                 `${categories.length} catégories · ${total} produits`,
+                `${categories.length} categorías · ${total} productos`,
               )}
             </p>
             <div className="mt-1 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-3">
               <h1 className="min-w-0 font-display text-3xl uppercase leading-none sm:text-6xl">
-                {t(`The ${brand.name} menu`, `Le menu ${brand.name}`)}
+                {t("The full PPP menu", "Le menu PPP complet", "El menú completo de PPP")}
               </h1>
               <button
                 onClick={() => openSearch()}
                 className="press-tap inline-flex shrink-0 items-center gap-2 border border-border px-3 py-2 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-muted-foreground hover:border-primary hover:text-foreground focus-ppp"
               >
                 <Search className="h-3.5 w-3.5" />
-                {t("Search", "Rechercher")}
+                {t("Search", "Rechercher", "Buscar")}
               </button>
             </div>
           </div>
@@ -163,7 +149,7 @@ function MenuPage() {
           className="no-scrollbar sticky top-14 z-40 flex gap-1.5 overflow-x-auto border-t border-border bg-background/95 px-3 py-2 backdrop-blur-xl sm:px-6 lg:top-24"
         >
           {[
-            { id: "most-ordered", label: t("Most ordered", "Plus commandés") },
+            { id: "most-ordered", label: t("Most ordered", "Plus commandés", "Los más pedidos") },
             ...categories.map((c) => ({ id: c.id, label: localizedName(c, lang) })),
           ].map((c) => (
             <a
@@ -191,11 +177,19 @@ function MenuPage() {
             kicker={
               <>
                 <Flame className="h-3.5 w-3.5" />
-                {t("Ordered again and again", "Commandé encore et encore")}
+                {t(
+                  "Ordered again and again",
+                  "Commandé encore et encore",
+                  "Los favoritos de nuestros clientes",
+                )}
               </>
             }
-            title={t("Most ordered", "Les plus commandés")}
-            count={t(`${popular.length} products`, `${popular.length} produits`)}
+            title={t("Most ordered", "Les plus commandés", "Los más pedidos")}
+            count={t(
+              `${popular.length} products`,
+              `${popular.length} produits`,
+              `${popular.length} productos`,
+            )}
           >
             {popular.map((item, i) => (
               <ProductCard
@@ -203,13 +197,13 @@ function MenuPage() {
                 item={item}
                 index={i}
                 onOpen={setActive}
-                badge={t("Popular", "Populaire")}
+                badge={t("Popular", "Populaire", "Popular")}
               />
             ))}
           </MenuRail>
 
           {categories.map((c) => {
-            const items = ownOnly(menuRepository.getItemsInCategory(c.id, locationId));
+            const items = menuRepository.getItemsInCategory(c.id, locationId);
             if (items.length === 0) return null;
             return (
               <section key={c.id} id={c.id} className="scroll-mt-28 py-3 sm:py-4">
@@ -218,7 +212,11 @@ function MenuPage() {
                     {localizedName(c, lang)}
                   </h2>
                   <span className="hidden text-[0.6rem] font-bold uppercase tracking-[0.25em] text-muted-foreground sm:inline">
-                    {t(`${items.length} products`, `${items.length} produits`)}
+                    {t(
+                      `${items.length} products`,
+                      `${items.length} produits`,
+                      `${items.length} productos`,
+                    )}
                   </span>
                 </div>
                 <ul className="mx-auto mt-2 grid max-w-[110rem] grid-cols-2 gap-2 px-3 pb-2 pt-1 sm:grid-cols-3 sm:px-6 lg:grid-cols-4 xl:grid-cols-5">
