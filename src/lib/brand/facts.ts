@@ -49,10 +49,13 @@ export function googleMapsUrl(cid: string): string {
 }
 
 /** Brands cooking in one kitchen (PPP first, then A–Z). */
-export function brandsInKitchen(kitchen: KitchenId): Brand[] {
-  return BRANDS.filter((b) => b.kitchens.some((k) => k.kitchen === kitchen)).sort((a, b) =>
-    a.id === "ppp" ? -1 : b.id === "ppp" ? 1 : a.name.localeCompare(b.name, "fr"),
-  );
+export function brandsInKitchen(kitchen: KitchenId, siteBrandId?: string): Brand[] {
+  return BRANDS.filter(
+    (b) =>
+      b.kitchens.some((k) => k.kitchen === kitchen) &&
+      // Taco ne montre que lui-même (jamais PPP ni les autres marques de la cuisine).
+      (siteBrandId !== "tacomontreal" || b.id === siteBrandId),
+  ).sort((a, b) => (a.id === "ppp" ? -1 : b.id === "ppp" ? 1 : a.name.localeCompare(b.name, "fr")));
 }
 
 /**
@@ -163,6 +166,7 @@ export function brandSeo(brand: Brand): { title: string; description: string } {
   const ndg = place === "NDG";
   const lateAt = lateAtNdg(brand);
   const sl = KITCHENS["st-leonard"].hours;
+  const ndgHours = KITCHENS.ndg.hours;
   // Only approved hours appear in titles: NDG hours are null until the owner confirms them.
   const late = lateAt
     ? "ouvert tard"
@@ -180,7 +184,9 @@ export function brandSeo(brand: Brand): { title: string; description: string } {
   const lead = lateAt
     ? `${cap(brand.titleHead)} ouvert tard à NDG, jusqu’à ${formatTime(lateAt, "fr")}`
     : ndg
-      ? `${cap(brand.titleHead)} à NDG (Montréal)`
+      ? ndgHours
+        ? `${cap(brand.titleHead)} à NDG (Montréal), ouvert tous les jours jusqu’à ${formatTime(ndgHours.closes, "fr")}`
+        : `${cap(brand.titleHead)} à NDG (Montréal)`
       : sl
         ? `${cap(brand.titleHead)} ouvert tous les jours jusqu’à ${formatTime(sl.closes, "fr")}, à Saint-Léonard (Montréal)`
         : `${cap(brand.titleHead)} à Saint-Léonard (Montréal)`;

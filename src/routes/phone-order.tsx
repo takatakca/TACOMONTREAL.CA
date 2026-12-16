@@ -14,16 +14,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/phone-order")({
   head: () => ({
     meta: [
-      { title: "Order by phone | PPP Pizzeria Montréal" },
+      { title: "Order by phone | Taco Mexican Montréal" },
       {
         name: "description",
         content:
-          "Find the phone number and ordering options for your PPP Pizzeria location in Montréal. Check what to have ready when you call.",
+          "Find the phone number and ordering options for your Taco Mexican location in Montréal. Check what to have ready when you call.",
       },
       { property: "og:title", content: "Order by phone" },
       {
         property: "og:description",
-        content: "Everything you need before calling PPP Pizzeria to place an order.",
+        content: "Everything you need before calling Taco Mexican to place an order.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/phone-order") },
@@ -150,9 +150,9 @@ function PhoneOrderPage() {
                     className="press-tap border border-border px-4 py-3 font-display text-sm uppercase hover:border-primary focus-ppp"
                   >
                     {t(
-                      "Order with PPP Direct",
-                      "Commander avec PPP Direct",
-                      "Pedir con PPP Direct",
+                      "Order with Taco Mexican Direct",
+                      "Commander avec Taco Mexican Direct",
+                      "Pedir con Taco Mexican Direct",
                     )}
                   </Link>
                 ) : active ? (

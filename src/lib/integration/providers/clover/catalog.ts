@@ -238,16 +238,18 @@ export function displayGroupName(name: string): string {
   // A few Clover names are plain English; the customer reads the French label.
   if (/^pizza choice$/i.test(s)) s = "Choix de pizza";
   if (/^medium poutine choice$/i.test(s)) s = "Choix de poutine moyenne";
+  // Règle de marque : « breuvage », jamais « boisson » (Matt, 2026-12-05).
+  s = s.replace(/\bboisson(s?)\b/gi, (_m, pl: string) => `breuvage${pl}`);
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 /** English for the group names customers see most; anything else keeps its French name. */
 const GROUP_EN: Array<[RegExp, string]> = [
   [/^accompagnements sugg/i, "Suggested sides"],
-  [/^boissons sugg/i, "Suggested drinks"],
+  [/^(?:boissons|breuvages) sugg/i, "Suggested drinks"],
   [/^desserts sugg/i, "Suggested desserts"],
-  [/^boisson extra/i, "Extra drink"],
-  [/^boisson incluse/i, "Included drink"],
+  [/^(?:boisson|breuvage) extra/i, "Extra drink"],
+  [/^(?:boisson|breuvage) incluse/i, "Included drink"],
   [/^breuvage incluse/i, "Included drink"],
   [/^duo\b.*breuvage/i, "Add a drink"],
   [/^trio\b/i, "Make it a combo — fries + drink"],

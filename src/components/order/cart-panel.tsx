@@ -66,9 +66,9 @@ export function CartPanel() {
           </h2>
           <p role="status">
             {t(
-              "PPP Direct is not available for this selection. Your basket has not been transferred to another restaurant.",
-              "PPP Direct n’est pas disponible pour cette sélection. Votre panier n’a pas été transféré à une autre succursale.",
-              "PPP Direct no está disponible para esta selección. Tu carrito no se ha transferido a otro restaurante.",
+              "Taco Mexican Direct is not available for this selection. Your basket has not been transferred to another restaurant.",
+              "Taco Mexican Direct n’est pas disponible pour cette sélection. Votre panier n’a pas été transféré à une autre succursale.",
+              "Taco Mexican Direct no está disponible para esta selección. Tu carrito no se ha transferido a otro restaurante.",
             )}
           </p>
           <button

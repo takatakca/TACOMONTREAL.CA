@@ -13,15 +13,15 @@ import { authRepository, backendEnabled } from "@/lib/customer/repositories";
 import { emailError, maskEmail } from "@/lib/customer/validation";
 import { canonicalUrl } from "@/config/site";
 
-const pageTitle = backendEnabled ? "Reset your PPP password" : "PPP account help";
+const pageTitle = backendEnabled ? "Reset your Taco Mexican password" : "Taco Mexican account help";
 const description = backendEnabled
-  ? "Request a password reset link for your PPP account."
-  : "Order as a guest or get help with an existing PPP order.";
+  ? "Request a password reset link for your Taco Mexican account."
+  : "Order as a guest or get help with an existing Taco Mexican order.";
 
 export const Route = createFileRoute("/account_/forgot-password")({
   head: () => ({
     meta: [
-      { title: `${pageTitle} | PPP Pizzeria NDG` },
+      { title: `${pageTitle} | Taco Mexican NDG` },
       { name: "description", content: description },
       { property: "og:title", content: pageTitle },
       { property: "og:description", content: description },
@@ -42,13 +42,17 @@ function GuestHelp() {
       <PPPHeader />
       <main className="mx-auto max-w-3xl px-4 pb-16 pt-24 sm:px-6 lg:pt-32">
         <h1 className="font-display text-4xl uppercase leading-none sm:text-5xl">
-          {t("PPP account help", "Aide au compte PPP", "Ayuda con la cuenta PPP")}
+          {t(
+            "Taco Mexican account help",
+            "Aide au compte Taco Mexican",
+            "Ayuda con la cuenta Taco Mexican",
+          )}
         </h1>
         <p className="mt-4 max-w-xl">
           {t(
-            "Password resets are unavailable on this site. You can order or get help without a PPP account.",
-            "La réinitialisation du mot de passe est indisponible sur ce site. Vous pouvez commander ou obtenir de l’aide sans compte PPP.",
-            "No puedes restablecer la contraseña en este sitio. Puedes hacer un pedido o pedir ayuda sin una cuenta PPP.",
+            "Password resets are unavailable on this site. You can order or get help without a Taco Mexican account.",
+            "La réinitialisation du mot de passe est indisponible sur ce site. Vous pouvez commander ou obtenir de l’aide sans compte Taco Mexican.",
+            "No puedes restablecer la contraseña en este sitio. Puedes hacer un pedido o pedir ayuda sin una cuenta Taco Mexican.",
           )}
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
@@ -109,9 +113,9 @@ function ForgotPasswordPage() {
       eyebrow={t("Account help", "Aide au compte", "Ayuda con tu cuenta")}
       title={t("Reset your password", "Réinitialiser le mot de passe", "Restablecer la contraseña")}
       intro={t(
-        "Enter the email address associated with your PPP account.",
-        "Entrez l’adresse courriel associée à votre compte PPP.",
-        "Ingresa el correo electrónico de tu cuenta PPP.",
+        "Enter the email address associated with your Taco Mexican account.",
+        "Entrez l’adresse courriel associée à votre compte Taco Mexican.",
+        "Ingresa el correo electrónico de tu cuenta Taco Mexican.",
       )}
     >
       {sentTo ? (

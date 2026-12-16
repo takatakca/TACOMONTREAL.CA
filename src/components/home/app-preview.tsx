@@ -48,7 +48,11 @@ export function AppMenu() {
             id="app-menu-title"
             className="font-display text-4xl uppercase leading-none sm:text-6xl"
           >
-            {t("PPP on your phone", "PPP sur votre téléphone", "PPP en tu teléfono")}
+            {t(
+              "Taco Mexican on your phone",
+              "Taco Mexican sur votre téléphone",
+              "Taco Mexican en tu teléfono",
+            )}
           </h2>
           <p className="mt-3 max-w-md text-sm text-muted-foreground">
             {t(
@@ -74,7 +78,7 @@ export function AppMenu() {
                 className="inline-flex items-center gap-2 border border-border px-4 py-3 focus-ppp"
               >
                 <Smartphone aria-hidden className="h-4 w-4" />
-                {t("Install PPP", "Installer PPP", "Instalar PPP")}
+                {t("Install Taco Mexican", "Installer Taco Mexican", "Instalar Taco Mexican")}
               </button>
             )}
             {backendEnabled && (

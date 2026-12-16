@@ -11,6 +11,8 @@ import { CartPanel } from "@/components/order/cart-panel";
 import { AllCategoriesSheet } from "@/components/order/all-categories-sheet";
 import { MenuImage } from "@/components/menu/menu-item-image";
 import { DeliveryAddressSheet } from "@/components/order/delivery-address-sheet";
+import { useBrand } from "@/context/brand";
+import { brandItems } from "@/lib/brand/facts";
 import { usePPP, useSelectedLocation, useSelectedRestaurantLocation } from "@/context/ppp-store";
 import { canOrder } from "@/config/locations";
 import { menuRepository } from "@/lib/menu-repository";
@@ -31,17 +33,17 @@ export const Route = createFileRoute("/order")({
   },
   head: () => ({
     meta: [
-      { title: "Order Online | PPP Pizzeria NDG — Pickup & Delivery" },
+      { title: "Order Online | Taco Mexican NDG — Pickup & Delivery" },
       {
         name: "description",
         content:
-          "Build your PPP order from the Notre-Dame-de-Grâce menu: fried chicken, trios, poutine, subs, pitas and pizza. Pickup or delivery from 6280 Av. Somerled.",
+          "Build your Taco Mexican order from the Notre-Dame-de-Grâce menu: tacos, burritos, quesadillas and nachos. Pickup or delivery from 6280 Av. Somerled.",
       },
-      { property: "og:title", content: "Order Online | PPP Pizzeria NDG" },
+      { property: "og:title", content: "Order Online | Taco Mexican NDG" },
       {
         property: "og:description",
         content:
-          "Search the PPP NDG menu by text or voice, build your order and continue by phone or app.",
+          "Search the Taco Mexican NDG menu by text or voice, build your order and continue by phone or app.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/order") },
@@ -59,7 +61,17 @@ function OrderPage() {
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/order" });
   const location = useSelectedLocation();
-  const categories = menuRepository.getCategories(locationId);
+  const brand = useBrand();
+  // Une marque franchise ne commande que ses propres plats (jamais le catalogue complet de PPP).
+  const own = useMemo(
+    () => (brand.id === "ppp" ? null : new Set(brandItems(brand).map((i) => i.id))),
+    [brand],
+  );
+  const categories = menuRepository
+    .getCategories(locationId)
+    .filter(
+      (c) => !own || menuRepository.getItemsInCategory(c.id, locationId).some((i) => own.has(i.id)),
+    );
   const [activeCategory, setActiveCategory] = useState(search.category || categories[0]?.id || "");
   const [query, setQuery] = useState(search.q ?? "");
   const [filter, setFilter] = useState<"all" | "popular" | "deals">("all");
@@ -95,16 +107,20 @@ function OrderPage() {
     voice.status === "denied" || voice.status === "unsupported" || voice.status === "error";
 
   const results = useMemo(() => {
-    const base =
+    let base =
       query.trim().length > 0
         ? menuRepository.search({ query, language: lang, locationId }).items
         : menuRepository.getItemsInCategory(activeCategory, locationId);
+    if (own) base = base.filter((i) => own.has(i.id));
     if (filter === "popular") return base.filter((i) => i.badges.includes("popular"));
     if (filter === "deals") return base.filter((i) => i.compareAtPrice != null);
     return base;
-  }, [query, lang, locationId, activeCategory, filter]);
+  }, [query, lang, locationId, activeCategory, filter, own]);
 
-  const popular = useMemo(() => menuRepository.getPopularItems(locationId, 10), [locationId]);
+  const popular = useMemo(() => {
+    const all = menuRepository.getPopularItems(locationId, 40);
+    return (own ? all.filter((i) => own.has(i.id)) : all).slice(0, 10);
+  }, [locationId, own]);
 
   if (!directOrderAvailable) {
     return (
@@ -123,9 +139,9 @@ function OrderPage() {
           </h1>
           <p className="mt-4 max-w-xl text-sm text-muted-foreground">
             {t(
-              "This location does not currently accept PPP Direct orders on this website. View its details or choose another kitchen.",
-              "Cette succursale n’accepte pas actuellement les commandes PPP Direct sur ce site. Consultez ses détails ou choisissez une autre cuisine.",
-              "Esta sucursal no acepta actualmente pedidos PPP Direct en este sitio. Consulta sus detalles o elige otra cocina.",
+              "This location does not currently accept Taco Mexican Direct orders on this website. View its details or choose another kitchen.",
+              "Cette succursale n’accepte pas actuellement les commandes Taco Mexican Direct sur ce site. Consultez ses détails ou choisissez une autre cuisine.",
+              "Esta sucursal no acepta actualmente pedidos Taco Mexican Direct en este sitio. Consulta sus detalles o elige otra cocina.",
             )}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">

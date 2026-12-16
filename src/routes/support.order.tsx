@@ -8,16 +8,16 @@ import { DirectOrderLookup } from "@/components/support/direct-order-lookup";
 export const Route = createFileRoute("/support/order")({
   head: () => ({
     meta: [
-      { title: "Order help | PPP Pizzeria Montréal" },
+      { title: "Order help | Taco Mexican Montréal" },
       {
         name: "description",
         content:
-          "Look up a PPP order with your phone number and order number, or reach the restaurant directly for immediate help.",
+          "Look up a Taco Mexican order with your phone number and order number, or reach the restaurant directly for immediate help.",
       },
-      { property: "og:title", content: "PPP order help" },
+      { property: "og:title", content: "Taco Mexican order help" },
       {
         property: "og:description",
-        content: "Find your PPP order or reach the restaurant directly.",
+        content: "Find your Taco Mexican order or reach the restaurant directly.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

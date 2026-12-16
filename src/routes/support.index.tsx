@@ -9,16 +9,16 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/support/")({
   head: () => ({
     meta: [
-      { title: "Support | PPP Pizzeria Montréal" },
+      { title: "Support | Taco Mexican Montréal" },
       {
         name: "description",
         content:
-          "Get help with a PPP order — routed to the right place whether you ordered directly, by phone, or through Uber Eats, DoorDash or SkipTheDishes.",
+          "Get help with a Taco Mexican order — routed to the right place whether you ordered directly, by phone, or through Uber Eats, DoorDash or SkipTheDishes.",
       },
-      { property: "og:title", content: "PPP Support" },
+      { property: "og:title", content: "Taco Mexican Support" },
       {
         property: "og:description",
-        content: "Find help for PPP Direct, phone and delivery app orders.",
+        content: "Find help for Taco Mexican Direct, phone and delivery app orders.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/support") },
@@ -45,7 +45,7 @@ function SupportIndexPage() {
         <div className="mx-auto max-w-[80rem] px-3 py-10 sm:px-6 sm:py-16">
           <p className="flex items-center gap-1.5 font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
             <LifeBuoy className="h-3.5 w-3.5" />
-            {t("PPP support", "Aide PPP", "Ayuda de PPP")}
+            {t("Taco Mexican support", "Aide Taco Mexican", "Ayuda de Taco Mexican")}
           </p>
           <h1 className="mt-2 max-w-2xl font-display text-4xl uppercase leading-[0.9] sm:text-7xl">
             {t("How can we", "Comment pouvons-nous", "¿Cómo podemos")}
@@ -80,7 +80,7 @@ function SupportIndexPage() {
                 className="press-tap inline-flex items-center gap-2 border border-border px-5 py-3 font-display text-sm uppercase tracking-widest hover:border-primary focus-ppp"
               >
                 <Phone className="h-4 w-4" />
-                {t("Call PPP", "Appeler PPP", "Llamar a PPP")}
+                {t("Call Taco Mexican", "Appeler Taco Mexican", "Llamar a Taco Mexican")}
               </a>
             )}
           </div>
@@ -102,13 +102,13 @@ function SupportIndexPage() {
           <div className="mt-3 grid gap-3 sm:grid-cols-2">
             <div className="border border-border bg-background p-4">
               <p className="font-display text-sm uppercase leading-tight">
-                {t("Contact PPP", "Joindre PPP", "Contactar con PPP")}
+                {t("Contact Taco Mexican", "Joindre Taco Mexican", "Contactar con Taco Mexican")}
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 {t(
-                  "For PPP Direct or phone orders, or questions about the menu and restaurants.",
-                  "Pour les commandes PPP Direct ou par téléphone et les questions sur le menu et les succursales.",
-                  "Para pedidos de PPP Direct o por teléfono y preguntas sobre el menú o las sucursales.",
+                  "For Taco Mexican Direct or phone orders, or questions about the menu and restaurants.",
+                  "Pour les commandes Taco Mexican Direct ou par téléphone et les questions sur le menu et les succursales.",
+                  "Para pedidos de Taco Mexican Direct o por teléfono y preguntas sobre el menú o las sucursales.",
                 )}
               </p>
             </div>

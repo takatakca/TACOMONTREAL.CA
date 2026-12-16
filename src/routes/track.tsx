@@ -16,13 +16,13 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/track")({
   head: () => ({
     meta: [
-      { title: "Track your order | PPP Pizzeria Montréal" },
+      { title: "Track your order | Taco Mexican Montréal" },
       {
         name: "description",
         content:
-          "Find out where to track a PPP Pizzeria order — PPP Direct, phone orders, Uber Eats, DoorDash or Skip the Dishes.",
+          "Find out where to track a Taco Mexican order — Taco Mexican Direct, phone orders, Uber Eats, DoorDash or Skip the Dishes.",
       },
-      { property: "og:title", content: "Track your PPP order" },
+      { property: "og:title", content: "Track your Taco Mexican order" },
       {
         property: "og:description",
         content: "Pick the way you ordered to find the right place to check its status.",
@@ -97,7 +97,7 @@ function TrackPage() {
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
             {(
               [
-                { key: "ppp_direct", en: "PPP Direct", fr: "PPP Direct" },
+                { key: "ppp_direct", en: "Taco Mexican Direct", fr: "Taco Mexican Direct" },
                 { key: "phone", en: "Phone", fr: "Téléphone" },
                 { key: "uber_eats", en: "Uber Eats", fr: "Uber Eats" },
                 { key: "doordash", en: "DoorDash", fr: "DoorDash" },
@@ -123,7 +123,11 @@ function TrackPage() {
           {provider === "ppp_direct" && (
             <div className="mt-8 border border-border p-5">
               <h2 className="font-display text-2xl uppercase leading-none">
-                {t("PPP Direct orders", "Commandes PPP Direct", "Pedidos PPP Direct")}
+                {t(
+                  "Taco Mexican Direct orders",
+                  "Commandes Taco Mexican Direct",
+                  "Pedidos Taco Mexican Direct",
+                )}
               </h2>
               <DirectOrderLookup />
               <div>
@@ -185,7 +189,7 @@ function TrackPage() {
               </h2>
               <p className="mt-2 max-w-xl text-sm text-muted-foreground">
                 {t(
-                  `Orders placed on ${marketplaceMeta[provider].labelEn} are tracked entirely in that app or on its website — PPP does not have access to live status for marketplace orders.`,
+                  `Orders placed on ${marketplaceMeta[provider].labelEn} are tracked entirely in that app or on its website — Taco Mexican does not have access to live status for marketplace orders.`,
                   `Les commandes passées sur ${marketplaceMeta[provider].labelFr} se suivent dans l’application ou sur le site de cette plateforme.`,
                   `Consulta tu pedido de ${marketplaceMeta[provider].labelEn} en la aplicación o el sitio web de esa plataforma.`,
                 )}

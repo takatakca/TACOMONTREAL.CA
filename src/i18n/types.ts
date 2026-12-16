@@ -1,4 +1,4 @@
-/** Canonical language type for the whole PPP storefront. */
+/** Canonical language type for the whole Taco Mexican storefront. */
 export type Lang = "en" | "fr" | "es";
 
 export interface LanguageMeta {

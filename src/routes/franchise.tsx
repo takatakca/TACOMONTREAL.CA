@@ -15,17 +15,17 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/franchise")({
   head: () => ({
     meta: [
-      { title: "Franchise With PPP Pizzeria | Bring PPP To Your City" },
+      { title: "Franchise With Taco Mexican | Bring Taco Mexican To Your City" },
       {
         name: "description",
         content:
-          "Explore PPP Pizzeria franchise opportunities. Review the restaurant concept, current locations and ordering options available at each location.",
+          "Explore Taco Mexican franchise opportunities. Review the restaurant concept, current locations and ordering options available at each location.",
       },
-      { property: "og:title", content: "Franchise With PPP Pizzeria" },
+      { property: "og:title", content: "Franchise With Taco Mexican" },
       {
         property: "og:description",
         content:
-          "Discover the PPP Pizzeria restaurant concept, current locations and location-specific ordering options.",
+          "Discover the Taco Mexican restaurant concept, current locations and location-specific ordering options.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -40,15 +40,15 @@ const pillars = [
   {
     en: {
       t: "The brand",
-      d: "A distinct red-forward identity across the PPP Pizzeria locations listed here.",
+      d: "A distinct red-forward identity across the Taco Mexican locations listed here.",
     },
     fr: {
       t: "La marque",
-      d: "Une identité rouge et distincte dans les succursales PPP Pizzeria présentées ici.",
+      d: "Une identité rouge et distincte dans les succursales Taco Mexican présentées ici.",
     },
     es: {
       t: "La marca",
-      d: "Una identidad roja y distintiva en las sucursales PPP Pizzeria que se muestran aquí.",
+      d: "Una identidad roja y distintiva en las sucursales Taco Mexican que se muestran aquí.",
     },
   },
   {
@@ -142,15 +142,15 @@ function FranchisePage() {
               {t("Franchise", "Franchise", "Franquicia")}
             </p>
             <h1 className="mt-2 font-display text-5xl uppercase leading-[0.85] sm:text-8xl">
-              {t("Bring PPP to", "Amenez PPP dans", "Lleva PPP a")}
+              {t("Bring Taco Mexican to", "Amenez Taco Mexican dans", "Lleva Taco Mexican a")}
               <br />
               <span className="text-flame">{t("your city", "votre ville", "tu ciudad")}</span>
             </h1>
             <p className="mt-3 max-w-xl text-sm text-muted-foreground sm:text-base">
               {t(
-                "Explore PPP Pizzeria's restaurant concept, menu and the ordering options currently listed for each location.",
-                "Découvrez le concept de restaurant PPP Pizzeria, son menu et les options de commande actuellement indiquées pour chaque succursale.",
-                "Explora el concepto de restaurante PPP Pizzeria, su menú y las opciones de pedido que se indican actualmente para cada sucursal.",
+                "Explore Taco Mexican's restaurant concept, menu and the ordering options currently listed for each location.",
+                "Découvrez le concept de restaurant Taco Mexican, son menu et les options de commande actuellement indiquées pour chaque succursale.",
+                "Explora el concepto de restaurante Taco Mexican, su menú y las opciones de pedido que se indican actualmente para cada sucursal.",
               )}
             </p>
           </Reveal>
@@ -247,7 +247,7 @@ function FranchisePage() {
             to="/contact"
             className="mt-6 inline-flex items-center gap-2 bg-primary px-5 py-3 font-display text-xl uppercase text-primary-foreground focus-ppp"
           >
-            {t("Contact PPP", "Contacter PPP", "Contactar PPP")}
+            {t("Contact Taco Mexican", "Contacter Taco Mexican", "Contactar Taco Mexican")}
           </Link>
         </section>
       </main>

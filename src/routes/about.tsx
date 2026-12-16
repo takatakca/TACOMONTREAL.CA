@@ -24,56 +24,78 @@ import {
   type RestaurantLocation,
 } from "@/config/locations";
 import { externalPresence } from "@/config/external-presence";
+import { useBrand, brandKitchens } from "@/context/brand";
+import { currentBrand } from "@/lib/brand/current";
+import { brandPhone, hoursText, type Brand } from "@/config/brands";
+import { factualAbout } from "@/lib/brand/facts";
 
-const TITLE_EN = "Our Story | PPP Pizzeria Montreal";
-const TITLE_FR = "Notre histoire | PPP Pizzeria Montréal";
+const TITLE_EN = "Our Story | Taco Mexican Montreal";
+const TITLE_FR = "Notre histoire | Taco Mexican Montréal";
 const DESC_EN =
-  "PPP Pizzeria started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
+  "Taco Mexican started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: TITLE_EN },
-      { name: "description", content: DESC_EN },
-      { property: "og:title", content: TITLE_EN },
-      { property: "og:description", content: DESC_EN },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: canonicalUrl("/about") },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: canonicalUrl("/about") }],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "AboutPage",
-              "@id": canonicalUrl("/about"),
-              url: canonicalUrl("/about"),
-              name: TITLE_EN,
-              description: DESC_EN,
-              about: { "@type": "Organization", name: "PPP Pizzeria", url: SITE_URL },
-            },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Our Story",
-                  item: canonicalUrl("/about"),
-                },
-              ],
-            },
-          ],
-        }),
-      },
-    ],
-  }),
+  head: () => {
+    const b = currentBrand();
+    if (b.id !== "ppp") {
+      const d = `À propos de ${b.name} : adresses, téléphone et menu.`;
+      return {
+        meta: [
+          { title: `À propos | ${b.name}` },
+          { name: "description", content: d },
+          { property: "og:title", content: `À propos | ${b.name}` },
+          { property: "og:description", content: d },
+          { property: "og:url", content: canonicalUrl("/about") },
+        ],
+        links: [{ rel: "canonical", href: canonicalUrl("/about") }],
+      };
+    }
+    return pppAboutHead();
+  },
   component: AboutPage,
+});
+
+const pppAboutHead = () => ({
+  meta: [
+    { title: TITLE_EN },
+    { name: "description", content: DESC_EN },
+    { property: "og:title", content: TITLE_EN },
+    { property: "og:description", content: DESC_EN },
+    { property: "og:type", content: "website" },
+    { property: "og:url", content: canonicalUrl("/about") },
+    { name: "twitter:card", content: "summary_large_image" },
+  ],
+  links: [{ rel: "canonical", href: canonicalUrl("/about") }],
+  scripts: [
+    {
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AboutPage",
+            "@id": canonicalUrl("/about"),
+            url: canonicalUrl("/about"),
+            name: TITLE_EN,
+            description: DESC_EN,
+            about: { "@type": "Organization", name: "Taco Mexican", url: SITE_URL },
+          },
+          {
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Our Story",
+                item: canonicalUrl("/about"),
+              },
+            ],
+          },
+        ],
+      }),
+    },
+  ],
 });
 
 /* ------------------------------- helpers -------------------------------- */
@@ -91,6 +113,63 @@ function Rule() {
 /* --------------------------------- page --------------------------------- */
 
 function AboutPage() {
+  const brand = useBrand();
+  return brand.id === "ppp" ? <PppAboutPage /> : <BrandAboutPage brand={brand} />;
+}
+
+/** Page « À propos » d'une marque franchise : uniquement les textes et données de la marque (aucune histoire Taco Mexican). */
+function BrandAboutPage({ brand }: { brand: Brand }) {
+  const { lang } = usePPP();
+  const l = lang === "fr" ? "fr" : "en";
+  const phone = brandPhone(brand);
+  return (
+    <div className="min-h-screen bg-background pb-16 lg:pb-0">
+      <PPPHeader />
+      <main className="mx-auto max-w-3xl px-4 pb-16 pt-20 lg:pt-28">
+        <h1 className="font-display text-4xl uppercase">
+          {l === "fr" ? `À propos de ${brand.name}` : `About ${brand.name}`}
+        </h1>
+        <div className="mt-4 space-y-3 text-muted-foreground">
+          <p>{factualAbout(brand, l)}</p>
+          {brand.about[l].map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
+        <h2 className="mt-8 font-display text-2xl uppercase">
+          {l === "fr" ? "Adresses, heures et téléphone" : "Addresses, hours and phone"}
+        </h2>
+        <div className="mt-3 grid gap-4 sm:grid-cols-2">
+          {brandKitchens(brand, lang).map(({ kitchen }) => (
+            <address key={kitchen.id} className="not-italic text-sm text-muted-foreground">
+              <p className="font-semibold text-foreground">
+                {brand.name} · {l === "fr" ? kitchen.labelFr : kitchen.labelEn}
+              </p>
+              <p>
+                {kitchen.street}, {kitchen.city} (Québec) {kitchen.postalCode}
+              </p>
+              <p>{hoursText(kitchen, lang)}</p>
+              <a href={`tel:${phone.e164}`} className="underline">
+                {phone.display}
+              </a>
+            </address>
+          ))}
+        </div>
+        <p className="mt-8">
+          <Link to="/menu" className="font-semibold text-accent underline">
+            {l === "fr" ? "Voir le menu" : "See the menu"}
+          </Link>
+        </p>
+      </main>
+      <PPPFooter />
+      <MobileOrderBar />
+      <SearchOverlay />
+      <LocationSheet />
+      <OrderSheet />
+    </div>
+  );
+}
+
+function PppAboutPage() {
   const { t } = usePPP();
   const { containerRef, layer } = usePointerDepth(5);
 
@@ -111,7 +190,7 @@ function AboutPage() {
           <div className="mx-auto grid max-w-[80rem] items-center gap-8 px-3 py-10 sm:px-6 sm:py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:py-20">
             <div>
               <Reveal>
-                <Eyebrow>{t("PPP Pizzeria — our story", "PPP Pizzeria — notre histoire")}</Eyebrow>
+                <Eyebrow>{t("Taco Mexican — our story", "Taco Mexican — notre histoire")}</Eyebrow>
               </Reveal>
               <Reveal delay={90}>
                 <h1 className="clip-rise mt-3 font-display text-[2.6rem] uppercase leading-[0.86] sm:text-7xl lg:text-8xl">
@@ -123,8 +202,8 @@ function AboutPage() {
               <Reveal delay={180}>
                 <p className="mt-4 max-w-md text-sm text-muted-foreground sm:text-base">
                   {t(
-                    "One kitchen started it. PPP kept growing — pizza, chicken, poutine and subs made for the neighbourhood, now cooked in more than one part of the city.",
-                    "Une seule cuisine a tout lancé. PPP a continué de grandir — pizza, poulet, poutine et sous-marins faits pour le quartier, maintenant cuisinés dans plus d'un coin de la ville.",
+                    "One kitchen started it. Taco Mexican kept growing — pizza, chicken, poutine and subs made for the neighbourhood, now cooked in more than one part of the city.",
+                    "Une seule cuisine a tout lancé. Taco Mexican a continué de grandir — pizza, poulet, poutine et sous-marins faits pour le quartier, maintenant cuisinés dans plus d'un coin de la ville.",
                   )}
                 </p>
               </Reveal>
@@ -155,8 +234,8 @@ function AboutPage() {
                 <img
                   src={storefront}
                   alt={t(
-                    "A PPP Pizzeria storefront lit up at night in Montréal",
-                    "Une devanture PPP Pizzeria éclairée le soir à Montréal",
+                    "A Taco Mexican storefront lit up at night in Montréal",
+                    "Une devanture Taco Mexican éclairée le soir à Montréal",
                   )}
                   loading="eager"
                   className="h-full w-full object-cover"
@@ -171,7 +250,7 @@ function AboutPage() {
           </div>
         </section>
 
-        {/* 02 — WHERE PPP STARTED */}
+        {/* 02 — WHERE Taco Mexican STARTED */}
         {origin && (
           <section className="mx-auto grid max-w-[80rem] gap-6 px-3 py-12 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-12 lg:py-16">
             <Reveal className="relative">
@@ -191,7 +270,7 @@ function AboutPage() {
               <Eyebrow>
                 <span className="inline-flex items-center gap-1.5">
                   <MapPin className="h-3.5 w-3.5" />
-                  {t("Where PPP started", "Là où PPP a commencé")}
+                  {t("Where Taco Mexican started", "Là où Taco Mexican a commencé")}
                 </span>
               </Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
@@ -199,8 +278,8 @@ function AboutPage() {
               </h2>
               <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">
                 {t(
-                  "PPP started in Montréal-Nord as a neighbourhood food operation built around what people actually order — pizza, chicken, poutine, subs and late-night comfort food. That original address is closed today, but it's still where the name and the menu come from.",
-                  "PPP a commencé à Montréal-Nord comme un commerce de quartier bâti autour de ce que les gens commandent vraiment — pizza, poulet, poutine, sous-marins et bouffe réconfort de fin de soirée. Cette adresse d'origine est fermée aujourd'hui, mais c'est de là que viennent le nom et le menu.",
+                  "Taco Mexican started in Montréal-Nord as a neighbourhood food operation built around what people actually order — pizza, chicken, poutine, subs and late-night comfort food. That original address is closed today, but it's still where the name and the menu come from.",
+                  "Taco Mexican a commencé à Montréal-Nord comme un commerce de quartier bâti autour de ce que les gens commandent vraiment — pizza, poulet, poutine, sous-marins et bouffe réconfort de fin de soirée. Cette adresse d'origine est fermée aujourd'hui, mais c'est de là que viennent le nom et le menu.",
                 )}
               </p>
               <Link
@@ -215,15 +294,18 @@ function AboutPage() {
           </section>
         )}
 
-        {/* 03 — PPP TODAY */}
+        {/* 03 — Taco Mexican TODAY */}
         <section className="border-y border-border bg-card/40">
           <div className="mx-auto max-w-[80rem] px-3 py-12 sm:px-6 lg:py-16">
             <Reveal>
-              <Eyebrow>{t("PPP today", "PPP aujourd'hui")}</Eyebrow>
+              <Eyebrow>{t("Taco Mexican today", "Taco Mexican aujourd'hui")}</Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
                 {openCount === 2
-                  ? t("Two kitchens. One PPP.", "Deux cuisines. Un seul PPP.")
-                  : t("PPP is growing across Montréal.", "PPP grandit à travers Montréal.")}
+                  ? t("Two kitchens. One Taco Mexican.", "Deux cuisines. Un seul Taco Mexican.")
+                  : t(
+                      "Taco Mexican is growing across Montréal.",
+                      "Taco Mexican grandit à travers Montréal.",
+                    )}
               </h2>
             </Reveal>
             <div className="mt-8 flex flex-col gap-px bg-border">
@@ -240,7 +322,7 @@ function AboutPage() {
             <Reveal>
               <Eyebrow>{t("The food", "La bouffe")}</Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
-                {t("This is PPP.", "Ça, c'est PPP.")}
+                {t("This is Taco Mexican.", "Ça, c'est Taco Mexican.")}
               </h2>
               <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">
                 {t(
@@ -338,8 +420,8 @@ function AboutPage() {
               <Eyebrow>{t("The road ahead", "La suite")}</Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
                 {t(
-                  "PPP isn't staying in one neighbourhood",
-                  "PPP ne reste pas dans un seul quartier",
+                  "Taco Mexican isn't staying in one neighbourhood",
+                  "Taco Mexican ne reste pas dans un seul quartier",
                 )}
               </h2>
             </Reveal>
@@ -383,8 +465,8 @@ function AboutPage() {
             <Eyebrow>{t("Our neighbourhood", "Notre quartier")}</Eyebrow>
             <p className="mt-3 font-display text-2xl uppercase leading-[1.05] sm:text-3xl">
               {t(
-                "PPP started as a neighbourhood restaurant, and that local identity still shapes the brand as it grows.",
-                "PPP a commencé comme un restaurant de quartier, et cette identité locale façonne encore la marque en grandissant.",
+                "Taco Mexican started as a neighbourhood restaurant, and that local identity still shapes the brand as it grows.",
+                "Taco Mexican a commencé comme un restaurant de quartier, et cette identité locale façonne encore la marque en grandissant.",
               )}
             </p>
           </Reveal>
@@ -395,16 +477,18 @@ function AboutPage() {
           <div className="mx-auto max-w-[80rem] px-3 py-10 sm:px-6 lg:py-12">
             <Reveal className="flex flex-wrap items-end justify-between gap-4">
               <div>
-                <Eyebrow>{t("Find PPP around the web", "Trouvez PPP sur le web")}</Eyebrow>
+                <Eyebrow>
+                  {t("Find Taco Mexican around the web", "Trouvez Taco Mexican sur le web")}
+                </Eyebrow>
                 <h2 className="mt-2 font-display text-3xl uppercase leading-[0.9] sm:text-4xl">
-                  {t("Where PPP already lives", "Où PPP est déjà présent")}
+                  {t("Where Taco Mexican already lives", "Où Taco Mexican est déjà présent")}
                 </h2>
               </div>
               <Link
                 to="/around-the-web"
                 className="cta-motion inline-flex items-center gap-2 border border-border px-4 py-2.5 font-display text-xs uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
               >
-                {t("See PPP around the web", "Voir PPP sur le web")}
+                {t("See Taco Mexican around the web", "Voir Taco Mexican sur le web")}
                 <ArrowUpRight className="cta-arrow h-3.5 w-3.5" />
               </Link>
             </Reveal>
@@ -441,14 +525,17 @@ function AboutPage() {
         <section className="mx-auto grid max-w-[80rem] gap-3 px-3 py-10 sm:grid-cols-2 sm:px-6 lg:py-14">
           <CampaignPanel
             eyebrow={t("Franchise", "Franchise")}
-            title={t("Bring PPP to your city", "Amenez PPP dans votre ville")}
+            title={t("Bring Taco Mexican to your city", "Amenez Taco Mexican dans votre ville")}
             cta={t("Explore franchising", "Explorer la franchise")}
             to="/franchise"
             image={storefront}
           />
           <CampaignPanel
             eyebrow={t("Careers", "Carrières")}
-            title={t("Build the next PPP with us", "Bâtissez le prochain PPP avec nous")}
+            title={t(
+              "Build the next Taco Mexican with us",
+              "Bâtissez le prochain Taco Mexican avec nous",
+            )}
             cta={t("See open roles", "Voir les postes")}
             to="/careers"
             image={crew}
@@ -460,7 +547,7 @@ function AboutPage() {
         <section className="border-t border-border bg-card/40">
           <div className="mx-auto flex max-w-[80rem] flex-wrap items-center justify-between gap-4 px-3 py-8 sm:px-6">
             <h2 className="font-display text-3xl uppercase leading-none sm:text-4xl">
-              {t("Craving PPP?", "Une envie de PPP ?")}
+              {t("Craving Taco Mexican?", "Une envie de Taco Mexican ?")}
             </h2>
             <div className="flex flex-wrap gap-3">
               <Link

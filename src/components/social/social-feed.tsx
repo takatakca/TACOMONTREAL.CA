@@ -15,7 +15,11 @@ export function SocialFeed({ posts }: { posts: SocialPost[] }) {
     <div>
       <ul
         tabIndex={0}
-        aria-label={t("PPP updates", "Actualités PPP", "Novedades de PPP")}
+        aria-label={t(
+          "Taco Mexican updates",
+          "Actualités Taco Mexican",
+          "Novedades de Taco Mexican",
+        )}
         className="focus-ppp -mx-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:snap-none sm:grid-cols-4 sm:gap-4 sm:overflow-visible sm:px-0"
       >
         {posts.map((post) => (

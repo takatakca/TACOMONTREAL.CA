@@ -79,7 +79,7 @@ export function OrderSheet({ pageLocation }: { pageLocation?: RestaurantLocation
   const { orderSheetOpen, closeOrderSheet, mode, setMode, openLocationSheet, locationId, t, lang } =
     usePPP();
   const brand = useBrand();
-  // PPP's own store links on pppmtl.com; the brand's live store pages on a franchise domain.
+  // Taco Mexican's own store links on pppmtl.com; the brand's live store pages on a franchise domain.
   const orderingChannels = useOrderingChannels(lang);
   const location = useSelectedLocation();
   const selectedLocation = useSelectedRestaurantLocation();
@@ -200,7 +200,7 @@ export function OrderSheet({ pageLocation }: { pageLocation?: RestaurantLocation
           >
             <span>
               <span className="block font-display text-2xl uppercase leading-none text-primary-foreground">
-                {t("Order direct with PPP", "Commander direct avec PPP")}
+                {t("Order direct with Taco Mexican", "Commander direct avec Taco Mexican")}
               </span>
               <span className="mt-1 block text-xs uppercase tracking-widest text-primary-foreground/80">
                 {t("Best price · earn points", "Meilleur prix · gagnez des points")}
@@ -211,8 +211,8 @@ export function OrderSheet({ pageLocation }: { pageLocation?: RestaurantLocation
           {direct?.href === null && (
             <p className="mt-2 text-xs uppercase tracking-widest text-muted-foreground">
               {t(
-                "Direct checkout opens in the PPP menu below.",
-                "La commande directe s'ouvre dans le menu PPP ci-dessous.",
+                "Direct checkout opens in the Taco Mexican menu below.",
+                "La commande directe s'ouvre dans le menu Taco Mexican ci-dessous.",
               )}
             </p>
           )}

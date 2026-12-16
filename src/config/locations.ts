@@ -79,12 +79,13 @@ export interface RestaurantLocation {
 }
 
 /** Accounts that belong to the brand, not to one storefront. */
+// Taco : comptes officiels non fournis par Matt. Les comptes hérités de PPP ne s'affichent pas ici.
 export const brandSocial = {
-  facebook: externalPresence.social.facebook,
-  instagram: externalPresence.social.instagram,
-  tiktok: externalPresence.social.tiktok,
-  x: externalPresence.social.x,
-};
+  facebook: null,
+  instagram: null,
+  tiktok: null,
+  x: null,
+} satisfies LocationSocial;
 
 function mapsFor(query: string) {
   const q = encodeURIComponent(query);
@@ -111,7 +112,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   {
     id: NDG_LOCATION_ID,
     slug: "ndg",
-    displayName: "PPP Pizzeria — Notre-Dame-de-Grâce",
+    displayName: "Taco Mexican — Notre-Dame-de-Grâce",
     neighborhood: "Notre-Dame-de-Grâce",
     address: pppBusiness.address.line1,
     city: pppBusiness.address.city,
@@ -132,7 +133,7 @@ export const restaurantLocations: RestaurantLocation[] = [
       lastSyncedAt: pppBusiness.googleProfile.lastSyncedAt,
     },
     social: {
-      facebook: externalPresence.social.facebookNdg,
+      facebook: null,
       instagram: brandSocial.instagram,
       tiktok: brandSocial.tiktok,
       x: brandSocial.x,
@@ -262,7 +263,7 @@ export const restaurantLocations: RestaurantLocation[] = [
   {
     id: "loc-saint-leonard",
     slug: "saint-leonard",
-    displayName: "PPP Pizzeria — Saint-Léonard",
+    displayName: "Taco Mexican — Saint-Léonard",
     neighborhood: "Saint-Léonard",
     address: "5839 Rue Jean-Talon E",
     city: "Saint-Léonard",

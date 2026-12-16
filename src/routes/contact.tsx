@@ -15,13 +15,13 @@ import { locationHoursText, locationLabel } from "@/lib/location-hours";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact | PPP Pizzeria Montréal" },
+      { title: "Contact | Taco Mexican Montréal" },
       {
         name: "description",
         content:
-          "Find restaurant phone numbers and directions or contact PPP Pizzeria about careers, franchises and general enquiries.",
+          "Find restaurant phone numbers and directions or contact Taco Mexican about careers, franchises and general enquiries.",
       },
-      { property: "og:title", content: "PPP Contact" },
+      { property: "og:title", content: "Taco Mexican Contact" },
       {
         property: "og:description",
         content: "Per-location contact info plus general brand, franchise and careers contact.",
@@ -67,7 +67,7 @@ function ContactPage() {
         <section className="border-b border-border bg-card/40">
           <div className="mx-auto max-w-[110rem] px-3 py-6 sm:px-6 sm:py-12">
             <p className="font-display text-[0.6rem] uppercase tracking-[0.35em] text-accent">
-              {t("Contact PPP", "Contactez PPP", "Contacta con PPP")}
+              {t("Contact Taco Mexican", "Contactez Taco Mexican", "Contacta con Taco Mexican")}
             </p>
             <h1 className="mt-1 font-display text-4xl uppercase leading-none sm:text-7xl">
               {t("Talk to us", "Parlez-nous", "Habla con nosotros")}
@@ -250,9 +250,9 @@ function ContactPage() {
                 <p className="mt-2 max-w-md text-sm text-muted-foreground">
                   {generalTopic === "franchise" &&
                     t(
-                      "Interested in a PPP franchise? Tell us which area you have in mind.",
-                      "Une franchise PPP vous intéresse? Indiquez le secteur que vous envisagez.",
-                      "¿Te interesa una franquicia de PPP? Indica en qué zona.",
+                      "Interested in a Taco Mexican franchise? Tell us which area you have in mind.",
+                      "Une franchise Taco Mexican vous intéresse? Indiquez le secteur que vous envisagez.",
+                      "¿Te interesa una franquicia de Taco Mexican? Indica en qué zona.",
                     )}
                   {generalTopic === "careers" &&
                     t(
@@ -268,9 +268,9 @@ function ContactPage() {
                     )}
                   {generalTopic === "brand" &&
                     t(
-                      "For general questions about PPP, use the address below.",
-                      "Pour toute question générale sur PPP, écrivez à l’adresse ci-dessous.",
-                      "Para preguntas generales sobre PPP, escribe a la dirección de abajo.",
+                      "For general questions about Taco Mexican, use the address below.",
+                      "Pour toute question générale sur Taco Mexican, écrivez à l’adresse ci-dessous.",
+                      "Para preguntas generales sobre Taco Mexican, escribe a la dirección de abajo.",
                     )}
                 </p>
 
@@ -283,9 +283,9 @@ function ContactPage() {
                 </a>
                 <p className="mt-2 text-[0.65rem] uppercase tracking-widest text-muted-foreground">
                   {t(
-                    "Temporary contact for PPP. For an order in progress, call the restaurant.",
-                    "Adresse temporaire de PPP. Pour une commande en cours, appelez la succursale.",
-                    "Correo temporal de PPP. Para un pedido en curso, llama a la sucursal.",
+                    "Temporary contact for Taco Mexican. For an order in progress, call the restaurant.",
+                    "Adresse temporaire de Taco Mexican. Pour une commande en cours, appelez la succursale.",
+                    "Correo temporal de Taco Mexican. Para un pedido en curso, llama a la sucursal.",
                   )}
                 </p>
               </div>

@@ -1,3 +1,4 @@
+2026-12-16 | Taktak (Claude) | taktak/pppmtl-clone → PR #4 | PR #4 brouillon | Après le clone byte-identique du 12-14 (3bf5015, PPP revenu partout, tsc cassé) : suppression de 2 fichiers orphelins, renommage du mot PPP isolé dans le texte visible (382), menu/commande limités aux plats Taco, /connect redirigé, comptes sociaux PPP retirés | CI à vérifier ; Hochelaga, nom public, logo, v3, liens officiels, production : Matt
 # WORKLOG — TACOMONTREAL.CA
 
 Format : `YYYY-MM-DD | agent | branche → PR | statut | travail | prochaine étape`

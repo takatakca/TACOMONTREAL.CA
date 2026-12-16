@@ -14,15 +14,15 @@ import { Locations72Section } from "@/components/locations/locations-72-section"
 
 const neighborhoods = new Intl.ListFormat("en-CA").format(openLocations.map((l) => l.neighborhood));
 const description = neighborhoods
-  ? `Find PPP Pizzeria addresses, hours, phone numbers and ordering options in ${neighborhoods}. Check planned openings and closures across Greater Montréal.`
-  : "Check PPP Pizzeria locations, planned openings and closures across Greater Montréal.";
+  ? `Find Taco Mexican addresses, hours, phone numbers and ordering options in ${neighborhoods}. Check planned openings and closures across Greater Montréal.`
+  : "Check Taco Mexican locations, planned openings and closures across Greater Montréal.";
 
 export const Route = createFileRoute("/locations/")({
   head: () => ({
     meta: [
-      { title: "PPP Pizzeria Locations | Montréal & Area" },
+      { title: "Taco Mexican Locations | Montréal & Area" },
       { name: "description", content: description },
-      { property: "og:title", content: "PPP Pizzeria Locations" },
+      { property: "og:title", content: "Taco Mexican Locations" },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { property: "og:url", content: canonicalUrl("/locations") },

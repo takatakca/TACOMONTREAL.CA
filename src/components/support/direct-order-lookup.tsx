@@ -34,9 +34,9 @@ export function DirectOrderLookup() {
     <>
       <p className="mt-2 max-w-xl text-sm text-muted-foreground">
         {t(
-          "For PPP Direct, use the browser or signed-in account you used at checkout. Enter the phone number and order number from your receipt.",
-          "Pour PPP Direct, utilisez le navigateur ou le compte de la commande. Saisissez le téléphone et le numéro de commande indiqués sur le reçu.",
-          "Para PPP Direct, usa el navegador o la cuenta con la que hiciste el pedido. Introduce el teléfono y el número de pedido del recibo.",
+          "For Taco Mexican Direct, use the browser or signed-in account you used at checkout. Enter the phone number and order number from your receipt.",
+          "Pour Taco Mexican Direct, utilisez le navigateur ou le compte de la commande. Saisissez le téléphone et le numéro de commande indiqués sur le reçu.",
+          "Para Taco Mexican Direct, usa el navegador o la cuenta con la que hiciste el pedido. Introduce el teléfono y el número de pedido del recibo.",
         )}
       </p>
       <form

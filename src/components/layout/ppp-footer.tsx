@@ -38,7 +38,7 @@ const helpLinks: Array<{ key: TranslationKey; href: string }> = [
   { key: "navigation.myOrders", href: "/orders" },
 ];
 
-/** PPP's footer on pppmtl.com; the franchise footer (its own kitchens and links) on a brand domain. */
+/** Taco Mexican's footer on pppmtl.com; the franchise footer (its own kitchens and links) on a brand domain. */
 type FooterProps = { pageLocation?: RestaurantLocation | undefined };
 
 export function PPPFooter({ pageLocation }: FooterProps) {
@@ -139,7 +139,7 @@ function PPPOwnFooter({ pageLocation }: FooterProps) {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => trackSocialLink(s.id)}
-                      aria-label={`Visit PPP Pizzeria on ${s.name}`}
+                      aria-label={`Visit Taco Mexican on ${s.name}`}
                       className="inline-flex items-center gap-1.5 border border-border px-3 py-2 text-[0.6rem] font-bold uppercase tracking-widest text-muted-foreground transition-transform duration-200 hover:scale-[1.08] hover:text-foreground focus-ppp"
                     >
                       <s.Icon className="h-3.5 w-3.5 text-primary" aria-hidden />
@@ -154,7 +154,7 @@ function PPPOwnFooter({ pageLocation }: FooterProps) {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackSocialLink("google")}
-                    aria-label="View PPP Pizzeria on Google"
+                    aria-label="View Taco Mexican on Google"
                     className="inline-flex items-center gap-1.5 border border-border px-3 py-2 text-[0.6rem] font-bold uppercase tracking-widest text-muted-foreground transition-transform duration-200 hover:scale-[1.08] hover:text-foreground focus-ppp"
                   >
                     <GoogleGlyph className="h-3.5 w-3.5 text-primary" />
@@ -177,7 +177,7 @@ function PPPOwnFooter({ pageLocation }: FooterProps) {
                       to="/order"
                       className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-ppp"
                     >
-                      {t("PPP Direct", "PPP Direct")}
+                      {t("Taco Mexican Direct", "Taco Mexican Direct")}
                     </Link>
                   </li>
                 )}
@@ -274,7 +274,7 @@ function PPPOwnFooter({ pageLocation }: FooterProps) {
           </span>
         </div>
         <p className="mt-4 select-none font-display text-[18vw] uppercase leading-[0.75] text-muted-foreground lg:text-[13vw]">
-          PPP Pizzeria
+          Taco Mexican
         </p>
         <div className="mt-4 flex justify-start">
           <LanguageSwitcher variant="compact" />

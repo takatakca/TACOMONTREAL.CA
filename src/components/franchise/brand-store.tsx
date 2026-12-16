@@ -53,7 +53,7 @@ export function BrandMark({ brand, className = "" }: { brand: Brand; className?:
     return (
       <img
         src="/brand/ppp-pizzeria-logo.png"
-        alt="PPP Pizzeria"
+        alt="Taco Mexican"
         className={`bg-black object-contain p-1 ${className}`}
         loading="lazy"
       />
@@ -461,7 +461,9 @@ function SameKitchen({ brand }: { brand: Brand }) {
   const options = listKitchens(site);
   const kitchen: KitchenId =
     brand.kitchens.map((k) => k.kitchen).find((k) => options.includes(k)) ?? defaultKitchen(site);
-  const others = brandsInKitchen(kitchen).filter((b) => b.id !== brand.id);
+  // Taco n'affiche que lui-même : jamais Taco Mexican ni les autres marques de la cuisine (directive de Matt).
+  const others =
+    brand.id === "tacomontreal" ? [] : brandsInKitchen(kitchen).filter((b) => b.id !== brand.id);
   if (others.length === 0) return null;
   return (
     <section aria-labelledby="same-kitchen" className="border-t border-border">
@@ -503,7 +505,7 @@ function SameKitchen({ brand }: { brand: Brand }) {
   );
 }
 
-/** Opens a brand inside this site (same cart): its store page, or PPP's full menu. */
+/** Opens a brand inside this site (same cart): its store page, or Taco Mexican's full menu. */
 function BrandLink({
   brand,
   kitchen,
@@ -571,7 +573,7 @@ export function CartBar() {
  */
 export function KitchenView({ kitchen, options }: { kitchen: KitchenId; options: KitchenId[] }) {
   const { t, lang } = usePPP();
-  const brands = brandsInKitchen(kitchen);
+  const brands = brandsInKitchen(kitchen, useBrand().id);
   const k = KITCHENS[kitchen];
   const l = lang === "fr" ? "fr" : "en";
 
