@@ -1291,3 +1291,11 @@ Owner must decide shared footer / breakfast phone-only. Matt must verify Clover 
 - Non tranché (Matt) : Hochelaga s'affiche « Fermé temporairement » (/locations, /contact, /franchise) tel que le clone le livre ; nom public ; logo ; catalogue v3 ; liens officiels ; accès production ; photos. Écart d'heures : l'audit du 12-11 sur main dit STOP (11 h–23 h vs 16 h–3 h), la directive du 12-09 dit 11 h–23 h : appliquée telle quelle, à confirmer.
 - 4 images de menu PPP présentes dans pppmtl mais absentes ici : non copiées (photos PPP, pas Taco).
 - Aucun courriel envoyé, aucune fusion, aucun déploiement. Rien vérifié en production.
+
+## 2026-12-16 15h — Taktak (Claude) : PR #4 mergeable, CI relancée
+- Cause du CI absent : la PR était en conflit avec main (mergeable=false), GitHub n'exécutait aucun workflow. Correctif : fusion de origin/main (b5ab6ed) dans la branche, sans réécriture d'historique (conflits seulement dans BLOCAGES.md et NOTES.md, résolus en gardant les deux versions). Branche : 3c8e556. PR #4 : brouillon, mergeable=true.
+- CI sur 3c8e556 : « Typecheck, lint, tests and server build », « PostgreSQL schema and tenant isolation », « check », android = succès. iOS : annulé sans runner (file macOS), relancé (run 49822195383) ; résultat final noté dans WORKLOG si obtenu.
+- Local sur le même code : tsc propre, ESLint 0 erreur, 361 tests verts (35 ignorés), build Nitro OK, 20 routes publiques : 0 PPP, 0 Pizzeria, 0 boisson, 0 lien PPP ; /connect redirige (307) vers /contact ; /menu et /order : plats Taco seulement.
+- LIVE (lecture seule, GET, 2026-12-16) : tacomontreal.ca et www répondent 200 ; /healthz = service « bmbd », commit d8788e6 : le domaine est servi par l'application multimarque BMBD, PAS par le code de cette PR. Sur /, /menu, /order, /contact, /about, /locations : 0 PPP, 0 Pizzeria, 0 boisson, 0 BMBD, 450-999-4999 présent. Le code de la PR n'est pas déployé : rien n'est vérifié en production pour ce code.
+- Aucune nouvelle décision de Matt trouvée dans GitHub ni Drive (la dernière note Drive du 2026-12-15 concerne PIPITA). Toujours à Matt : nom public, logo, catalogue v3, Hochelaga (« Fermé temporairement » tel que livré), liens officiels, accès production, photos, heures (11 h–23 h appliquées, audit du 12-11 demande confirmation).
+- Aucun courriel, achat, fusion de la PR, déploiement ni modification DNS/Coolify.
