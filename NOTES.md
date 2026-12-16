@@ -110,3 +110,19 @@ Notes GitHub/Drive relus. CI aea25b23 run 47957667486 job 147111650864 et 903a25
 **Prochaine étape exacte.** Remplacer `pppBusiness`/`locations.ts`/en-tête/pied/accueil par la configuration de la marque `tacomontreal` en réutilisant le chemin « franchise » déjà présent, puis rebalayer `grep -ri ppp src` jusqu'à zéro résultat hors historique.
 
 — Taktak
+
+### 2026-12-11 — Reprise audit live et journal GitHub
+
+Audit public rafraîchi le 2026-12-11 : `tacomontreal.ca` sert toujours l'écran « Notre nouveau site arrive bientôt » sous le titre public « Taco Mexican » et renvoie vers ON2GO. ON2GO présente NDG (Clover) et Saint-Léonard (comptoir seulement) et 12 produits; le menu statique `data/menu.json` compte 18 entrées. La fiche Clover ne rend qu'une application JavaScript au lecteur Web; aucun panier, commande ou paiement vérifié. Aucun achat effectué.
+
+**Conflits P0 — ne pas deviner :** horaires publics contradictoires (ON2GO direct FR : NDG 16 h–3 h / Saint-Léonard 9 h–21 h; PPP direct : NDG 16 h–3 h / Saint-Léonard 11 h–23 h; Company Information v3 et confirmation historique Taco du 7 déc. : 11 h–23 h). L'exception 16 h–3 h du Company Information appartient explicitement à PPP NDG, pas automatiquement à Taco NDG. Demander à Matt les heures exactes par cuisine. Hochelaga reste masqué : statut et code postal non tranchés; les fiches directes consultées aujourd'hui n'affichent que deux cuisines. Nom public divergent : Taco Mexican (live/ON2GO), Taco Montréal (dépôt), Taco Mexicano (ancien flux Merchant).
+
+Menu : ON2GO publie 12 produits; data/menu.json contient 18; notes historiques 18/198 références rapprochées, 180 à réexaminer; écarts Clover déjà notés pour quesadilla bœuf et haricots noirs. Ne pas importer les autres références du catalogue commun sans rattachement de marque ni appliquer deux fois les majorations.
+
+GitHub : dépôt relu; PR #4 `taktak/pppmtl-clone` toujours OPEN/DRAFT, non fusionnée. Handoff de branche rapporte TypeScript, 288 tests, build et routes localement validés; ne constitue pas une preuve de production. Main documenté par `docs/LIVE_AUDIT_2026-12-11.md` et ce journal. Aucun merge, aucun déploiement, aucune modification de données opérationnelles.
+
+Google Drive : connecteur Google Drive identifié mais **DISABLED_BY_ADMIN / NOT_AVAILABLE**; aucune note Drive modifiée. Note complète conservée dans le document GitHub; le connecteur Drive n'a pas permis d'en déposer une copie.
+
+Bloqueurs à 100 % : déploiement / Coolify (ticket Contabo 16240531435) et remplacement de la page live; revue explicite et fusion ultérieure de PR #4; confirmation du nom, heures, Hochelaga et catalogue complet; accès marchand test autorisé pour valider Clover sans charge réelle; vérifications SEO HTTP/DNS/TLS/metadata, Lighthouse et essais mobile/accessibilité; réactivation administrative de Drive. Aucun courriel envoyé ni préparé, aucun achat/commande/paiement, aucun accès aux secrets, aucune action destructive ou reset.
+
+Compte rendu détaillé : `docs/LIVE_AUDIT_2026-12-11.md`.
