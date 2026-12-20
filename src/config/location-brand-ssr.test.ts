@@ -9,7 +9,7 @@ const builtServer = ".output/server/index.mjs";
 
 // The Web CI builds the Nitro server before running the suite.
 it.skipIf(!existsSync(builtServer))(
-  "serves the public Hochelaga listing and route only on PPP",
+  "keeps the PPP Hochelaga storefront and presence links outside Taco's public pages",
   async () => {
     const reservation = createServer();
     reservation.listen(0, "127.0.0.1");
@@ -56,6 +56,12 @@ it.skipIf(!existsSync(builtServer))(
       expect(pppContact.status).toBe(200);
       expect((await pppContact.text()).includes("Hochelaga")).toBe(true);
 
+      const pppPresence = await storefrontPage("pppmtl.com", "/around-the-web");
+      expect(pppPresence.status).toBe(200);
+      expect((await pppPresence.text()).includes("https://www.instagram.com/ppp_pizzeria/")).toBe(
+        true,
+      );
+
       for (const host of ["tacomontreal.ca", "www.tacomontreal.ca"]) {
         const taco = await storefrontPage(host);
         expect(taco.status).toBe(404);
@@ -63,6 +69,10 @@ it.skipIf(!existsSync(builtServer))(
         const contact = await storefrontPage(host, "/contact");
         expect(contact.status).toBe(200);
         expect((await contact.text()).includes("Hochelaga")).toBe(false);
+
+        const presence = await storefrontPage(host, "/around-the-web");
+        expect(presence.status).toBe(307);
+        expect(new URL(presence.headers.get("location") ?? "", origin).pathname).toBe("/contact");
       }
     } finally {
       server.kill();
