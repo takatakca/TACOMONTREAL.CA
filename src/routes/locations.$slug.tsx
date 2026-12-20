@@ -75,7 +75,8 @@ function LocationDetailPage() {
   const isComingSoon = loc.lifecycleStatus === "coming_soon";
   const menuListing =
     isPpp && loc.slug === "saint-leonard" && loc.lifecycleStatus === "open"
-      ? brand.kitchens.find((k) => k.kitchen === "st-leonard")
+      ? brand.kitchens
+          .find((k) => k.kitchen === "st-leonard")
           ?.orderLinks.find((link) => link.platform === "ubereats" && !link.live && link.menuOnly)
       : undefined;
   // These legacy destinations are for the PPP location, not the current franchise's storefront.
