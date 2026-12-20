@@ -8,7 +8,13 @@ import { SearchOverlay } from "@/components/search/search-overlay";
 import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
-import { openLocations, restaurantLocations, type LocationLifecycle } from "@/config/locations";
+import { useBrand } from "@/context/brand";
+import {
+  isLocationVisibleForBrand,
+  openLocations,
+  restaurantLocations,
+  type LocationLifecycle,
+} from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
 import { Locations72Section } from "@/components/locations/locations-72-section";
 
@@ -92,7 +98,11 @@ function Section({
   badgeClass: string;
 }) {
   const { t, lang } = usePPP();
-  const locations = restaurantLocations.filter((l) => l.lifecycleStatus === status);
+  const brand = useBrand();
+  const locations = restaurantLocations.filter(
+    (location) =>
+      location.lifecycleStatus === status && isLocationVisibleForBrand(location, brand.id),
+  );
   if (locations.length === 0) return null;
 
   return (

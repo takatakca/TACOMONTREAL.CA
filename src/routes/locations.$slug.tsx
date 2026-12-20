@@ -8,7 +8,14 @@ import { SearchOverlay } from "@/components/search/search-overlay";
 import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
-import { canOrder, locationBySlug, locationSocial, restaurantLocations } from "@/config/locations";
+import {
+  canOrder,
+  isLocationVisibleForBrand,
+  locationBySlug,
+  locationSocial,
+  restaurantLocations,
+} from "@/config/locations";
+import { currentBrandId } from "@/lib/brand/current";
 import { orderLinkUrl } from "@/config/brands";
 import { useBrand } from "@/context/brand";
 import { orderingChannels } from "@/config/external-presence";
@@ -17,7 +24,7 @@ import { canonicalUrl } from "@/config/site";
 export const Route = createFileRoute("/locations/$slug")({
   loader: ({ params }) => {
     const loc = locationBySlug(params.slug);
-    if (!loc) throw notFound();
+    if (!loc || !isLocationVisibleForBrand(loc, currentBrandId())) throw notFound();
     return loc;
   },
   head: ({ loaderData }) => {

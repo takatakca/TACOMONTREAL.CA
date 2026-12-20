@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { beforeAll, describe, expect, it, vi } from "vitest";
+import { isNotFound } from "@tanstack/react-router";
 import { Route } from "@/routes/locations.index";
+import { Route as LocationDetailRoute } from "@/routes/locations.$slug";
 import { restaurantLocations } from "@/config/locations";
 import { locations72 } from "@/config/locations-72";
 
@@ -20,6 +22,9 @@ vi.mock("@tanstack/react-router", async (importOriginal) => ({
 }));
 
 const locale = vi.hoisted(() => ({ index: 0 }));
+const storefront = vi.hoisted(() => ({ id: "ppp" }));
+vi.mock("@/context/brand", () => ({ useBrand: () => ({ id: storefront.id }) }));
+vi.mock("@/lib/brand/current", () => ({ currentBrandId: () => storefront.id }));
 vi.mock("@/context/ppp-store", () => ({
   usePPP: () => ({
     lang: ["en", "fr", "es"][locale.index],
@@ -46,6 +51,35 @@ describe("PPP location directory", () => {
       expect(content).toContain("Saint-Léonard");
       expect(content).not.toMatch(/Sainte-Catherine|Hochelaga|Montréal-Nord|open now/i);
     }
+  });
+
+  it("keeps the PPP Hochelaga storefront out of the Taco index and direct route", () => {
+    const loadLocation = LocationDetailRoute.options.loader as (input: {
+      params: { slug: string };
+    }) => (typeof restaurantLocations)[number];
+    const hochelaga = { params: { slug: "sainte-catherine" } };
+
+    storefront.id = "tacomontreal";
+    try {
+      const html = renderToStaticMarkup(<Page />);
+      expect(html).not.toContain('href="/locations/sainte-catherine"');
+      expect(html).toContain('href="/locations/ndg"');
+      expect(html).toContain('href="/locations/saint-leonard"');
+      let failure: unknown;
+      try {
+        loadLocation(hochelaga);
+      } catch (error) {
+        failure = error;
+      }
+      expect(isNotFound(failure)).toBe(true);
+    } finally {
+      storefront.id = "ppp";
+    }
+
+    expect(renderToStaticMarkup(<Page />)).toContain('href="/locations/sainte-catherine"');
+    expect(loadLocation(hochelaga)).toBe(
+      restaurantLocations.find((location) => location.slug === "sainte-catherine"),
+    );
   });
 
   it.each([

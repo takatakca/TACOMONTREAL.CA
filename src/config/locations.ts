@@ -12,6 +12,7 @@
 
 import { pppBusiness } from "@/config/business";
 import { externalPresence } from "@/config/external-presence";
+import type { BrandId } from "@/config/brands";
 
 export type LocationLifecycle = "open" | "coming_soon" | "closed" | "temporarily_closed";
 
@@ -402,6 +403,11 @@ export const comingSoonLocations = restaurantLocations.filter(
 export const pastLocations = restaurantLocations.filter(
   (l) => l.lifecycleStatus === "closed" || l.lifecycleStatus === "temporarily_closed",
 );
+
+export function isLocationVisibleForBrand(location: RestaurantLocation, brandId: BrandId) {
+  // Taco Mexican's approved restaurant list excludes PPP's Hochelaga storefront.
+  return brandId !== "tacomontreal" || location.slug !== "sainte-catherine";
+}
 
 export function locationBySlug(slug: string) {
   return restaurantLocations.find((l) => l.slug === slug);
