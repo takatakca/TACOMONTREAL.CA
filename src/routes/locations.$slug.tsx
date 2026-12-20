@@ -16,10 +16,14 @@ import {
   restaurantLocations,
 } from "@/config/locations";
 import { currentBrandId } from "@/lib/brand/current";
-import { orderLinkUrl } from "@/config/brands";
+import { orderLinkUrl, type BrandId } from "@/config/brands";
 import { useBrand } from "@/context/brand";
 import { orderingChannels } from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
+
+function isTacoStorefront(brandId: BrandId, slug: string) {
+  return brandId === "tacomontreal" && (slug === "ndg" || slug === "saint-leonard");
+}
 
 export const Route = createFileRoute("/locations/$slug")({
   loader: ({ params }) => {
@@ -29,12 +33,17 @@ export const Route = createFileRoute("/locations/$slug")({
   },
   head: ({ loaderData }) => {
     const loc = loaderData ?? restaurantLocations[0]!;
+    const taco = loaderData && isTacoStorefront(currentBrandId(), loc.slug);
+    const title = taco ? loc.displayName : loc.seo.titleEn;
+    const description = taco
+      ? `Find the address, phone number and directions for ${loc.displayName}.`
+      : loc.seo.descriptionEn;
     return {
       meta: [
-        { title: loc.seo.titleEn },
-        { name: "description", content: loc.seo.descriptionEn },
-        { property: "og:title", content: loc.seo.titleEn },
-        { property: "og:description", content: loc.seo.descriptionEn },
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
         { property: "og:type", content: "restaurant.restaurant" },
         { property: "og:url", content: canonicalUrl(`/locations/${loc.slug}`) },
         { name: "twitter:card", content: "summary" },
@@ -130,7 +139,7 @@ function LocationDetailPage() {
           </span>
         </div>
 
-        {loc.storyEn && (
+        {loc.storyEn && !isTacoStorefront(brand.id, loc.slug) && (
           <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
             {t(loc.storyEn, loc.storyFr ?? loc.storyEn)}
           </p>

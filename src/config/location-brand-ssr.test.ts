@@ -62,6 +62,10 @@ it.skipIf(!existsSync(builtServer))(
         true,
       );
 
+      const pppNdg = await storefrontPage("pppmtl.com", "/locations/ndg");
+      expect(pppNdg.status).toBe(200);
+      expect(await pppNdg.text()).toContain("<title>PPP Pizzeria NDG");
+
       for (const host of ["tacomontreal.ca", "www.tacomontreal.ca"]) {
         const taco = await storefrontPage(host);
         expect(taco.status).toBe(404);
@@ -73,6 +77,23 @@ it.skipIf(!existsSync(builtServer))(
         const presence = await storefrontPage(host, "/around-the-web");
         expect(presence.status).toBe(307);
         expect(new URL(presence.headers.get("location") ?? "", origin).pathname).toBe("/contact");
+
+        for (const [slug, title] of [
+          ["ndg", "Taco Mexican — Notre-Dame-de-Grâce"],
+          ["saint-leonard", "Taco Mexican — Saint-Léonard"],
+        ]) {
+          const location = await storefrontPage(host, `/locations/${slug}`);
+          expect(location.status).toBe(200);
+          const body = await location.text();
+          expect(body).toContain(`<title>${title}</title>`);
+          const openGraph = body.match(/<meta[^>]*property="og:title"[^>]*>/)?.[0];
+          expect(openGraph).toContain(title);
+          const description = body.match(/<meta[^>]*name="description"[^>]*>/)?.[0];
+          expect(description).toContain(
+            `Find the address, phone number and directions for ${title}.`,
+          );
+          expect(body).not.toMatch(/<p[^>]*>(?:The flagship PPP kitchen|La cuisine phare de PPP)/i);
+        }
       }
     } finally {
       server.kill();
