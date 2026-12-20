@@ -3,6 +3,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { beforeAll, describe, expect, it, vi } from "vitest";
 import { isNotFound } from "@tanstack/react-router";
 import { Route } from "@/routes/locations.index";
+import { Route as ContactRoute } from "@/routes/contact";
 import { Route as LocationDetailRoute } from "@/routes/locations.$slug";
 import { restaurantLocations } from "@/config/locations";
 import { locations72 } from "@/config/locations-72";
@@ -16,13 +17,19 @@ vi.mock("@/components/layout/order-sheet", () => ({ OrderSheet: () => null }));
 vi.mock("@/config/site", () => ({ canonicalUrl: (path: string) => path }));
 vi.mock("@tanstack/react-router", async (importOriginal) => ({
   ...(await importOriginal<typeof import("@tanstack/react-router")>()),
-  Link: ({ params, children }: { params: { slug: string }; children: ReactNode }) => (
-    <a href={`/locations/${params.slug}`}>{children}</a>
-  ),
+  Link: ({
+    to,
+    params,
+    children,
+  }: {
+    to: string;
+    params?: { slug: string };
+    children: ReactNode;
+  }) => <a href={params ? `/locations/${params.slug}` : to}>{children}</a>,
 }));
 
 const locale = vi.hoisted(() => ({ index: 0 }));
-const storefront = vi.hoisted(() => ({ id: "ppp" }));
+const storefront = vi.hoisted(() => ({ id: "ppp", selectedSlug: "ndg" }));
 vi.mock("@/context/brand", () => ({ useBrand: () => ({ id: storefront.id }) }));
 vi.mock("@/lib/brand/current", () => ({ currentBrandId: () => storefront.id }));
 vi.mock("@/context/ppp-store", () => ({
@@ -30,12 +37,16 @@ vi.mock("@/context/ppp-store", () => ({
     lang: ["en", "fr", "es"][locale.index],
     t: (...values: string[]) => values[locale.index],
   }),
+  useSelectedRestaurantLocation: () =>
+    restaurantLocations.find((location) => location.slug === storefront.selectedSlug),
 }));
 
 describe("PPP location directory", () => {
   const Page = Route.options.component!;
+  const Contact = ContactRoute.options.component!;
   beforeAll(async () => {
     await Page.preload?.();
+    await Contact.preload?.();
   });
 
   it("only names operating restaurants in search and sharing descriptions", () => {
@@ -80,6 +91,26 @@ describe("PPP location directory", () => {
     expect(loadLocation(hochelaga)).toBe(
       restaurantLocations.find((location) => location.slug === "sainte-catherine"),
     );
+  });
+
+  it("replaces a saved Hochelaga selection with an approved option in Taco contact", () => {
+    storefront.selectedSlug = "sainte-catherine";
+    storefront.id = "tacomontreal";
+    try {
+      const taco = renderToStaticMarkup(<Contact />);
+      expect(taco).not.toContain("Hochelaga");
+      expect(taco).not.toContain("3583 Rue Sainte-Catherine E");
+      expect(taco).toContain("6280 Av. Somerled");
+      expect(taco).toContain("Saint-Léonard");
+
+      storefront.id = "ppp";
+      const ppp = renderToStaticMarkup(<Contact />);
+      expect(ppp).toContain("Hochelaga");
+      expect(ppp).toContain("3583 Rue Sainte-Catherine E");
+    } finally {
+      storefront.id = "ppp";
+      storefront.selectedSlug = "ndg";
+    }
   });
 
   it.each([

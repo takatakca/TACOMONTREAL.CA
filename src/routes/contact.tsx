@@ -8,7 +8,8 @@ import { SearchOverlay } from "@/components/search/search-overlay";
 import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP, useSelectedRestaurantLocation } from "@/context/ppp-store";
-import { locationSocial, restaurantLocations } from "@/config/locations";
+import { useBrand } from "@/context/brand";
+import { isLocationVisibleForBrand, locationSocial, restaurantLocations } from "@/config/locations";
 import { canonicalUrl } from "@/config/site";
 import { locationHoursText, locationLabel } from "@/lib/location-hours";
 
@@ -43,12 +44,17 @@ const LEGACY_OWNER_EMAIL = "on2go.ca@gmail.com";
 
 function ContactPage() {
   const { t, lang } = usePPP();
+  const brand = useBrand();
   const [topic, setTopic] = useState<Topic>("location");
   const selected = useSelectedRestaurantLocation();
   const [locSlug, setLocSlug] = useState<string | null>(null);
   const [generalTopic, setGeneralTopic] = useState<GeneralTopic>("brand");
 
-  const location = restaurantLocations.find((l) => l.slug === locSlug) ?? selected;
+  const locations = restaurantLocations.filter((location) =>
+    isLocationVisibleForBrand(location, brand.id),
+  );
+  const fallback = isLocationVisibleForBrand(selected, brand.id) ? selected : locations[0]!;
+  const location = locations.find((location) => location.slug === locSlug) ?? fallback;
   const social = locationSocial(location);
   const active = location.lifecycleStatus === "open";
   const hours = locationHoursText(location, lang);
@@ -123,7 +129,7 @@ function ContactPage() {
           {topic === "location" ? (
             <div className="mt-4 grid gap-4 lg:grid-cols-[280px_1fr]">
               <div className="flex flex-row flex-wrap gap-1.5 lg:flex-col">
-                {restaurantLocations.map((l) => (
+                {locations.map((l) => (
                   <button
                     key={l.slug}
                     type="button"
