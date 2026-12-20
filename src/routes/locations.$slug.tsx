@@ -9,7 +9,8 @@ import { LocationSheet } from "@/components/layout/location-sheet";
 import { OrderSheet } from "@/components/layout/order-sheet";
 import { usePPP } from "@/context/ppp-store";
 import { canOrder, locationBySlug, locationSocial, restaurantLocations } from "@/config/locations";
-import { getBrand, orderLinkUrl } from "@/config/brands";
+import { orderLinkUrl } from "@/config/brands";
+import { useBrand } from "@/context/brand";
 import { orderingChannels } from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
 
@@ -64,6 +65,8 @@ export const Route = createFileRoute("/locations/$slug")({
 function LocationDetailPage() {
   const loc = Route.useLoaderData();
   const { t, lang } = usePPP();
+  const brand = useBrand();
+  const isPpp = brand.id === "ppp";
   const hours = locationHoursText(loc, lang);
   const social = locationSocial(loc);
   const orderable = canOrder(loc);
@@ -71,18 +74,20 @@ function LocationDetailPage() {
   const isClosed = loc.lifecycleStatus === "closed" || temporarilyClosed;
   const isComingSoon = loc.lifecycleStatus === "coming_soon";
   const menuListing =
-    loc.slug === "saint-leonard" && loc.lifecycleStatus === "open"
-      ? getBrand("ppp")
-          .kitchens.find((k) => k.kitchen === "st-leonard")
+    isPpp && loc.slug === "saint-leonard" && loc.lifecycleStatus === "open"
+      ? brand.kitchens.find((k) => k.kitchen === "st-leonard")
           ?.orderLinks.find((link) => link.platform === "ubereats" && !link.live && link.menuOnly)
       : undefined;
-  const marketplaces = [
-    { id: "uber_eats", url: loc.ordering.uberEats },
-    { id: "doordash", url: loc.ordering.doorDash },
-    { id: "skip", url: loc.ordering.skip },
-  ]
-    .map((m) => ({ ...m, meta: orderingChannels.find((c) => c.id === m.id) }))
-    .filter((m) => m.url);
+  // These legacy destinations are for the PPP location, not the current franchise's storefront.
+  const marketplaces = isPpp
+    ? [
+        { id: "uber_eats", url: loc.ordering.uberEats },
+        { id: "doordash", url: loc.ordering.doorDash },
+        { id: "skip", url: loc.ordering.skip },
+      ]
+        .map((m) => ({ ...m, meta: orderingChannels.find((c) => c.id === m.id) }))
+        .filter((m) => m.url)
+    : [];
 
   return (
     <div className="min-h-dvh bg-background pb-20 lg:pb-0">
