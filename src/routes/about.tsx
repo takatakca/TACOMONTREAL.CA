@@ -29,10 +29,10 @@ import { currentBrand } from "@/lib/brand/current";
 import { brandPhone, hoursText, type Brand } from "@/config/brands";
 import { factualAbout } from "@/lib/brand/facts";
 
-const TITLE_EN = "Our Story | Taco Mexican Montreal";
-const TITLE_FR = "Notre histoire | Taco Mexican Montréal";
+const TITLE_EN = "Our Story | PPP Pizzeria Montreal";
+const TITLE_FR = "Notre histoire | PPP Pizzeria Montréal";
 const DESC_EN =
-  "Taco Mexican started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
+  "PPP Pizzeria started as one kitchen in Montréal-Nord and now serves Montréal from NDG and Sainte-Catherine E, with more neighbourhoods on the way.";
 
 export const Route = createFileRoute("/about")({
   head: () => {
@@ -78,7 +78,7 @@ const pppAboutHead = () => ({
             url: canonicalUrl("/about"),
             name: TITLE_EN,
             description: DESC_EN,
-            about: { "@type": "Organization", name: "Taco Mexican", url: SITE_URL },
+            about: { "@type": "Organization", name: "PPP Pizzeria", url: SITE_URL },
           },
           {
             "@type": "BreadcrumbList",
@@ -190,7 +190,7 @@ function PppAboutPage() {
           <div className="mx-auto grid max-w-[80rem] items-center gap-8 px-3 py-10 sm:px-6 sm:py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:py-20">
             <div>
               <Reveal>
-                <Eyebrow>{t("Taco Mexican — our story", "Taco Mexican — notre histoire")}</Eyebrow>
+                <Eyebrow>{t("PPP Pizzeria — our story", "PPP Pizzeria — notre histoire")}</Eyebrow>
               </Reveal>
               <Reveal delay={90}>
                 <h1 className="clip-rise mt-3 font-display text-[2.6rem] uppercase leading-[0.86] sm:text-7xl lg:text-8xl">
@@ -202,8 +202,8 @@ function PppAboutPage() {
               <Reveal delay={180}>
                 <p className="mt-4 max-w-md text-sm text-muted-foreground sm:text-base">
                   {t(
-                    "One kitchen started it. Taco Mexican kept growing — pizza, chicken, poutine and subs made for the neighbourhood, now cooked in more than one part of the city.",
-                    "Une seule cuisine a tout lancé. Taco Mexican a continué de grandir — pizza, poulet, poutine et sous-marins faits pour le quartier, maintenant cuisinés dans plus d'un coin de la ville.",
+                    "One kitchen started it. PPP Pizzeria kept growing — pizza, chicken, poutine and subs made for the neighbourhood, now cooked in more than one part of the city.",
+                    "Une seule cuisine a tout lancé. PPP Pizzeria a continué de grandir — pizza, poulet, poutine et sous-marins faits pour le quartier, maintenant cuisinés dans plus d'un coin de la ville.",
                   )}
                 </p>
               </Reveal>
@@ -234,8 +234,8 @@ function PppAboutPage() {
                 <img
                   src={storefront}
                   alt={t(
-                    "A Taco Mexican storefront lit up at night in Montréal",
-                    "Une devanture Taco Mexican éclairée le soir à Montréal",
+                    "A PPP Pizzeria storefront lit up at night in Montréal",
+                    "Une devanture PPP Pizzeria éclairée le soir à Montréal",
                   )}
                   loading="eager"
                   className="h-full w-full object-cover"
@@ -250,7 +250,7 @@ function PppAboutPage() {
           </div>
         </section>
 
-        {/* 02 — WHERE Taco Mexican STARTED */}
+        {/* 02 — WHERE PPP Pizzeria STARTED */}
         {origin && (
           <section className="mx-auto grid max-w-[80rem] gap-6 px-3 py-12 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-12 lg:py-16">
             <Reveal className="relative">
@@ -270,7 +270,7 @@ function PppAboutPage() {
               <Eyebrow>
                 <span className="inline-flex items-center gap-1.5">
                   <MapPin className="h-3.5 w-3.5" />
-                  {t("Where Taco Mexican started", "Là où Taco Mexican a commencé")}
+                  {t("Where PPP Pizzeria started", "Là où PPP Pizzeria a commencé")}
                 </span>
               </Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
@@ -278,8 +278,8 @@ function PppAboutPage() {
               </h2>
               <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">
                 {t(
-                  "Taco Mexican started in Montréal-Nord as a neighbourhood food operation built around what people actually order — pizza, chicken, poutine, subs and late-night comfort food. That original address is closed today, but it's still where the name and the menu come from.",
-                  "Taco Mexican a commencé à Montréal-Nord comme un commerce de quartier bâti autour de ce que les gens commandent vraiment — pizza, poulet, poutine, sous-marins et bouffe réconfort de fin de soirée. Cette adresse d'origine est fermée aujourd'hui, mais c'est de là que viennent le nom et le menu.",
+                  "PPP Pizzeria started in Montréal-Nord as a neighbourhood food operation built around what people actually order — pizza, chicken, poutine, subs and late-night comfort food. That original address is closed today, but it's still where the name and the menu come from.",
+                  "PPP Pizzeria a commencé à Montréal-Nord comme un commerce de quartier bâti autour de ce que les gens commandent vraiment — pizza, poulet, poutine, sous-marins et bouffe réconfort de fin de soirée. Cette adresse d'origine est fermée aujourd'hui, mais c'est de là que viennent le nom et le menu.",
                 )}
               </p>
               <Link
@@ -294,17 +294,17 @@ function PppAboutPage() {
           </section>
         )}
 
-        {/* 03 — Taco Mexican TODAY */}
+        {/* 03 — PPP Pizzeria TODAY */}
         <section className="border-y border-border bg-card/40">
           <div className="mx-auto max-w-[80rem] px-3 py-12 sm:px-6 lg:py-16">
             <Reveal>
-              <Eyebrow>{t("Taco Mexican today", "Taco Mexican aujourd'hui")}</Eyebrow>
+              <Eyebrow>{t("PPP Pizzeria today", "PPP Pizzeria aujourd'hui")}</Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
                 {openCount === 2
-                  ? t("Two kitchens. One Taco Mexican.", "Deux cuisines. Un seul Taco Mexican.")
+                  ? t("Two kitchens. One PPP Pizzeria.", "Deux cuisines. Un seul PPP Pizzeria.")
                   : t(
-                      "Taco Mexican is growing across Montréal.",
-                      "Taco Mexican grandit à travers Montréal.",
+                      "PPP Pizzeria is growing across Montréal.",
+                      "PPP Pizzeria grandit à travers Montréal.",
                     )}
               </h2>
             </Reveal>
@@ -322,7 +322,7 @@ function PppAboutPage() {
             <Reveal>
               <Eyebrow>{t("The food", "La bouffe")}</Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
-                {t("This is Taco Mexican.", "Ça, c'est Taco Mexican.")}
+                {t("This is PPP Pizzeria.", "Ça, c'est PPP Pizzeria.")}
               </h2>
               <p className="mt-3 max-w-md text-sm text-muted-foreground sm:text-base">
                 {t(
@@ -420,8 +420,8 @@ function PppAboutPage() {
               <Eyebrow>{t("The road ahead", "La suite")}</Eyebrow>
               <h2 className="mt-2 font-display text-4xl uppercase leading-[0.88] sm:text-6xl">
                 {t(
-                  "Taco Mexican isn't staying in one neighbourhood",
-                  "Taco Mexican ne reste pas dans un seul quartier",
+                  "PPP Pizzeria isn't staying in one neighbourhood",
+                  "PPP Pizzeria ne reste pas dans un seul quartier",
                 )}
               </h2>
             </Reveal>
@@ -465,8 +465,8 @@ function PppAboutPage() {
             <Eyebrow>{t("Our neighbourhood", "Notre quartier")}</Eyebrow>
             <p className="mt-3 font-display text-2xl uppercase leading-[1.05] sm:text-3xl">
               {t(
-                "Taco Mexican started as a neighbourhood restaurant, and that local identity still shapes the brand as it grows.",
-                "Taco Mexican a commencé comme un restaurant de quartier, et cette identité locale façonne encore la marque en grandissant.",
+                "PPP Pizzeria started as a neighbourhood restaurant, and that local identity still shapes the brand as it grows.",
+                "PPP Pizzeria a commencé comme un restaurant de quartier, et cette identité locale façonne encore la marque en grandissant.",
               )}
             </p>
           </Reveal>
@@ -478,17 +478,17 @@ function PppAboutPage() {
             <Reveal className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <Eyebrow>
-                  {t("Find Taco Mexican around the web", "Trouvez Taco Mexican sur le web")}
+                  {t("Find PPP Pizzeria around the web", "Trouvez PPP Pizzeria sur le web")}
                 </Eyebrow>
                 <h2 className="mt-2 font-display text-3xl uppercase leading-[0.9] sm:text-4xl">
-                  {t("Where Taco Mexican already lives", "Où Taco Mexican est déjà présent")}
+                  {t("Where PPP Pizzeria already lives", "Où PPP Pizzeria est déjà présent")}
                 </h2>
               </div>
               <Link
                 to="/around-the-web"
                 className="cta-motion inline-flex items-center gap-2 border border-border px-4 py-2.5 font-display text-xs uppercase tracking-widest transition-colors hover:border-primary focus-ppp"
               >
-                {t("See Taco Mexican around the web", "Voir Taco Mexican sur le web")}
+                {t("See PPP Pizzeria around the web", "Voir PPP Pizzeria sur le web")}
                 <ArrowUpRight className="cta-arrow h-3.5 w-3.5" />
               </Link>
             </Reveal>
@@ -525,7 +525,7 @@ function PppAboutPage() {
         <section className="mx-auto grid max-w-[80rem] gap-3 px-3 py-10 sm:grid-cols-2 sm:px-6 lg:py-14">
           <CampaignPanel
             eyebrow={t("Franchise", "Franchise")}
-            title={t("Bring Taco Mexican to your city", "Amenez Taco Mexican dans votre ville")}
+            title={t("Bring PPP Pizzeria to your city", "Amenez PPP Pizzeria dans votre ville")}
             cta={t("Explore franchising", "Explorer la franchise")}
             to="/franchise"
             image={storefront}
@@ -533,8 +533,8 @@ function PppAboutPage() {
           <CampaignPanel
             eyebrow={t("Careers", "Carrières")}
             title={t(
-              "Build the next Taco Mexican with us",
-              "Bâtissez le prochain Taco Mexican avec nous",
+              "Build the next PPP Pizzeria with us",
+              "Bâtissez le prochain PPP Pizzeria avec nous",
             )}
             cta={t("See open roles", "Voir les postes")}
             to="/careers"
@@ -547,7 +547,7 @@ function PppAboutPage() {
         <section className="border-t border-border bg-card/40">
           <div className="mx-auto flex max-w-[80rem] flex-wrap items-center justify-between gap-4 px-3 py-8 sm:px-6">
             <h2 className="font-display text-3xl uppercase leading-none sm:text-4xl">
-              {t("Craving Taco Mexican?", "Une envie de Taco Mexican ?")}
+              {t("Craving PPP Pizzeria?", "Une envie de PPP Pizzeria ?")}
             </h2>
             <div className="flex flex-wrap gap-3">
               <Link

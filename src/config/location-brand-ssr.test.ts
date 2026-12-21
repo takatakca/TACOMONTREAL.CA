@@ -55,6 +55,12 @@ it.skipIf(!existsSync(builtServer))(
       const pppContact = await storefrontPage("pppmtl.com", "/contact");
       expect(pppContact.status).toBe(200);
       expect((await pppContact.text()).includes("Hochelaga")).toBe(true);
+      const pppAbout = await storefrontPage("pppmtl.com", "/about");
+      expect(pppAbout.status).toBe(200);
+      const pppAboutHtml = await pppAbout.text();
+      expect(pppAboutHtml).toContain("Our Story | PPP Pizzeria Montreal");
+      expect(pppAboutHtml).not.toContain("Taco Mexican — our story");
+
 
       const pppPresence = await storefrontPage("pppmtl.com", "/around-the-web");
       expect(pppPresence.status).toBe(200);
@@ -79,6 +85,12 @@ it.skipIf(!existsSync(builtServer))(
         const contact = await storefrontPage(host, "/contact");
         expect(contact.status).toBe(200);
         expect((await contact.text()).includes("Hochelaga")).toBe(false);
+        const tacoAbout = await storefrontPage(host, "/about");
+        expect(tacoAbout.status).toBe(200);
+        const tacoAboutHtml = await tacoAbout.text();
+        expect(tacoAboutHtml).toContain("À propos | Taco Mexican");
+        expect(tacoAboutHtml).not.toContain("Our Story | PPP Pizzeria Montreal");
+
 
         const presence = await storefrontPage(host, "/around-the-web");
         expect(presence.status).toBe(307);
