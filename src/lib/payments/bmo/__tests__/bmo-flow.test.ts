@@ -191,7 +191,9 @@ describe("Interac through BMO Instant Payments (request money)", () => {
 
   async function connectBmo() {
     const start = startBmoConnect(
-      new Request("https://tacomontreal.ca/auth/bmo/connect", { headers: { cookie: adminCookie() } }),
+      new Request("https://tacomontreal.ca/auth/bmo/connect", {
+        headers: { cookie: adminCookie() },
+      }),
     );
     const location = new URL(start.headers.get("location")!);
     const flow = start.headers.get("set-cookie")!.split(";")[0]!;
@@ -253,7 +255,9 @@ describe("Interac through BMO Instant Payments (request money)", () => {
     const anonymous = startBmoConnect(new Request("https://tacomontreal.ca/auth/bmo/connect"));
     expect(anonymous.headers.get("location")).toBe("/admin/sign-in?next=/admin/interac");
     const start = startBmoConnect(
-      new Request("https://tacomontreal.ca/auth/bmo/connect", { headers: { cookie: adminCookie() } }),
+      new Request("https://tacomontreal.ca/auth/bmo/connect", {
+        headers: { cookie: adminCookie() },
+      }),
     );
     const to = new URL(start.headers.get("location")!);
     expect(to.origin + to.pathname).toBe(
