@@ -1367,19 +1367,33 @@ export const BRANDS: Brand[] = [
       },
     ],
     heroItems: ["JDE3K8K9ETDB2", "43W3XWAZ78VKA", "TJFWSWFXW2XDP"],
-    kitchens: both(
-      [
-        { platform: "doordash", store: "30831008", live: false, note: "deactivated (integration)" },
-        {
-          platform: "ubereats",
-          uuid: "d2288211-7239-5e8e-97f1-df156c9ff71a",
-          slug: "taco-mexican-montreal",
-          live: false,
-          note: "hidden",
-        },
-      ],
-      [{ platform: "doordash", store: "33597179", live: false, note: "inactive (POS outage)" }],
-    ),
+    kitchens: [
+      {
+        kitchen: "ndg",
+        hours: { opens: "11:00", closes: "23:00" },
+        orderLinks: [
+          {
+            platform: "doordash",
+            store: "30831008",
+            live: false,
+            note: "deactivated (integration)",
+          },
+          {
+            platform: "ubereats",
+            uuid: "d2288211-7239-5e8e-97f1-df156c9ff71a",
+            slug: "taco-mexican-montreal",
+            live: false,
+            note: "hidden",
+          },
+        ],
+      },
+      {
+        kitchen: "st-leonard",
+        orderLinks: [
+          { platform: "doordash", store: "33597179", live: false, note: "inactive (POS outage)" },
+        ],
+      },
+    ],
     phone: null,
     email: null,
   },

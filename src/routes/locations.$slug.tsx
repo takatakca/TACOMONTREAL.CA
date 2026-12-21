@@ -15,8 +15,8 @@ import {
   locationSocial,
   restaurantLocations,
 } from "@/config/locations";
-import { currentBrandId } from "@/lib/brand/current";
-import { orderLinkUrl, type BrandId } from "@/config/brands";
+import { currentBrand, currentBrandId } from "@/lib/brand/current";
+import { isTacoDirectOrderingDisabled, orderLinkUrl, type BrandId } from "@/config/brands";
 import { useBrand } from "@/context/brand";
 import { orderingChannels } from "@/config/external-presence";
 import { canonicalUrl } from "@/config/site";
@@ -33,7 +33,8 @@ export const Route = createFileRoute("/locations/$slug")({
   },
   head: ({ loaderData }) => {
     const loc = loaderData ?? restaurantLocations[0]!;
-    const taco = loaderData && isTacoStorefront(currentBrandId(), loc.slug);
+    const brand = currentBrand();
+    const taco = loaderData && isTacoStorefront(brand.id, loc.slug);
     const title = taco ? loc.displayName : loc.seo.titleEn;
     const description = taco
       ? `Find the address, phone number and directions for ${loc.displayName}.`
@@ -58,7 +59,7 @@ export const Route = createFileRoute("/locations/$slug")({
                   "@context": "https://schema.org",
                   "@type": "Restaurant",
                   name: loc.displayName,
-                  openingHoursSpecification: locationHoursSchema(loc),
+                  openingHoursSpecification: locationHoursSchema(loc, taco ? brand : undefined),
                   telephone: loc.phone?.e164 ?? undefined,
                   address: {
                     "@type": "PostalAddress",
@@ -83,9 +84,10 @@ function LocationDetailPage() {
   const { t, lang } = usePPP();
   const brand = useBrand();
   const isPpp = brand.id === "ppp";
-  const hours = locationHoursText(loc, lang);
+  const isTaco = isTacoStorefront(brand.id, loc.slug);
+  const hours = locationHoursText(loc, lang, isTaco ? brand : undefined);
   const social = locationSocial(loc);
-  const orderable = canOrder(loc);
+  const orderable = canOrder(loc) && !isTacoDirectOrderingDisabled(brand);
   const temporarilyClosed = loc.lifecycleStatus === "temporarily_closed";
   const isClosed = loc.lifecycleStatus === "closed" || temporarilyClosed;
   const isComingSoon = loc.lifecycleStatus === "coming_soon";
@@ -139,7 +141,7 @@ function LocationDetailPage() {
           </span>
         </div>
 
-        {loc.storyEn && !isTacoStorefront(brand.id, loc.slug) && (
+        {loc.storyEn && !isTaco && (
           <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
             {t(loc.storyEn, loc.storyFr ?? loc.storyEn)}
           </p>

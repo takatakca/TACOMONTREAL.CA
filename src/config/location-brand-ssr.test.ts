@@ -64,7 +64,13 @@ it.skipIf(!existsSync(builtServer))(
 
       const pppNdg = await storefrontPage("pppmtl.com", "/locations/ndg");
       expect(pppNdg.status).toBe(200);
-      expect(await pppNdg.text()).toContain("<title>PPP Pizzeria NDG");
+      const pppNdgBody = await pppNdg.text();
+      expect(pppNdgBody).toContain("<title>PPP Pizzeria NDG");
+      expect(pppNdgBody).toContain("Every day, 4:00 PM to 3:00 AM the next day");
+      expect(pppNdgBody).toContain('"opens":"16:00","closes":"03:00"');
+      expect(pppNdgBody.match(/<div id="location-options"[^>]*>([\s\S]*?)<\/div>/)?.[1]).toContain(
+        'href="/order"',
+      );
 
       for (const host of ["tacomontreal.ca", "www.tacomontreal.ca"]) {
         const taco = await storefrontPage(host);
@@ -95,6 +101,9 @@ it.skipIf(!existsSync(builtServer))(
           expect(location.status).toBe(200);
           const body = await location.text();
           expect(body).toContain(`<title>${title}</title>`);
+          expect(body).toContain("Tous les jours, de 11 h à 23 h");
+          expect(body).toContain('"opens":"11:00","closes":"23:00"');
+          expect(body).not.toContain("Tous les jours, de 16 h à 3 h le lendemain");
           const openGraph = body.match(/<meta[^>]*property="og:title"[^>]*>/)?.[0];
           expect(openGraph).toContain(title);
           const description = body.match(/<meta[^>]*name="description"[^>]*>/)?.[0];
@@ -102,6 +111,14 @@ it.skipIf(!existsSync(builtServer))(
             `Find the address, phone number and directions for ${title}.`,
           );
           expect(body).not.toMatch(/<p[^>]*>(?:The flagship PPP kitchen|La cuisine phare de PPP)/i);
+          const locationOptions = body.match(
+            /<div id="location-options"[^>]*>([\s\S]*?)<\/div>/,
+          )?.[1];
+          expect(locationOptions).toContain('href="tel:+14509994999"');
+          expect(locationOptions).not.toContain('href="/order"');
+          expect(body).not.toMatch(
+            /<p[^>]*>(?:Taco Mexican Direct only|Taco Mexican Direct seulement)/i,
+          );
         }
       }
     } finally {

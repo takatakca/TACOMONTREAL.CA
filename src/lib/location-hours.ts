@@ -1,4 +1,4 @@
-import { KITCHENS, formatTime, type KitchenId } from "@/config/brands";
+import { brandKitchen, KITCHENS, formatTime, type Brand, type KitchenId } from "@/config/brands";
 import type { RestaurantLocation } from "@/config/locations";
 import type { Lang } from "@/data/menu";
 
@@ -13,14 +13,15 @@ export function locationSlug(kitchen: KitchenId) {
 }
 
 /** The regular kitchen schedule is distinct from live merchant availability. */
-export function locationHours(loc: RestaurantLocation) {
+export function locationHours(loc: RestaurantLocation, brand?: Brand) {
   if (loc.lifecycleStatus !== "open") return null;
   const kitchen = Object.values(KITCHENS).find((k) => locationSlugs[k.id] === loc.slug);
-  return kitchen?.hours ?? null;
+  if (!kitchen) return null;
+  return (brand ? brandKitchen(brand, kitchen.id) : kitchen).hours;
 }
 
-export function locationHoursText(loc: RestaurantLocation, lang: Lang) {
-  const hours = locationHours(loc);
+export function locationHoursText(loc: RestaurantLocation, lang: Lang, brand?: Brand) {
+  const hours = locationHours(loc, brand);
   if (!hours) return null;
   const { opens, closes } = hours;
   const overnight = closes < opens;
@@ -31,8 +32,8 @@ export function locationHoursText(loc: RestaurantLocation, lang: Lang) {
   return `Every day, ${formatTime(opens, lang)} to ${formatTime(closes, lang)}${overnight ? " the next day" : ""}`;
 }
 
-export function locationHoursSchema(loc: RestaurantLocation) {
-  const hours = locationHours(loc);
+export function locationHoursSchema(loc: RestaurantLocation, brand?: Brand) {
+  const hours = locationHours(loc, brand);
   if (!hours) return undefined;
   return [
     {
