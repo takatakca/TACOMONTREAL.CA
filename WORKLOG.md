@@ -2,7 +2,7 @@
 
 Format : `YYYY-MM-DD | agent | branche → PR | statut | travail | prochaine étape`
 
-2026-12-21 | Codex / TAKATAK | taktak/pppmtl-clone → PR #4 | active | Correction URL publique et callback BMO hérités de PPP | Test de régression, CI exacte, garder les paiements désactivés
+2026-12-21 | Codex / TAKATAK | taktak/pppmtl-clone → PR #4 | PR #4 — CI en attente | Correction serveur e4d7dad, environnement 526dd11 et quatre cas de régression 9c6c119; handoff a86753d | CI exacte du HEAD, cible Taco isolée et portes marchandes avant fusion/déploiement; paiements non activés
 
 2026-12-16 | Taktak (Claude) | taktak/pppmtl-clone → PR #4 | PR #4 brouillon | Après le clone byte-identique du 12-14 (3bf5015, PPP revenu partout, tsc cassé) : suppression de 2 fichiers orphelins, renommage du mot PPP isolé dans le texte visible (382), menu/commande limités aux plats Taco, /connect redirigé, comptes sociaux PPP retirés | CI à vérifier ; Hochelaga, nom public, logo, v3, liens officiels, production : Matt
 2026-12-10 | Taktak (Claude) | taktak/pppmtl-clone → PR #4 | PR #4 brouillon, CI 84fca7d 100 % verte (ios/android inclus) | Retrait du texte/liens PPP (accueil, contact, order, connect, marques), URL sociales/marketplaces PPP vidées, ordering channels corrigés, analyse concurrent Arriba Burrito (docs/ANALYSE-CONCURRENT.md) | Hochelaga, logo, nom public, catalogue v3, accès production : attendent Matt
