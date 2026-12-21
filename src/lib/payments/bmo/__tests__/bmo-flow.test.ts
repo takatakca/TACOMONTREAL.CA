@@ -116,6 +116,7 @@ describe("Interac through BMO Instant Payments (request money)", () => {
     statusReply = () => null;
     const env: Record<string, string> = {
       DATABASE_URL: "",
+      PUBLIC_SITE_URL: "",
       CLOVER_ENV: "sandbox",
       CLOVER_MERCHANT_ID: "MTEST",
       CLOVER_ECOMM_PRIVATE_KEY: "priv_test",
@@ -190,13 +191,13 @@ describe("Interac through BMO Instant Payments (request money)", () => {
 
   async function connectBmo() {
     const start = startBmoConnect(
-      new Request("https://pppmtl.com/auth/bmo/connect", { headers: { cookie: adminCookie() } }),
+      new Request("https://tacomontreal.ca/auth/bmo/connect", { headers: { cookie: adminCookie() } }),
     );
     const location = new URL(start.headers.get("location")!);
     const flow = start.headers.get("set-cookie")!.split(";")[0]!;
     const back = await finishBmoConnect(
       new Request(
-        `https://pppmtl.com/auth/bmo/callback?code=CODE1&state=${location.searchParams.get("state")}`,
+        `https://tacomontreal.ca/auth/bmo/callback?code=CODE1&state=${location.searchParams.get("state")}`,
         {
           headers: { cookie: flow },
         },
@@ -236,7 +237,7 @@ describe("Interac through BMO Instant Payments (request money)", () => {
       keyId: "ppp-key",
     });
     return handleBmoPush(
-      new Request("https://pppmtl.com/api/public/webhooks/bmo", {
+      new Request("https://tacomontreal.ca/api/public/webhooks/bmo", {
         method: "POST",
         headers: {
           "x-api-key": secret,
@@ -249,21 +250,21 @@ describe("Interac through BMO Instant Payments (request money)", () => {
   }
 
   it("Connect BMO needs an admin session and a matching state, then keeps the tokens", async () => {
-    const anonymous = startBmoConnect(new Request("https://pppmtl.com/auth/bmo/connect"));
+    const anonymous = startBmoConnect(new Request("https://tacomontreal.ca/auth/bmo/connect"));
     expect(anonymous.headers.get("location")).toBe("/admin/sign-in?next=/admin/interac");
     const start = startBmoConnect(
-      new Request("https://pppmtl.com/auth/bmo/connect", { headers: { cookie: adminCookie() } }),
+      new Request("https://tacomontreal.ca/auth/bmo/connect", { headers: { cookie: adminCookie() } }),
     );
     const to = new URL(start.headers.get("location")!);
     expect(to.origin + to.pathname).toBe(
       "https://open-api.bmofg.com/open-banking/commercial-sb/oauth20/authorize",
     );
     expect(to.searchParams.get("client_id")).toBe("bmo-client");
-    expect(to.searchParams.get("redirect_uri")).toBe("https://pppmtl.com/auth/bmo/callback");
+    expect(to.searchParams.get("redirect_uri")).toBe("https://tacomontreal.ca/auth/bmo/callback");
     expect(to.searchParams.get("scope")).toContain("bmo.tppinterac.payment-initiation.create");
     const flow = start.headers.get("set-cookie")!.split(";")[0]!;
     const wrong = await finishBmoConnect(
-      new Request("https://pppmtl.com/auth/bmo/callback?code=C&state=forged", {
+      new Request("https://tacomontreal.ca/auth/bmo/callback?code=C&state=forged", {
         headers: { cookie: flow },
       }),
     );
@@ -271,6 +272,10 @@ describe("Interac through BMO Instant Payments (request money)", () => {
     expect((await bmoConnection()).connected).toBe(false);
     await connectBmo();
     expect((await bmoConnection()).connected).toBe(true);
+    const exchange = calls.find((call) => call.url.endsWith("/oauth20/token"));
+    expect(new URLSearchParams(exchange?.body ?? "").get("redirect_uri")).toBe(
+      "https://tacomontreal.ca/auth/bmo/callback",
+    );
   });
 
   it("sends the encrypted request at once, and BMO's 'money received' push sends the order to Clover exactly once", async () => {
