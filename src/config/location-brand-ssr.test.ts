@@ -61,7 +61,6 @@ it.skipIf(!existsSync(builtServer))(
       expect(pppAboutHtml).toContain("Our Story | PPP Pizzeria Montreal");
       expect(pppAboutHtml).not.toContain("Taco Mexican — our story");
 
-
       const pppPresence = await storefrontPage("pppmtl.com", "/around-the-web");
       expect(pppPresence.status).toBe(200);
       expect((await pppPresence.text()).includes("https://www.instagram.com/ppp_pizzeria/")).toBe(
@@ -90,7 +89,6 @@ it.skipIf(!existsSync(builtServer))(
         const tacoAboutHtml = await tacoAbout.text();
         expect(tacoAboutHtml).toContain("À propos | Taco Mexican");
         expect(tacoAboutHtml).not.toContain("Our Story | PPP Pizzeria Montreal");
-
 
         const presence = await storefrontPage(host, "/around-the-web");
         expect(presence.status).toBe(307);
