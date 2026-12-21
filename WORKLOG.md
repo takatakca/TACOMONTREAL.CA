@@ -2,6 +2,8 @@
 
 Format : `YYYY-MM-DD | agent | branche → PR | statut | travail | prochaine étape`
 
+2026-12-21 | Codex / TAKATAK | taktak/pppmtl-clone → PR #4 | active | Correction URL publique et callback BMO hérités de PPP | Test de régression, CI exacte, garder les paiements désactivés
+
 2026-12-16 | Taktak (Claude) | taktak/pppmtl-clone → PR #4 | PR #4 brouillon | Après le clone byte-identique du 12-14 (3bf5015, PPP revenu partout, tsc cassé) : suppression de 2 fichiers orphelins, renommage du mot PPP isolé dans le texte visible (382), menu/commande limités aux plats Taco, /connect redirigé, comptes sociaux PPP retirés | CI à vérifier ; Hochelaga, nom public, logo, v3, liens officiels, production : Matt
 2026-12-10 | Taktak (Claude) | taktak/pppmtl-clone → PR #4 | PR #4 brouillon, CI 84fca7d 100 % verte (ios/android inclus) | Retrait du texte/liens PPP (accueil, contact, order, connect, marques), URL sociales/marketplaces PPP vidées, ordering channels corrigés, analyse concurrent Arriba Burrito (docs/ANALYSE-CONCURRENT.md) | Hochelaga, logo, nom public, catalogue v3, accès production : attendent Matt
 2026-12-09 | Taktak (Claude) | taktak/pppmtl-clone → PR à ouvrir | PR #4 brouillon | Copie pppmtl + rebranding Taco (marque par défaut, business.ts, textes visibles, menu filtré), fusion de main (site statique v1 déplacé dans static-site/) | Remplacer /about, locations (Hochelaga/Montréal-Nord), « boisson » Clover, logo ; validation de Matt
