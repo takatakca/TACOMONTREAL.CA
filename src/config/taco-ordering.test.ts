@@ -1,7 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Route as CatalogRoute } from "@/routes/api/mobile/v1/catalog";
 import { Route as PlaceRoute } from "@/routes/api/mobile/v1/orders/place";
-import { placeOrder, type PlaceOrderInput } from "@/lib/orders/orders.functions";
+import type { PlaceOrderInput } from "@/lib/orders/orders.functions";
 
 const fixture = vi.hoisted(() => ({
   host: "tacomontreal.ca",
@@ -23,7 +23,7 @@ vi.mock("@tanstack/react-start", () => ({
   createServerFn: () => {
     const builder = {
       inputValidator: () => builder,
-      handler: (...handlers: unknown[]) => handlers.at(-1),
+      handler: (_rpc: unknown, implementation: unknown) => ({ __executeServer: implementation }),
     };
     return builder;
   },
@@ -111,6 +111,10 @@ describe("Taco direct ordering is disabled", () => {
   });
 
   it("refuses Taco browser placement before order access or receipt state", async () => {
+    // The caller bundle contains an RPC stub. Load the compiled provider handler and invoke it locally.
+    const { placeOrder_createServerFn_handler: placeOrder } = await vi.importActual<{
+      placeOrder_createServerFn_handler: (input: { data: PlaceOrderInput }) => Promise<unknown>;
+    }>("@/lib/orders/orders.functions.ts?tss-serverfn-split");
     const data = {} as PlaceOrderInput;
     const result = await placeOrder({ data });
     expect(result).toMatchObject({
