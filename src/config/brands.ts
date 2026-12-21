@@ -1295,6 +1295,7 @@ export const BRANDS: Brand[] = [
   {
     id: "tacomontreal",
     domain: "tacomontreal.ca",
+    directOrdering: false,
     name: "Taco Mexican",
     icon: "taco",
     primary: "#b0251c",
@@ -1946,6 +1947,10 @@ export function brandKitchen(brand: Brand, id: KitchenId): Kitchen {
 
 export function canOrderDirectly(brand: Brand): boolean {
   return brand.directOrdering !== false && brand.kitchens.some((entry) => entry.kitchen === "ndg");
+}
+
+export function isTacoDirectOrderingDisabled(brand: Brand): boolean {
+  return brand.id === "tacomontreal" && !canOrderDirectly(brand);
 }
 
 export function brandPhone(brand: Brand): { display: string; e164: string } {

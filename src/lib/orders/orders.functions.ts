@@ -7,6 +7,8 @@
  */
 
 import { createServerFn } from "@tanstack/react-start";
+import { isTacoDirectOrderingDisabled } from "@/config/brands";
+import { currentBrand } from "@/lib/brand/current";
 import {
   isGuestOrderCancelInput,
   isGuestOrderListInput,
@@ -140,9 +142,12 @@ export const checkOrder = createServerFn({ method: "POST" })
 export const placeOrder = createServerFn({ method: "POST" })
   .inputValidator((input: PlaceOrderInput) => input)
   .handler(async ({ data }): Promise<PlaceOrderResponse> => {
+    const { orderError } = await import("./errors");
+    if (isTacoDirectOrderingDisabled(currentBrand())) {
+      return { ok: false, order: null, error: orderError("provider_unavailable") };
+    }
     const { checkoutBrowserNonce, grantOrderAccess, orderAccessConfigured } =
       await import("@/lib/security/order-access.server");
-    const { orderError } = await import("./errors");
     // Without a stable signing key the customer could pay but never read a protected receipt.
     if (!orderAccessConfigured()) {
       return { ok: false, order: null, error: orderError("provider_unavailable") };

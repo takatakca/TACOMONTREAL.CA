@@ -78,6 +78,15 @@ it.skipIf(!existsSync(builtServer))(
         expect(presence.status).toBe(307);
         expect(new URL(presence.headers.get("location") ?? "", origin).pathname).toBe("/contact");
 
+        for (const [entry, target] of [
+          ["/order", "/menu"],
+          ["/checkout", "/contact"],
+        ]) {
+          const ordering = await storefrontPage(host, entry);
+          expect(ordering.status).toBe(307);
+          expect(new URL(ordering.headers.get("location") ?? "", origin).pathname).toBe(target);
+        }
+
         for (const [slug, title] of [
           ["ndg", "Taco Mexican — Notre-Dame-de-Grâce"],
           ["saint-leonard", "Taco Mexican — Saint-Léonard"],

@@ -3,6 +3,8 @@
  * See src/lib/mobile/mobile-api.server.ts and mobile/README.md.
  */
 import { createFileRoute } from "@tanstack/react-router";
+import { isTacoDirectOrderingDisabled } from "@/config/brands";
+import { currentBrand } from "@/lib/brand/current";
 
 export const Route = createFileRoute("/api/mobile/v1/catalog")({
   server: {
@@ -14,9 +16,11 @@ export const Route = createFileRoute("/api/mobile/v1/catalog")({
         const { cloverCheckoutConfigured } =
           await import("@/lib/integration/providers/clover/config.server");
         const { NDG_LOCATION_ID } = await import("@/config/locations");
+        const disabled = isTacoDirectOrderingDisabled(currentBrand());
         const body = mobileCatalog(requestOrigin(request), {
-          onlineOrdering: orderAccessConfigured() && cloverCheckoutConfigured(NDG_LOCATION_ID),
-          interac: interacRequestsEnabled(),
+          onlineOrdering:
+            !disabled && orderAccessConfigured() && cloverCheckoutConfigured(NDG_LOCATION_ID),
+          interac: !disabled && interacRequestsEnabled(),
         });
         return new Response(JSON.stringify(body), {
           headers: {

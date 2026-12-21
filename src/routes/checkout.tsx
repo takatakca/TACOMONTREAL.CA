@@ -1,7 +1,7 @@
 import { phoneDigits } from "@/lib/orders/receipt-phone";
 import { localizedName } from "@/lib/search";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { ArrowLeft, Bike, CreditCard, Landmark, Lock, Phone, ShoppingBag } from "lucide-react";
 import { PPPHeader } from "@/components/layout/ppp-header";
@@ -46,12 +46,17 @@ import {
   websiteDeliveryAt,
 } from "@/config/delivery";
 import { canonicalUrl } from "@/config/site";
+import { isTacoDirectOrderingDisabled } from "@/config/brands";
+import { currentBrand } from "@/lib/brand/current";
 import { track } from "@/lib/analytics";
 import { orderError, type OrderError } from "@/lib/orders/errors";
 import { DEFAULT_TIP_PERCENT, checkoutTotals } from "@/lib/pricing";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/checkout")({
+  beforeLoad: () => {
+    if (isTacoDirectOrderingDisabled(currentBrand())) throw redirect({ to: "/contact" });
+  },
   head: () => ({
     meta: [
       { title: "Checkout | Taco Mexican" },
