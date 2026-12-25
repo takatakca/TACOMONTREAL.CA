@@ -2,6 +2,7 @@
 
 Format : `YYYY-MM-DD | agent | branche → PR | statut | travail | prochaine étape`
 
+2026-12-25 | Claude lane C5 | fix/c5-search-ligatures-20261225 | PR ouverte | Recherche menu : « bœuf » = « boeuf » (œ/æ), surlignage aligné | CI, puis fusion si non gated
 2026-12-21 | Codex / TAKATAK | taktak/pppmtl-clone → PR #4 | PR #4 — CI en attente | Correction serveur e4d7dad, environnement 526dd11 et quatre cas de régression 9c6c119; handoff a86753d | CI 50864303896 : ancien test callback PPP rouge (373 passent), corrigé par ffb3412 avec contrôle token exchange ; nouvelle CI exacte, cible Taco isolée et portes marchandes avant fusion/déploiement; paiements non activés
 
 2026-12-16 | Taktak (Claude) | taktak/pppmtl-clone → PR #4 | PR #4 brouillon | Après le clone byte-identique du 12-14 (3bf5015, PPP revenu partout, tsc cassé) : suppression de 2 fichiers orphelins, renommage du mot PPP isolé dans le texte visible (382), menu/commande limités aux plats Taco, /connect redirigé, comptes sociaux PPP retirés | CI à vérifier ; Hochelaga, nom public, logo, v3, liens officiels, production : Matt
