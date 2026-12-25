@@ -14,4 +14,13 @@ describe("menu search ligatures", () => {
     const marked = highlightParts("Tacos Bœuf", ["boeuf"]).filter((p) => p.match);
     expect(marked.map((p) => p.text)).toEqual(["Bœuf"]);
   });
+
+  it("keeps decomposed accents in the highlighted text", () => {
+    expect(highlightParts("Cre\u0302pe sale\u0301e", ["crepe", "sale"])).toEqual([
+      { text: "Cre\u0302pe", match: true },
+      { text: " ", match: false },
+      { text: "sale\u0301", match: true },
+      { text: "e", match: false },
+    ]);
+  });
 });

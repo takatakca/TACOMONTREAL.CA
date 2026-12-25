@@ -308,6 +308,9 @@ export function highlightParts(label: string, terms: string[]) {
       from = idx + term.length;
     }
   }
+  for (let i = 1; i < label.length; i++) {
+    if (flags[i - 1] && /[\u0300-\u036f]/.test(label.charAt(i))) flags[i] = true;
+  }
   const parts: Array<{ text: string; match: boolean }> = [];
   let current = "";
   let currentFlag = flags[0] ?? false;
