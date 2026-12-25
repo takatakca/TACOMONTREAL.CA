@@ -2,6 +2,7 @@
 
 Format : `YYYY-MM-DD | agent | branche → PR | statut | travail | prochaine étape`
 
+2026-12-25 | KLEAN (Queue C) | klean/xss-qx66-20261225 → PR | PR ouverte | Correctif XSS GHSA-qx66-fv34-fjm8 (react-start 1.168.60) | CI puis fusion; aucun déploiement fait
 2026-12-25 | Claude lane C5 | fix/c5-search-ligatures-20261225 | PR ouverte | Recherche menu : « bœuf » = « boeuf » (œ/æ), surlignage aligné | CI, puis fusion si non gated
 2026-12-21 | Codex / TAKATAK | taktak/pppmtl-clone → PR #4 | PR #4 — CI en attente | Correction serveur e4d7dad, environnement 526dd11 et quatre cas de régression 9c6c119; handoff a86753d | CI 50864303896 : ancien test callback PPP rouge (373 passent), corrigé par ffb3412 avec contrôle token exchange ; nouvelle CI exacte, cible Taco isolée et portes marchandes avant fusion/déploiement; paiements non activés
 
