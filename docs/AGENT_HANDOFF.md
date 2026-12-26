@@ -1307,3 +1307,7 @@ Owner must decide shared footer / breakfast phone-only. Matt must verify Clover 
 - LIVE (lecture seule, GET, 2026-12-16) : tacomontreal.ca et www répondent 200 ; /healthz = service « bmbd », commit d8788e6 : le domaine est servi par l'application multimarque BMBD, PAS par le code de cette PR. Sur /, /menu, /order, /contact, /about, /locations : 0 PPP, 0 Pizzeria, 0 boisson, 0 BMBD, 450-999-4999 présent. Le code de la PR n'est pas déployé : rien n'est vérifié en production pour ce code.
 - Aucune nouvelle décision de Matt trouvée dans GitHub ni Drive (la dernière note Drive du 2026-12-15 concerne PIPITA). Toujours à Matt : nom public, logo, catalogue v3, Hochelaga (« Fermé temporairement » tel que livré), liens officiels, accès production, photos, heures (11 h–23 h appliquées, audit du 12-11 demande confirmation).
 - Aucun courriel, achat, fusion de la PR, déploiement ni modification DNS/Coolify.
+
+## 26 décembre 2026 — lane C4 (issue #8)
+
+Dépendances montées dans les plages (bun.lock) : avis 35 → 5. Aucun déploiement ; tacomontreal.ca répond service bmbd, commit d8788e6.
