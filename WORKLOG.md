@@ -2,6 +2,8 @@
 
 Format : `YYYY-MM-DD | agent | branche → PR | statut | travail | prochaine étape`
 
+2026-12-31 | Claude (cloud) | claude/deps-ws-jsyaml-20261231 → PR | PR brouillon | bun.lock : ws 8.23.4, js-yaml 4.3.3 (avis 10 → 5) ; 412/412 tests avec PostgreSQL local | CI, puis oui du propriétaire avant fusion ; zod 4 reste ouvert
+
 2026-12-26 | ChatGPT Astra | ci/tacomontreal-9-postgres-readiness → suite #9 | done | test de disponibilité inclus, 35/35 PostgreSQL locaux | vérifier la CI sur la PR
 
 2026-12-26 14h35 EST | Claude Sonnet 5.6, lane C4 | fix/c4-deps-8 → PR (issue #8) | done : montées dans les plages (bun.lock), avis 35 → 5 | Reste zod 4 ; aucun déploiement
