@@ -1315,3 +1315,6 @@ Owner must decide shared footer / breakfast phone-only. Matt must verify Clover 
 ## 26 décembre 2026 — lane C4 (issue #8)
 
 Dépendances montées dans les plages (bun.lock) : avis 35 → 5. Aucun déploiement ; tacomontreal.ca répond service bmbd, commit d8788e6.
+
+## 2026-12-30 — Claude (cloud)
+Branche `claude/zod4-20261230` (base main 9dac074d) : zod 4.6.7, vérifié en local seulement ; ni PR, ni fusion, ni déploiement. CI non lancée ([skip ci]). Le HOLD de la PR #10 reste inchangé.
