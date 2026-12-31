@@ -1,3 +1,7 @@
+### 26 décembre 2026 — ChatGPT Astra / MATT — suite de #9
+
+Base `9dac074d828cdff5f253d2ff2522d376c3077bfb`. Le job PostgreSQL inclut désormais le test de disponibilité du catalogue. Les cinq fichiers ont réussi ensemble sur PostgreSQL 16 local (35/35). Vérifier le résultat GitHub sur la tête de la PR de suivi. Aucun déploiement.
+
 ### Suite CI 21 décembre 2026
 
 Run [50864303896](https://github.com/takatakca/TACOMONTREAL.CA/actions/runs/50864303896) : 373 tests passent, 35 ignorés, 1 échec — assertion héritée du flux OAuth BMO qui exigeait le callback PPP; les quatre nouveaux cas passent. PostgreSQL/tenant isolation, build, TypeScript, lint passent. Commit `ffb3412bfcd5be6998a69c046fad5cb5754949e9` corrige les hôtes des requêtes simulées et l’attente du callback Taco et vérifie également le redirect_uri du token exchange, sans retirer les contrôles admin/state/jeton. Nouvelle CI requise; aucun accès ou paiement réel. Signé Codex / TAKATAK.
