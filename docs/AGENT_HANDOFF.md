@@ -1315,3 +1315,9 @@ Owner must decide shared footer / breakfast phone-only. Matt must verify Clover 
 ## 26 décembre 2026 — lane C4 (issue #8)
 
 Dépendances montées dans les plages (bun.lock) : avis 35 → 5. Aucun déploiement ; tacomontreal.ca répond service bmbd, commit d8788e6.
+
+## 2026-12-31 — dépendances ws et js-yaml (Claude, cloud)
+
+Branche `claude/deps-ws-jsyaml-20261231`, base `338f0049`. Seul `bun.lock` change (ws 8.23.0 → 8.23.4, js-yaml 4.3.2 → 4.3.3).
+Local : typecheck, lint (0 erreur), build `NITRO_PRESET=node-server`, 412/412 tests avec PostgreSQL 16.
+Aucune fusion, aucun déploiement, live non vérifié. Prochaine action : lire la CI, attendre le oui du propriétaire.
